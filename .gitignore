@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/fc_baseline.db
+data/*.db.part
+data/csv/
+_to_delete/
+.streamlit/secrets.toml
+resume/

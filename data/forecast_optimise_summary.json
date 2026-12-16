@@ -1,0 +1,871 @@
+{
+  "best_model": "Poisson regression",
+  "backtest": [
+    {
+      "model": "Poisson regression",
+      "wape": 0.07125194914630521,
+      "mae": 9.077785932776852,
+      "bias": 0.013242798378292439,
+      "daily_wape": 0.019119834739133562
+    },
+    {
+      "model": "4-week seasonal average",
+      "wape": 0.07943976882549682,
+      "mae": 10.120535714285714,
+      "bias": 0.009014172945016531,
+      "daily_wape": 0.026640622876961277
+    },
+    {
+      "model": "Gradient boosting",
+      "wape": 0.08359066196901546,
+      "mae": 10.650585411296385,
+      "bias": -0.0019191846447693182,
+      "daily_wape": 0.022033263996728267
+    },
+    {
+      "model": "Seasonal naive (last week)",
+      "wape": 0.10753705008557396,
+      "mae": 13.688988095238095,
+      "bias": 0.013368751508789007,
+      "daily_wape": 0.032888626446622334
+    }
+  ],
+  "accuracy_on_actual": {
+    "Seasonal naive (last week)": {
+      "wape": 0.141457011594837,
+      "mae": 19.24404761904762,
+      "bias": -0.06409975935243929,
+      "daily_wape": 0.07993874425727412
+    },
+    "4-week seasonal average": {
+      "wape": 0.12318967403194049,
+      "mae": 16.758928571428573,
+      "bias": -0.06348720192518048,
+      "daily_wape": 0.07530080945088602
+    },
+    "Poisson regression": {
+      "wape": 0.07464800783914367,
+      "mae": 10.155239399783504,
+      "bias": 0.0051700337030219255,
+      "daily_wape": 0.03077308523867948
+    },
+    "Gradient boosting": {
+      "wape": 0.09140383795958605,
+      "mae": 12.43473045575202,
+      "bias": -0.02385457783408135,
+      "daily_wape": 0.037324200143737
+    }
+  },
+  "upper_ratio": 1.014699739596992,
+  "days_inside_upper_band": 0.8571428571428571,
+  "true_next_week_level": 1.0020703233665516,
+  "minutes_per_order": {
+    "pack": 1.3224802125744108,
+    "pick": 2.776877991180193,
+    "sort": 0.299806353199716,
+    "stage": 0.36189263927017373
+  },
+  "recommended_basis": "p90",
+  "final_target_utilisation": 0.94,
+  "plans": {
+    "point": {
+      "rho": 0.91,
+      "counts": {
+        "pick": {
+          "A": [
+            12,
+            10,
+            14,
+            14,
+            6,
+            6,
+            0,
+            4,
+            12,
+            12
+          ],
+          "B": [
+            11,
+            12,
+            14,
+            14,
+            14,
+            12,
+            6,
+            6,
+            11,
+            11
+          ],
+          "E": [
+            0,
+            0,
+            0,
+            0,
+            9,
+            5,
+            6,
+            5,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            3,
+            0,
+            2,
+            0,
+            0,
+            5,
+            4,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pack": {
+          "A": [
+            6,
+            5,
+            7,
+            7,
+            3,
+            3,
+            0,
+            2,
+            6,
+            6
+          ],
+          "B": [
+            6,
+            6,
+            7,
+            7,
+            7,
+            6,
+            3,
+            3,
+            6,
+            6
+          ],
+          "E": [
+            0,
+            0,
+            0,
+            0,
+            5,
+            3,
+            3,
+            3,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            3,
+            2,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sort": {
+          "A": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2
+          ],
+          "B": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "E": [
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "stage": {
+          "A": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            1,
+            2,
+            2,
+            2
+          ],
+          "B": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2
+          ],
+          "E": [
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "model_cost": 82079.99999999924,
+      "mip_gap": 0.032894736842096345
+    },
+    "p90": {
+      "rho": 0.94,
+      "counts": {
+        "pick": {
+          "A": [
+            12,
+            9,
+            8,
+            14,
+            6,
+            3,
+            4,
+            6,
+            12,
+            12
+          ],
+          "B": [
+            11,
+            8,
+            14,
+            14,
+            14,
+            8,
+            8,
+            6,
+            11,
+            11
+          ],
+          "E": [
+            0,
+            0,
+            6,
+            0,
+            9,
+            6,
+            6,
+            4,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            6,
+            1,
+            1,
+            0,
+            4,
+            0,
+            3,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "pack": {
+          "A": [
+            6,
+            5,
+            4,
+            7,
+            3,
+            2,
+            2,
+            3,
+            6,
+            6
+          ],
+          "B": [
+            6,
+            4,
+            7,
+            7,
+            7,
+            4,
+            4,
+            3,
+            6,
+            6
+          ],
+          "E": [
+            0,
+            0,
+            3,
+            0,
+            5,
+            3,
+            3,
+            2,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            3,
+            1,
+            1,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "sort": {
+          "A": [
+            2,
+            2,
+            2,
+            3,
+            2,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "B": [
+            2,
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "E": [
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "stage": {
+          "A": [
+            2,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "B": [
+            2,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            2,
+            2,
+            2
+          ],
+          "E": [
+            0,
+            0,
+            1,
+            0,
+            2,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "M": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "N": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "model_cost": 80879.99999998465,
+      "mip_gap": 0.03857566765560403
+    }
+  },
+  "iterations": [
+    {
+      "basis": "point",
+      "target_utilisation": 0.97,
+      "model_cost_aed": 78000.0,
+      "mean_on_time": 0.9543407220114757,
+      "min_on_time": 0.7575059743645448,
+      "weeks_ge_98": 4,
+      "mean_cost_aed": 101717.12631692844,
+      "passed": false,
+      "status": "optimal"
+    },
+    {
+      "basis": "point",
+      "target_utilisation": 0.94,
+      "model_cost_aed": 80400.0,
+      "mean_on_time": 0.9869255638586013,
+      "min_on_time": 0.926352378883337,
+      "weeks_ge_98": 8,
+      "mean_cost_aed": 104127.42422772225,
+      "passed": false,
+      "status": "optimal"
+    },
+    {
+      "basis": "point",
+      "target_utilisation": 0.91,
+      "model_cost_aed": 82079.99999999924,
+      "mean_on_time": 0.995562170314089,
+      "min_on_time": 0.9669565977533983,
+      "weeks_ge_98": 9,
+      "mean_cost_aed": 105825.25976072864,
+      "passed": true,
+      "status": "optimal"
+    },
+    {
+      "basis": "p90",
+      "target_utilisation": 0.97,
+      "model_cost_aed": 78960.0,
+      "mean_on_time": 0.9660788032379746,
+      "min_on_time": 0.8147295242233326,
+      "weeks_ge_98": 6,
+      "mean_cost_aed": 102692.66102677406,
+      "passed": false,
+      "status": "optimal"
+    },
+    {
+      "basis": "p90",
+      "target_utilisation": 0.94,
+      "model_cost_aed": 80879.99999998465,
+      "mean_on_time": 0.9890391988584799,
+      "min_on_time": 0.9261768433935049,
+      "weeks_ge_98": 9,
+      "mean_cost_aed": 104619.74748783899,
+      "passed": true,
+      "status": "optimal"
+    }
+  ],
+  "comparison": [
+    {
+      "plan": "Optimised plan (P90 forecast, safer) \u2014 recommended",
+      "on_time": 0.9890391988584799,
+      "on_time_min": 0.9261768433935049,
+      "weeks_ge_98": 9,
+      "late": 251.5,
+      "worst_day": 0.9136594952991132,
+      "cost": 104619.747487839,
+      "cost_per_order": 4.566238202444097,
+      "util_pick": 0.925450991025867,
+      "util_pack": 0.8384787344102627,
+      "util_stage": 0.4499846148068082,
+      "pick_shifts": 168.0,
+      "pack_shifts": 87.0,
+      "stage_shifts": 44.0,
+      "night_shifts": 0.0
+    },
+    {
+      "plan": "Optimised plan (point forecast)",
+      "on_time": 0.995562170314089,
+      "on_time_min": 0.9669565977533983,
+      "weeks_ge_98": 9,
+      "late": 101.7,
+      "worst_day": 0.9642046624684063,
+      "cost": 105825.25976072864,
+      "cost_per_order": 4.618853702700479,
+      "util_pick": 0.9118403904446263,
+      "util_pack": 0.831912606319132,
+      "util_stage": 0.4622398148439276,
+      "pick_shifts": 171.0,
+      "pack_shifts": 88.0,
+      "stage_shifts": 43.0,
+      "night_shifts": 0.0
+    },
+    {
+      "plan": "Phase 3 fix: +1 picker on shift B",
+      "on_time": 0.5857404630406514,
+      "on_time_min": 0.3425411949822982,
+      "weeks_ge_98": 0,
+      "late": 9492.7,
+      "worst_day": 0.047301314647930415,
+      "cost": 97647.59713001103,
+      "cost_per_order": 4.261930002001773,
+      "util_pick": 0.9392844723449034,
+      "util_pack": 0.8775018770196243,
+      "util_stage": 0.7130525144449933,
+      "pick_shifts": 168.0,
+      "pack_shifts": 84.0,
+      "stage_shifts": 28.0,
+      "night_shifts": 0.0
+    },
+    {
+      "plan": "Today's staffing (pick 12/11, pack 6/6)",
+      "on_time": 0.4666636330691829,
+      "on_time_min": 0.24043883036846017,
+      "weeks_ge_98": 0,
+      "late": 12225.6,
+      "worst_day": 0.010381964988153022,
+      "cost": 95953.45597364215,
+      "cost_per_order": 4.187986611067846,
+      "util_pick": 0.973655198963581,
+      "util_pack": 0.8739669637899261,
+      "util_stage": 0.7098595763653379,
+      "pick_shifts": 161.0,
+      "pack_shifts": 84.0,
+      "stage_shifts": 28.0,
+      "night_shifts": 0.0
+    }
+  ],
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+  ],
+  "actual_seed": 2026,
+  "pass_weeks": 9,
+  "people_needed": {
+    "recommended": [
+      {
+        "role": "pick",
+        "shifts_per_week": 168,
+        "busiest_day_people": 29,
+        "people_for_rest_days": 28,
+        "extra_for_absence": 3,
+        "people_on_payroll": 31
+      },
+      {
+        "role": "pack",
+        "shifts_per_week": 87,
+        "busiest_day_people": 15,
+        "people_for_rest_days": 15,
+        "extra_for_absence": 2,
+        "people_on_payroll": 17
+      },
+      {
+        "role": "sort",
+        "shifts_per_week": 38,
+        "busiest_day_people": 6,
+        "people_for_rest_days": 7,
+        "extra_for_absence": 1,
+        "people_on_payroll": 8
+      },
+      {
+        "role": "stage",
+        "shifts_per_week": 44,
+        "busiest_day_people": 7,
+        "people_for_rest_days": 8,
+        "extra_for_absence": 1,
+        "people_on_payroll": 9
+      }
+    ],
+    "today": [
+      {
+        "role": "pick",
+        "shifts_per_week": 161,
+        "busiest_day_people": 23,
+        "people_for_rest_days": 27,
+        "extra_for_absence": 3,
+        "people_on_payroll": 30
+      },
+      {
+        "role": "pack",
+        "shifts_per_week": 84,
+        "busiest_day_people": 12,
+        "people_for_rest_days": 14,
+        "extra_for_absence": 2,
+        "people_on_payroll": 16
+      },
+      {
+        "role": "sort",
+        "shifts_per_week": 28,
+        "busiest_day_people": 4,
+        "people_for_rest_days": 5,
+        "extra_for_absence": 1,
+        "people_on_payroll": 6
+      },
+      {
+        "role": "stage",
+        "shifts_per_week": 28,
+        "busiest_day_people": 4,
+        "people_for_rest_days": 5,
+        "extra_for_absence": 1,
+        "people_on_payroll": 6
+      }
+    ]
+  },
+  "absence_buffer": [
+    {
+      "needed": 2,
+      "absence_rate": 0.034,
+      "roster_for_95pct": 3
+    },
+    {
+      "needed": 2,
+      "absence_rate": 0.05,
+      "roster_for_95pct": 3
+    },
+    {
+      "needed": 2,
+      "absence_rate": 0.08,
+      "roster_for_95pct": 3
+    },
+    {
+      "needed": 6,
+      "absence_rate": 0.034,
+      "roster_for_95pct": 7
+    },
+    {
+      "needed": 6,
+      "absence_rate": 0.05,
+      "roster_for_95pct": 7
+    },
+    {
+      "needed": 6,
+      "absence_rate": 0.08,
+      "roster_for_95pct": 8
+    },
+    {
+      "needed": 12,
+      "absence_rate": 0.034,
+      "roster_for_95pct": 14
+    },
+    {
+      "needed": 12,
+      "absence_rate": 0.05,
+      "roster_for_95pct": 14
+    },
+    {
+      "needed": 12,
+      "absence_rate": 0.08,
+      "roster_for_95pct": 15
+    },
+    {
+      "needed": 15,
+      "absence_rate": 0.034,
+      "roster_for_95pct": 17
+    },
+    {
+      "needed": 15,
+      "absence_rate": 0.05,
+      "roster_for_95pct": 18
+    },
+    {
+      "needed": 15,
+      "absence_rate": 0.08,
+      "roster_for_95pct": 19
+    }
+  ],
+  "realism": {
+    "break_plan": [
+      [
+        150,
+        30
+      ],
+      [
+        300,
+        30
+      ]
+    ],
+    "break_waves": 2,
+    "absence_rate": 0.034,
+    "new_hire_share": 0.1,
+    "sorter_mtbf_h": 8.0
+  }
+}

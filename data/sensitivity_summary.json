@@ -1,0 +1,47 @@
+{
+  "p_backlog_aed": 0.05,
+  "penalties": [
+    0,
+    5,
+    10,
+    20,
+    50,
+    100,
+    140,
+    160,
+    200,
+    300
+  ],
+  "val_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "time_limit_s": 30,
+  "same_demand_scenarios": [
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S19",
+    "S20",
+    "S26",
+    "S27",
+    "S31"
+  ],
+  "max_dock_to_stock_h": 3.1,
+  "excluded_inbound_overload": [
+    "S08",
+    "S09"
+  ]
+}

@@ -1,0 +1,1113 @@
+{
+ "method": "greedy simulation search (tools/game_reference.js)",
+ "evaluations": 257,
+ "seconds": 91.909,
+ "levels": [
+  {
+   "id": 1,
+   "today": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9555849555849556,
+    "late": 940,
+    "cost": 95973.91015251506,
+    "orders": 21164,
+    "compliance": 1,
+    "util": {
+     "pick": 0.8956702133889132,
+     "pack": 0.8437682593185157,
+     "sort": 0.5390983745513415,
+     "stage": 0.6780291630344886
+    },
+    "jams": 12
+   },
+   "coach": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 12,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 1,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9922982422982423,
+    "late": 163,
+    "cost": 96004.62460590445,
+    "orders": 21164,
+    "compliance": 1,
+    "util": {
+     "pick": 0.8552114836803311,
+     "pack": 0.8438087387368933,
+     "sort": 0.7188177657782107,
+     "stage": 0.677922798801051
+    },
+    "jams": 12
+   },
+   "budget": 100000,
+   "steps": [
+    {
+     "change": "today's staffing",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9555849555849556,
+     "late": 940,
+     "cost": 95973.91015251506,
+     "orders": 21164,
+     "compliance": 1,
+     "util": {
+      "pick": 0.8956702133889132,
+      "pack": 0.8437682593185157,
+      "sort": 0.5390983745513415,
+      "stage": 0.6780291630344886
+     },
+     "jams": 12
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 12,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.997968247968248,
+     "late": 43,
+     "cost": 97684.45062704172,
+     "orders": 21164,
+     "compliance": 1,
+     "util": {
+      "pick": 0.8552114836803311,
+      "pack": 0.8438087387368933,
+      "sort": 0.5390959582028183,
+      "stage": 0.6779733650486869
+     },
+     "jams": 12
+    },
+    {
+     "change": "-1 sorters A",
+     "plan": {
+      "pickA": 12,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 1,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9922982422982423,
+     "late": 163,
+     "cost": 96004.62460590445,
+     "orders": 21164,
+     "compliance": 1,
+     "util": {
+      "pick": 0.8552114836803311,
+      "pack": 0.8438087387368933,
+      "sort": 0.7188177657782107,
+      "stage": 0.677922798801051
+     },
+     "jams": 12
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "today": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.6853906395674063,
+    "late": 6749,
+    "cost": 95952.52272636659,
+    "orders": 21452,
+    "compliance": 1,
+    "util": {
+     "pick": 0.9685956328117304,
+     "pack": 0.8409191069936556,
+     "sort": 0.5912488521614507,
+     "stage": 0.7141421350587424
+    },
+    "jams": 11
+   },
+   "coach": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 12,
+     "packA": 7,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 3,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9922617937721424,
+    "late": 166,
+    "cost": 100995.23844418411,
+    "orders": 21452,
+    "compliance": 1,
+    "util": {
+     "pick": 0.9360739976696796,
+     "pack": 0.7717675478472295,
+     "sort": 0.5912975078025725,
+     "stage": 0.5579517496122282
+    },
+    "jams": 11
+   },
+   "budget": 105500,
+   "steps": [
+    {
+     "change": "today's staffing",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.6853906395674063,
+     "late": 6749,
+     "cost": 95952.52272636659,
+     "orders": 21452,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9685956328117304,
+      "pack": 0.8409191069936556,
+      "sort": 0.5912488521614507,
+      "stage": 0.7141421350587424
+     },
+     "jams": 11
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 12,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.8896140220026105,
+     "late": 2368,
+     "cost": 97633.43317364807,
+     "orders": 21452,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9361546568801781,
+      "pack": 0.8408681487129593,
+      "sort": 0.591335031924437,
+      "stage": 0.7142059794849835
+     },
+     "jams": 11
+    },
+    {
+     "change": "+1 stagers A",
+     "plan": {
+      "pickA": 12,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 3,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9712847286966251,
+     "late": 616,
+     "cost": 99313.68592892133,
+     "orders": 21452,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9361546568801781,
+      "pack": 0.8408681487129593,
+      "sort": 0.591335031924437,
+      "stage": 0.5579358090807904
+     },
+     "jams": 11
+    },
+    {
+     "change": "+1 packers A",
+     "plan": {
+      "pickA": 12,
+      "pickB": 12,
+      "packA": 7,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 3,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9922617937721424,
+     "late": 166,
+     "cost": 100995.23844418411,
+     "orders": 21452,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9360739976696796,
+      "pack": 0.7717675478472295,
+      "sort": 0.5912975078025725,
+      "stage": 0.5579517496122282
+     },
+     "jams": 11
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "today": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.2462012493668749,
+    "late": 17859,
+    "cost": 95960.85049099881,
+    "orders": 23692,
+    "compliance": 1,
+    "util": {
+     "pick": 0.9992321542748247,
+     "pack": 0.8982419135623156,
+     "sort": 0.608456433635783,
+     "stage": 0.7077206187438576
+    },
+    "jams": 13
+   },
+   "coach": {
+    "plan": {
+     "pickA": 13,
+     "pickB": 13,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": true,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9822724970454162,
+    "late": 420,
+    "cost": 101629.73709029696,
+    "orders": 23692,
+    "compliance": 1,
+    "util": {
+     "pick": 0.8804773185911976,
+     "pack": 0.8998149660140471,
+     "sort": 0.6265726896509966,
+     "stage": 0.7287087033398633
+    },
+    "jams": 13
+   },
+   "budget": 106000,
+   "steps": [
+    {
+     "change": "today's staffing",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.2462012493668749,
+     "late": 17859,
+     "cost": 95960.85049099881,
+     "orders": 23692,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9992321542748247,
+      "pack": 0.8982419135623156,
+      "sort": 0.608456433635783,
+      "stage": 0.7077206187438576
+     },
+     "jams": 13
+    },
+    {
+     "change": "training on",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.4105605267600878,
+     "late": 13965,
+     "cost": 96558.63194788463,
+     "orders": 23692,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9970894618799878,
+      "pack": 0.896979676877605,
+      "sort": 0.6259180562762048,
+      "stage": 0.7282864213338371
+     },
+     "jams": 13
+    },
+    {
+     "change": "+1 pickers A",
+     "plan": {
+      "pickA": 13,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.7183015363835894,
+     "late": 6674,
+     "cost": 98260.97211031249,
+     "orders": 23692,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9548571918537518,
+      "pack": 0.8994391267281714,
+      "sort": 0.6274113559009455,
+      "stage": 0.72990826003955
+     },
+     "jams": 13
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 13,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9125021104170185,
+     "late": 2073,
+     "cost": 99949.27848737028,
+     "orders": 23692,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9167427475747428,
+      "pack": 0.8988136676100782,
+      "sort": 0.6264781264948039,
+      "stage": 0.728664178919996
+     },
+     "jams": 13
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 13,
+      "pickB": 13,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9822724970454162,
+     "late": 420,
+     "cost": 101629.73709029696,
+     "orders": 23692,
+     "compliance": 1,
+     "util": {
+      "pick": 0.8804773185911976,
+      "pack": 0.8998149660140471,
+      "sort": 0.6265726896509966,
+      "stage": 0.7287087033398633
+     },
+     "jams": 13
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "today": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9476825515247599,
+    "late": 1122,
+    "cost": 95965.97507459916,
+    "orders": 21446,
+    "compliance": 1,
+    "util": {
+     "pick": 0.889709438595782,
+     "pack": 0.8496163667453581,
+     "sort": 0.55089940290065,
+     "stage": 0.7228390591818018
+    },
+    "jams": 42
+   },
+   "coach": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 3,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9940315210295626,
+    "late": 128,
+    "cost": 97645.93750472162,
+    "orders": 21446,
+    "compliance": 1,
+    "util": {
+     "pick": 0.889709438595782,
+     "pack": 0.8496163667453581,
+     "sort": 0.55089940290065,
+     "stage": 0.5647236057413682
+    },
+    "jams": 42
+   },
+   "budget": 102000,
+   "steps": [
+    {
+     "change": "today's staffing",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9476825515247599,
+     "late": 1122,
+     "cost": 95965.97507459916,
+     "orders": 21446,
+     "compliance": 1,
+     "util": {
+      "pick": 0.889709438595782,
+      "pack": 0.8496163667453581,
+      "sort": 0.55089940290065,
+      "stage": 0.7228390591818018
+     },
+     "jams": 42
+    },
+    {
+     "change": "+1 stagers A",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 3,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9940315210295626,
+     "late": 128,
+     "cost": 97645.93750472162,
+     "orders": 21446,
+     "compliance": 1,
+     "util": {
+      "pick": 0.889709438595782,
+      "pack": 0.8496163667453581,
+      "sort": 0.55089940290065,
+      "stage": 0.5647236057413682
+     },
+     "jams": 42
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "today": {
+    "plan": {
+     "pickA": 12,
+     "pickB": 11,
+     "packA": 6,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 2,
+     "early": 0,
+     "night": 0,
+     "breaks": "waves",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.23475598086124402,
+    "late": 19992,
+    "cost": 95940.86620194823,
+    "orders": 26125,
+    "compliance": 1,
+    "util": {
+     "pick": 0.995898033430283,
+     "pack": 0.8630642749961974,
+     "sort": 0.6061419438663935,
+     "stage": 0.7265260113298605
+    },
+    "jams": 18
+   },
+   "coach": {
+    "plan": {
+     "pickA": 15,
+     "pickB": 13,
+     "packA": 7,
+     "packB": 6,
+     "sortA": 2,
+     "sortB": 2,
+     "stageA": 2,
+     "stageB": 3,
+     "early": 0,
+     "night": 0,
+     "breaks": "truck",
+     "training": false,
+     "maintenance": false,
+     "rule": "cutoff"
+    },
+    "on_time": 0.9921148325358852,
+    "late": 206,
+    "cost": 107743.95342885348,
+    "orders": 26125,
+    "compliance": 1,
+    "util": {
+     "pick": 0.9228247416034282,
+     "pack": 0.9190037462436931,
+     "sort": 0.6942668813718351,
+     "stage": 0.6570378284489692
+    },
+    "jams": 18
+   },
+   "budget": 112500,
+   "steps": [
+    {
+     "change": "today's staffing",
+     "plan": {
+      "pickA": 12,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.23475598086124402,
+     "late": 19992,
+     "cost": 95940.86620194823,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.995898033430283,
+      "pack": 0.8630642749961974,
+      "sort": 0.6061419438663935,
+      "stage": 0.7265260113298605
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 pickers A",
+     "plan": {
+      "pickA": 13,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "waves",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.3123827751196172,
+     "late": 17964,
+     "cost": 97643.0768514531,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9919931297964125,
+      "pack": 0.8999221613028208,
+      "sort": 0.6309989471133693,
+      "stage": 0.7576793888686111
+     },
+     "jams": 18
+    },
+    {
+     "change": "breaks: after the trucks leave",
+     "plan": {
+      "pickA": 13,
+      "pickB": 11,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.31977033492822965,
+     "late": 17771,
+     "cost": 97630.50921205785,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9899843579016011,
+      "pack": 0.8982736043038839,
+      "sort": 0.6298699659601377,
+      "stage": 0.7561250172015334
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 13,
+      "pickB": 12,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.4383157894736842,
+     "late": 14674,
+     "cost": 99325.55646754477,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9896787954296892,
+      "pack": 0.93676035911806,
+      "sort": 0.6590146227646605,
+      "stage": 0.7904035393389355
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 pickers B",
+     "plan": {
+      "pickA": 13,
+      "pickB": 13,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.6934354066985646,
+     "late": 8009,
+     "cost": 101028.37762350701,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9885016896718111,
+      "pack": 0.975460948045463,
+      "sort": 0.6877180311314575,
+      "stage": 0.8235860721527465
+     },
+     "jams": 18
+    },
+    {
+     "change": "training on",
+     "plan": {
+      "pickA": 13,
+      "pickB": 13,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.75088995215311,
+     "late": 6508,
+     "cost": 101593.09238372251,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9857130682996177,
+      "pack": 0.9716935974288419,
+      "sort": 0.6712054943031313,
+      "stage": 0.8289008940285495
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 pickers A",
+     "plan": {
+      "pickA": 14,
+      "pickB": 13,
+      "packA": 6,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.807311004784689,
+     "late": 5034,
+     "cost": 103298.30969537814,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9478134002596759,
+      "pack": 0.9753806913135132,
+      "sort": 0.6736220300360448,
+      "stage": 0.8340465700909765
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 packers A",
+     "plan": {
+      "pickA": 14,
+      "pickB": 13,
+      "packA": 7,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9159808612440191,
+     "late": 2195,
+     "cost": 104977.85963295827,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9476805585499737,
+      "pack": 0.9086936328477189,
+      "sort": 0.6735791052852613,
+      "stage": 0.8340094441550323
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 pickers A",
+     "plan": {
+      "pickA": 15,
+      "pickB": 13,
+      "packA": 7,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 2,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.965933014354067,
+     "late": 890,
+     "cost": 106674.45726585099,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9117270249120574,
+      "pack": 0.9088135822366784,
+      "sort": 0.6733904112288739,
+      "stage": 0.8338861981440907
+     },
+     "jams": 18
+    },
+    {
+     "change": "+1 stagers B",
+     "plan": {
+      "pickA": 15,
+      "pickB": 13,
+      "packA": 7,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 3,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": true,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9985837320574162,
+     "late": 37,
+     "cost": 108353.84442071144,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9117270249120574,
+      "pack": 0.9088135822366784,
+      "sort": 0.6733904112288739,
+      "stage": 0.6570896806646883
+     },
+     "jams": 18
+    },
+    {
+     "change": "training off",
+     "plan": {
+      "pickA": 15,
+      "pickB": 13,
+      "packA": 7,
+      "packB": 6,
+      "sortA": 2,
+      "sortB": 2,
+      "stageA": 2,
+      "stageB": 3,
+      "early": 0,
+      "night": 0,
+      "breaks": "truck",
+      "training": false,
+      "maintenance": false,
+      "rule": "cutoff"
+     },
+     "on_time": 0.9921148325358852,
+     "late": 206,
+     "cost": 107743.95342885348,
+     "orders": 26125,
+     "compliance": 1,
+     "util": {
+      "pick": 0.9228247416034282,
+      "pack": 0.9190037462436931,
+      "sort": 0.6942668813718351,
+      "stage": 0.6570378284489692
+     },
+     "jams": 18
+    }
+   ]
+  }
+ ],
+ "key": "94f69bd1c115795771f70df64fd20a3bd3ace9a5029d88b076449a0d8946f2f4"
+}

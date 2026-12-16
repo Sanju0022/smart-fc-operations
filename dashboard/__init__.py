@@ -1,0 +1,1 @@
+"""Smart FC Streamlit dashboard."""

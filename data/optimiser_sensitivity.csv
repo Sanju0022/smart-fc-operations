@@ -1,0 +1,20 @@
+case,parameter,value,solve_s,feasible,status,mip_gap,pick_shifts,pack_shifts,sort_shifts,stage_shifts,model_cost_week_aed,night_shifts,early_shifts,delta_cost_vs_base_aed,sim_on_time,sim_on_time_min,sim_weeks_ge_98,sim_cost_aed,sim_weeks
+Base (recommended plan),base,-,30.349708795547485,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.07040229885057471,169.0,90.0,41.0,48.0,83520.0,0.0,58.0,0.0,0.9981142733000217,0.9905713665001086,5.0,107251.01614712291,5.0
+Target utilisation 85%,target_utilisation,0.85,30.27319884300232,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.03954423592493266,186.0,96.0,43.0,47.0,89519.99999999997,4.0,59.0,5999.999999999971,,,,,
+Target utilisation 88%,target_utilisation,0.88,30.338266372680664,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.0335195530726257,180.0,94.0,41.0,43.0,85920.0,0.0,53.0,2400.0,,,,,
+Target utilisation 91%,target_utilisation,0.91,30.32258915901184,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.050533807829181494,174.0,92.0,40.0,45.0,84300.0,1.0,69.0,780.0,,,,,
+Target utilisation 97%,target_utilisation,0.97,30.246887922286987,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.0533033033033033,164.0,86.0,40.0,43.0,79920.0,0.0,37.0,-3600.0,,,,,
+Demand -10%,demand,0.9,30.240654706954956,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.06289808917197452,152.0,79.0,39.0,44.0,75360.0,0.0,63.0,-8160.0,0.9833194303149295,0.9337915013067467,4.0,99079.89488686647,5.0
+Demand +10%,demand,1.1,30.255958557128906,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.05116279069767442,186.0,97.0,44.0,48.0,90300.0,5.0,48.0,6780.0,0.9891416627224967,0.9506383994272304,4.0,114053.60164704741,5.0
+Demand +20%,demand,1.2,2.005650520324707,False,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,,,,,,,,,,
+Demand +30%,demand,1.3,0.5302829742431641,False,The problem is infeasible. (HiGHS Status 8: model_status is Infeasible; primal_status is None),,,,,,,,,,,,,,
+Pick time -10%,pick_minutes,0.9,30.27097725868225,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.06574923547400612,152.0,90.0,40.0,45.0,78480.0,0.0,35.0,-5040.0,,,,,
+Pick time +10%,pick_minutes,1.1,30.252222776412964,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.047050561797752806,186.0,86.0,39.0,45.0,85440.0,0.0,39.0,1920.0,,,,,
+Pick buffer 15 min before truck,pick_buffer_min,15,30.295105695724487,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.07040229885057471,169.0,90.0,41.0,48.0,83520.0,0.0,58.0,0.0,,,,,
+Pick buffer 60 min before truck,pick_buffer_min,60,30.345959901809692,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.04796511627906977,170.0,87.0,41.0,46.0,82560.0,0.0,41.0,-960.0,,,,,
+Max 16 pickers at once,max_pickers,16,30.265312433242798,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.04835164835164835,170.0,90.0,39.0,42.0,81900.0,1.0,50.0,-1620.0,,,,,
+Max 24 pickers at once,max_pickers,24,30.356736660003662,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.049853372434016247,168.0,89.0,40.0,44.0,81839.99999999988,0.0,71.0,-1680.0000000001164,,,,,
+Night premium 0%,night_premium,0.0,30.35407328605652,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.05813953488372093,168.0,88.0,43.0,45.0,82560.0,40.0,16.0,-960.0,,,,,
+Night premium 50%,night_premium,0.5,30.318679809570312,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.060781476121562955,169.0,88.0,40.0,48.0,82920.0,1.0,55.0,-600.0,,,,,
+Labour rate AED 25/h,labour_rate,25.0,0.0,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.07040229885057471,169.0,90.0,41.0,48.0,69600.0,0.0,58.0,-13920.0,,,,,
+Labour rate AED 35/h,labour_rate,35.0,0.0,True,Time limit reached. (HiGHS Status 13: Time limit reached),0.07040229885057471,169.0,90.0,41.0,48.0,97440.0,0.0,58.0,13920.0,,,,,

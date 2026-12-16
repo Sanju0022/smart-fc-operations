@@ -1,0 +1,2 @@
+orders,units,on_time_rate,late_orders,avg_click_to_ship_h,p90_click_to_ship_h,avg_click_to_ready_h,pick_accuracy,pack_first_pass_yield,carton_damage_rate,avg_dock_to_stock_h,paid_labor_hours,labor_cost_aed,labor_cost_per_order_aed,units_per_paid_hour
+64379,116911,0.8686372885568275,8457,6.232200773003273,13.664488395305337,3.8688074021983963,0.9901365352055794,0.9947964398328648,0.0196514012303486,2.434087448002644,9596.35375062396,287890.6125187188,4.471809324759919,12.182856430485211

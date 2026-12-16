@@ -1,0 +1,2689 @@
+model,week,weekday,hour,date,actual,forecast
+Seasonal naive (last week),-3,0,0,2026-10-12,76,87.0
+Seasonal naive (last week),-3,0,1,2026-10-12,43,48.0
+Seasonal naive (last week),-3,0,2,2026-10-12,25,12.0
+Seasonal naive (last week),-3,0,3,2026-10-12,11,13.0
+Seasonal naive (last week),-3,0,4,2026-10-12,5,5.0
+Seasonal naive (last week),-3,0,5,2026-10-12,12,4.0
+Seasonal naive (last week),-3,0,6,2026-10-12,11,13.0
+Seasonal naive (last week),-3,0,7,2026-10-12,36,40.0
+Seasonal naive (last week),-3,0,8,2026-10-12,118,98.0
+Seasonal naive (last week),-3,0,9,2026-10-12,159,187.0
+Seasonal naive (last week),-3,0,10,2026-10-12,219,224.0
+Seasonal naive (last week),-3,0,11,2026-10-12,214,215.0
+Seasonal naive (last week),-3,0,12,2026-10-12,181,215.0
+Seasonal naive (last week),-3,0,13,2026-10-12,246,218.0
+Seasonal naive (last week),-3,0,14,2026-10-12,238,228.0
+Seasonal naive (last week),-3,0,15,2026-10-12,257,244.0
+Seasonal naive (last week),-3,0,16,2026-10-12,232,244.0
+Seasonal naive (last week),-3,0,17,2026-10-12,199,217.0
+Seasonal naive (last week),-3,0,18,2026-10-12,219,207.0
+Seasonal naive (last week),-3,0,19,2026-10-12,199,206.0
+Seasonal naive (last week),-3,0,20,2026-10-12,234,201.0
+Seasonal naive (last week),-3,0,21,2026-10-12,215,239.0
+Seasonal naive (last week),-3,0,22,2026-10-12,228,187.0
+Seasonal naive (last week),-3,0,23,2026-10-12,133,159.0
+Seasonal naive (last week),-3,1,0,2026-10-13,92,79.0
+Seasonal naive (last week),-3,1,1,2026-10-13,42,41.0
+Seasonal naive (last week),-3,1,2,2026-10-13,19,19.0
+Seasonal naive (last week),-3,1,3,2026-10-13,6,12.0
+Seasonal naive (last week),-3,1,4,2026-10-13,5,8.0
+Seasonal naive (last week),-3,1,5,2026-10-13,5,8.0
+Seasonal naive (last week),-3,1,6,2026-10-13,13,23.0
+Seasonal naive (last week),-3,1,7,2026-10-13,39,57.0
+Seasonal naive (last week),-3,1,8,2026-10-13,110,97.0
+Seasonal naive (last week),-3,1,9,2026-10-13,163,140.0
+Seasonal naive (last week),-3,1,10,2026-10-13,206,220.0
+Seasonal naive (last week),-3,1,11,2026-10-13,238,211.0
+Seasonal naive (last week),-3,1,12,2026-10-13,197,235.0
+Seasonal naive (last week),-3,1,13,2026-10-13,236,240.0
+Seasonal naive (last week),-3,1,14,2026-10-13,246,203.0
+Seasonal naive (last week),-3,1,15,2026-10-13,245,236.0
+Seasonal naive (last week),-3,1,16,2026-10-13,281,233.0
+Seasonal naive (last week),-3,1,17,2026-10-13,206,212.0
+Seasonal naive (last week),-3,1,18,2026-10-13,208,206.0
+Seasonal naive (last week),-3,1,19,2026-10-13,187,192.0
+Seasonal naive (last week),-3,1,20,2026-10-13,211,219.0
+Seasonal naive (last week),-3,1,21,2026-10-13,193,254.0
+Seasonal naive (last week),-3,1,22,2026-10-13,191,199.0
+Seasonal naive (last week),-3,1,23,2026-10-13,127,129.0
+Seasonal naive (last week),-3,2,0,2026-10-14,76,75.0
+Seasonal naive (last week),-3,2,1,2026-10-14,36,40.0
+Seasonal naive (last week),-3,2,2,2026-10-14,19,16.0
+Seasonal naive (last week),-3,2,3,2026-10-14,7,16.0
+Seasonal naive (last week),-3,2,4,2026-10-14,10,5.0
+Seasonal naive (last week),-3,2,5,2026-10-14,5,3.0
+Seasonal naive (last week),-3,2,6,2026-10-14,19,19.0
+Seasonal naive (last week),-3,2,7,2026-10-14,48,45.0
+Seasonal naive (last week),-3,2,8,2026-10-14,90,80.0
+Seasonal naive (last week),-3,2,9,2026-10-14,160,171.0
+Seasonal naive (last week),-3,2,10,2026-10-14,191,223.0
+Seasonal naive (last week),-3,2,11,2026-10-14,244,192.0
+Seasonal naive (last week),-3,2,12,2026-10-14,216,205.0
+Seasonal naive (last week),-3,2,13,2026-10-14,223,249.0
+Seasonal naive (last week),-3,2,14,2026-10-14,228,218.0
+Seasonal naive (last week),-3,2,15,2026-10-14,211,220.0
+Seasonal naive (last week),-3,2,16,2026-10-14,236,207.0
+Seasonal naive (last week),-3,2,17,2026-10-14,217,203.0
+Seasonal naive (last week),-3,2,18,2026-10-14,197,161.0
+Seasonal naive (last week),-3,2,19,2026-10-14,200,218.0
+Seasonal naive (last week),-3,2,20,2026-10-14,188,193.0
+Seasonal naive (last week),-3,2,21,2026-10-14,186,209.0
+Seasonal naive (last week),-3,2,22,2026-10-14,193,190.0
+Seasonal naive (last week),-3,2,23,2026-10-14,148,129.0
+Seasonal naive (last week),-3,3,0,2026-10-15,71,85.0
+Seasonal naive (last week),-3,3,1,2026-10-15,36,49.0
+Seasonal naive (last week),-3,3,2,2026-10-15,20,17.0
+Seasonal naive (last week),-3,3,3,2026-10-15,9,14.0
+Seasonal naive (last week),-3,3,4,2026-10-15,11,11.0
+Seasonal naive (last week),-3,3,5,2026-10-15,7,9.0
+Seasonal naive (last week),-3,3,6,2026-10-15,7,24.0
+Seasonal naive (last week),-3,3,7,2026-10-15,39,63.0
+Seasonal naive (last week),-3,3,8,2026-10-15,83,146.0
+Seasonal naive (last week),-3,3,9,2026-10-15,154,184.0
+Seasonal naive (last week),-3,3,10,2026-10-15,213,254.0
+Seasonal naive (last week),-3,3,11,2026-10-15,207,292.0
+Seasonal naive (last week),-3,3,12,2026-10-15,198,255.0
+Seasonal naive (last week),-3,3,13,2026-10-15,202,304.0
+Seasonal naive (last week),-3,3,14,2026-10-15,210,287.0
+Seasonal naive (last week),-3,3,15,2026-10-15,217,263.0
+Seasonal naive (last week),-3,3,16,2026-10-15,214,273.0
+Seasonal naive (last week),-3,3,17,2026-10-15,190,239.0
+Seasonal naive (last week),-3,3,18,2026-10-15,190,234.0
+Seasonal naive (last week),-3,3,19,2026-10-15,204,262.0
+Seasonal naive (last week),-3,3,20,2026-10-15,199,282.0
+Seasonal naive (last week),-3,3,21,2026-10-15,189,275.0
+Seasonal naive (last week),-3,3,22,2026-10-15,187,229.0
+Seasonal naive (last week),-3,3,23,2026-10-15,141,177.0
+Seasonal naive (last week),-3,4,0,2026-10-16,84,61.0
+Seasonal naive (last week),-3,4,1,2026-10-16,38,39.0
+Seasonal naive (last week),-3,4,2,2026-10-16,20,13.0
+Seasonal naive (last week),-3,4,3,2026-10-16,7,8.0
+Seasonal naive (last week),-3,4,4,2026-10-16,4,7.0
+Seasonal naive (last week),-3,4,5,2026-10-16,10,7.0
+Seasonal naive (last week),-3,4,6,2026-10-16,15,19.0
+Seasonal naive (last week),-3,4,7,2026-10-16,37,29.0
+Seasonal naive (last week),-3,4,8,2026-10-16,87,98.0
+Seasonal naive (last week),-3,4,9,2026-10-16,145,153.0
+Seasonal naive (last week),-3,4,10,2026-10-16,174,196.0
+Seasonal naive (last week),-3,4,11,2026-10-16,197,191.0
+Seasonal naive (last week),-3,4,12,2026-10-16,189,192.0
+Seasonal naive (last week),-3,4,13,2026-10-16,187,182.0
+Seasonal naive (last week),-3,4,14,2026-10-16,202,211.0
+Seasonal naive (last week),-3,4,15,2026-10-16,169,226.0
+Seasonal naive (last week),-3,4,16,2026-10-16,200,186.0
+Seasonal naive (last week),-3,4,17,2026-10-16,201,176.0
+Seasonal naive (last week),-3,4,18,2026-10-16,184,190.0
+Seasonal naive (last week),-3,4,19,2026-10-16,184,198.0
+Seasonal naive (last week),-3,4,20,2026-10-16,184,213.0
+Seasonal naive (last week),-3,4,21,2026-10-16,170,218.0
+Seasonal naive (last week),-3,4,22,2026-10-16,162,187.0
+Seasonal naive (last week),-3,4,23,2026-10-16,108,131.0
+Seasonal naive (last week),-3,5,0,2026-10-17,59,46.0
+Seasonal naive (last week),-3,5,1,2026-10-17,26,21.0
+Seasonal naive (last week),-3,5,2,2026-10-17,14,6.0
+Seasonal naive (last week),-3,5,3,2026-10-17,8,4.0
+Seasonal naive (last week),-3,5,4,2026-10-17,6,6.0
+Seasonal naive (last week),-3,5,5,2026-10-17,5,3.0
+Seasonal naive (last week),-3,5,6,2026-10-17,10,18.0
+Seasonal naive (last week),-3,5,7,2026-10-17,25,36.0
+Seasonal naive (last week),-3,5,8,2026-10-17,66,73.0
+Seasonal naive (last week),-3,5,9,2026-10-17,115,136.0
+Seasonal naive (last week),-3,5,10,2026-10-17,152,117.0
+Seasonal naive (last week),-3,5,11,2026-10-17,138,146.0
+Seasonal naive (last week),-3,5,12,2026-10-17,129,142.0
+Seasonal naive (last week),-3,5,13,2026-10-17,143,171.0
+Seasonal naive (last week),-3,5,14,2026-10-17,152,157.0
+Seasonal naive (last week),-3,5,15,2026-10-17,128,135.0
+Seasonal naive (last week),-3,5,16,2026-10-17,149,160.0
+Seasonal naive (last week),-3,5,17,2026-10-17,134,149.0
+Seasonal naive (last week),-3,5,18,2026-10-17,158,150.0
+Seasonal naive (last week),-3,5,19,2026-10-17,141,138.0
+Seasonal naive (last week),-3,5,20,2026-10-17,145,155.0
+Seasonal naive (last week),-3,5,21,2026-10-17,158,168.0
+Seasonal naive (last week),-3,5,22,2026-10-17,135,131.0
+Seasonal naive (last week),-3,5,23,2026-10-17,96,102.0
+Seasonal naive (last week),-3,6,0,2026-10-18,62,56.0
+Seasonal naive (last week),-3,6,1,2026-10-18,35,31.0
+Seasonal naive (last week),-3,6,2,2026-10-18,14,14.0
+Seasonal naive (last week),-3,6,3,2026-10-18,3,9.0
+Seasonal naive (last week),-3,6,4,2026-10-18,9,5.0
+Seasonal naive (last week),-3,6,5,2026-10-18,4,8.0
+Seasonal naive (last week),-3,6,6,2026-10-18,14,19.0
+Seasonal naive (last week),-3,6,7,2026-10-18,27,36.0
+Seasonal naive (last week),-3,6,8,2026-10-18,66,76.0
+Seasonal naive (last week),-3,6,9,2026-10-18,120,120.0
+Seasonal naive (last week),-3,6,10,2026-10-18,147,156.0
+Seasonal naive (last week),-3,6,11,2026-10-18,187,172.0
+Seasonal naive (last week),-3,6,12,2026-10-18,161,161.0
+Seasonal naive (last week),-3,6,13,2026-10-18,176,169.0
+Seasonal naive (last week),-3,6,14,2026-10-18,181,155.0
+Seasonal naive (last week),-3,6,15,2026-10-18,146,181.0
+Seasonal naive (last week),-3,6,16,2026-10-18,155,165.0
+Seasonal naive (last week),-3,6,17,2026-10-18,156,168.0
+Seasonal naive (last week),-3,6,18,2026-10-18,133,129.0
+Seasonal naive (last week),-3,6,19,2026-10-18,139,159.0
+Seasonal naive (last week),-3,6,20,2026-10-18,146,159.0
+Seasonal naive (last week),-3,6,21,2026-10-18,147,153.0
+Seasonal naive (last week),-3,6,22,2026-10-18,145,127.0
+Seasonal naive (last week),-3,6,23,2026-10-18,92,95.0
+4-week seasonal average,-3,0,0,2026-10-12,76,85.25
+4-week seasonal average,-3,0,1,2026-10-12,43,38.75
+4-week seasonal average,-3,0,2,2026-10-12,25,15.5
+4-week seasonal average,-3,0,3,2026-10-12,11,8.75
+4-week seasonal average,-3,0,4,2026-10-12,5,7.5
+4-week seasonal average,-3,0,5,2026-10-12,12,6.25
+4-week seasonal average,-3,0,6,2026-10-12,11,15.5
+4-week seasonal average,-3,0,7,2026-10-12,36,44.0
+4-week seasonal average,-3,0,8,2026-10-12,118,94.5
+4-week seasonal average,-3,0,9,2026-10-12,159,163.0
+4-week seasonal average,-3,0,10,2026-10-12,219,225.25
+4-week seasonal average,-3,0,11,2026-10-12,214,221.25
+4-week seasonal average,-3,0,12,2026-10-12,181,208.0
+4-week seasonal average,-3,0,13,2026-10-12,246,218.75
+4-week seasonal average,-3,0,14,2026-10-12,238,231.25
+4-week seasonal average,-3,0,15,2026-10-12,257,236.0
+4-week seasonal average,-3,0,16,2026-10-12,232,228.75
+4-week seasonal average,-3,0,17,2026-10-12,199,209.0
+4-week seasonal average,-3,0,18,2026-10-12,219,209.0
+4-week seasonal average,-3,0,19,2026-10-12,199,210.0
+4-week seasonal average,-3,0,20,2026-10-12,234,200.75
+4-week seasonal average,-3,0,21,2026-10-12,215,216.75
+4-week seasonal average,-3,0,22,2026-10-12,228,205.25
+4-week seasonal average,-3,0,23,2026-10-12,133,148.75
+4-week seasonal average,-3,1,0,2026-10-13,92,81.75
+4-week seasonal average,-3,1,1,2026-10-13,42,37.0
+4-week seasonal average,-3,1,2,2026-10-13,19,17.0
+4-week seasonal average,-3,1,3,2026-10-13,6,9.75
+4-week seasonal average,-3,1,4,2026-10-13,5,6.75
+4-week seasonal average,-3,1,5,2026-10-13,5,6.25
+4-week seasonal average,-3,1,6,2026-10-13,13,15.5
+4-week seasonal average,-3,1,7,2026-10-13,39,47.75
+4-week seasonal average,-3,1,8,2026-10-13,110,103.0
+4-week seasonal average,-3,1,9,2026-10-13,163,168.25
+4-week seasonal average,-3,1,10,2026-10-13,206,213.75
+4-week seasonal average,-3,1,11,2026-10-13,238,219.0
+4-week seasonal average,-3,1,12,2026-10-13,197,214.0
+4-week seasonal average,-3,1,13,2026-10-13,236,226.75
+4-week seasonal average,-3,1,14,2026-10-13,246,222.5
+4-week seasonal average,-3,1,15,2026-10-13,245,224.0
+4-week seasonal average,-3,1,16,2026-10-13,281,231.25
+4-week seasonal average,-3,1,17,2026-10-13,206,217.5
+4-week seasonal average,-3,1,18,2026-10-13,208,205.25
+4-week seasonal average,-3,1,19,2026-10-13,187,204.25
+4-week seasonal average,-3,1,20,2026-10-13,211,210.75
+4-week seasonal average,-3,1,21,2026-10-13,193,220.75
+4-week seasonal average,-3,1,22,2026-10-13,191,206.75
+4-week seasonal average,-3,1,23,2026-10-13,127,140.0
+4-week seasonal average,-3,2,0,2026-10-14,76,85.0
+4-week seasonal average,-3,2,1,2026-10-14,36,35.0
+4-week seasonal average,-3,2,2,2026-10-14,19,17.75
+4-week seasonal average,-3,2,3,2026-10-14,7,10.25
+4-week seasonal average,-3,2,4,2026-10-14,10,5.25
+4-week seasonal average,-3,2,5,2026-10-14,5,5.5
+4-week seasonal average,-3,2,6,2026-10-14,19,18.75
+4-week seasonal average,-3,2,7,2026-10-14,48,39.75
+4-week seasonal average,-3,2,8,2026-10-14,90,97.5
+4-week seasonal average,-3,2,9,2026-10-14,160,162.25
+4-week seasonal average,-3,2,10,2026-10-14,191,219.0
+4-week seasonal average,-3,2,11,2026-10-14,244,215.5
+4-week seasonal average,-3,2,12,2026-10-14,216,199.5
+4-week seasonal average,-3,2,13,2026-10-14,223,238.25
+4-week seasonal average,-3,2,14,2026-10-14,228,216.0
+4-week seasonal average,-3,2,15,2026-10-14,211,216.75
+4-week seasonal average,-3,2,16,2026-10-14,236,220.5
+4-week seasonal average,-3,2,17,2026-10-14,217,206.25
+4-week seasonal average,-3,2,18,2026-10-14,197,177.5
+4-week seasonal average,-3,2,19,2026-10-14,200,213.25
+4-week seasonal average,-3,2,20,2026-10-14,188,208.25
+4-week seasonal average,-3,2,21,2026-10-14,186,212.5
+4-week seasonal average,-3,2,22,2026-10-14,193,184.25
+4-week seasonal average,-3,2,23,2026-10-14,148,141.25
+4-week seasonal average,-3,3,0,2026-10-15,71,76.75
+4-week seasonal average,-3,3,1,2026-10-15,36,38.25
+4-week seasonal average,-3,3,2,2026-10-15,20,17.5
+4-week seasonal average,-3,3,3,2026-10-15,9,9.5
+4-week seasonal average,-3,3,4,2026-10-15,11,7.5
+4-week seasonal average,-3,3,5,2026-10-15,7,8.75
+4-week seasonal average,-3,3,6,2026-10-15,7,17.5
+4-week seasonal average,-3,3,7,2026-10-15,39,42.25
+4-week seasonal average,-3,3,8,2026-10-15,83,110.0
+4-week seasonal average,-3,3,9,2026-10-15,154,164.0
+4-week seasonal average,-3,3,10,2026-10-15,213,212.25
+4-week seasonal average,-3,3,11,2026-10-15,207,226.0
+4-week seasonal average,-3,3,12,2026-10-15,198,217.25
+4-week seasonal average,-3,3,13,2026-10-15,202,232.75
+4-week seasonal average,-3,3,14,2026-10-15,210,226.75
+4-week seasonal average,-3,3,15,2026-10-15,217,215.25
+4-week seasonal average,-3,3,16,2026-10-15,214,236.75
+4-week seasonal average,-3,3,17,2026-10-15,190,204.5
+4-week seasonal average,-3,3,18,2026-10-15,190,196.25
+4-week seasonal average,-3,3,19,2026-10-15,204,205.5
+4-week seasonal average,-3,3,20,2026-10-15,199,217.5
+4-week seasonal average,-3,3,21,2026-10-15,189,220.5
+4-week seasonal average,-3,3,22,2026-10-15,187,186.0
+4-week seasonal average,-3,3,23,2026-10-15,141,138.75
+4-week seasonal average,-3,4,0,2026-10-16,84,64.75
+4-week seasonal average,-3,4,1,2026-10-16,38,33.75
+4-week seasonal average,-3,4,2,2026-10-16,20,15.25
+4-week seasonal average,-3,4,3,2026-10-16,7,7.0
+4-week seasonal average,-3,4,4,2026-10-16,4,5.5
+4-week seasonal average,-3,4,5,2026-10-16,10,7.0
+4-week seasonal average,-3,4,6,2026-10-16,15,11.25
+4-week seasonal average,-3,4,7,2026-10-16,37,34.75
+4-week seasonal average,-3,4,8,2026-10-16,87,83.75
+4-week seasonal average,-3,4,9,2026-10-16,145,141.0
+4-week seasonal average,-3,4,10,2026-10-16,174,172.5
+4-week seasonal average,-3,4,11,2026-10-16,197,183.75
+4-week seasonal average,-3,4,12,2026-10-16,189,170.25
+4-week seasonal average,-3,4,13,2026-10-16,187,179.5
+4-week seasonal average,-3,4,14,2026-10-16,202,198.0
+4-week seasonal average,-3,4,15,2026-10-16,169,183.5
+4-week seasonal average,-3,4,16,2026-10-16,200,189.75
+4-week seasonal average,-3,4,17,2026-10-16,201,189.75
+4-week seasonal average,-3,4,18,2026-10-16,184,169.75
+4-week seasonal average,-3,4,19,2026-10-16,184,188.25
+4-week seasonal average,-3,4,20,2026-10-16,184,186.25
+4-week seasonal average,-3,4,21,2026-10-16,170,184.25
+4-week seasonal average,-3,4,22,2026-10-16,162,167.5
+4-week seasonal average,-3,4,23,2026-10-16,108,120.0
+4-week seasonal average,-3,5,0,2026-10-17,59,48.0
+4-week seasonal average,-3,5,1,2026-10-17,26,25.75
+4-week seasonal average,-3,5,2,2026-10-17,14,9.25
+4-week seasonal average,-3,5,3,2026-10-17,8,7.0
+4-week seasonal average,-3,5,4,2026-10-17,6,5.5
+4-week seasonal average,-3,5,5,2026-10-17,5,4.25
+4-week seasonal average,-3,5,6,2026-10-17,10,13.5
+4-week seasonal average,-3,5,7,2026-10-17,25,32.0
+4-week seasonal average,-3,5,8,2026-10-17,66,65.0
+4-week seasonal average,-3,5,9,2026-10-17,115,114.25
+4-week seasonal average,-3,5,10,2026-10-17,152,145.5
+4-week seasonal average,-3,5,11,2026-10-17,138,143.75
+4-week seasonal average,-3,5,12,2026-10-17,129,149.0
+4-week seasonal average,-3,5,13,2026-10-17,143,149.75
+4-week seasonal average,-3,5,14,2026-10-17,152,161.25
+4-week seasonal average,-3,5,15,2026-10-17,128,156.5
+4-week seasonal average,-3,5,16,2026-10-17,149,158.25
+4-week seasonal average,-3,5,17,2026-10-17,134,153.75
+4-week seasonal average,-3,5,18,2026-10-17,158,137.75
+4-week seasonal average,-3,5,19,2026-10-17,141,144.25
+4-week seasonal average,-3,5,20,2026-10-17,145,152.75
+4-week seasonal average,-3,5,21,2026-10-17,158,157.25
+4-week seasonal average,-3,5,22,2026-10-17,135,131.0
+4-week seasonal average,-3,5,23,2026-10-17,96,90.5
+4-week seasonal average,-3,6,0,2026-10-18,62,56.5
+4-week seasonal average,-3,6,1,2026-10-18,35,28.5
+4-week seasonal average,-3,6,2,2026-10-18,14,13.0
+4-week seasonal average,-3,6,3,2026-10-18,3,8.0
+4-week seasonal average,-3,6,4,2026-10-18,9,7.0
+4-week seasonal average,-3,6,5,2026-10-18,4,5.25
+4-week seasonal average,-3,6,6,2026-10-18,14,15.25
+4-week seasonal average,-3,6,7,2026-10-18,27,33.5
+4-week seasonal average,-3,6,8,2026-10-18,66,74.75
+4-week seasonal average,-3,6,9,2026-10-18,120,113.0
+4-week seasonal average,-3,6,10,2026-10-18,147,156.0
+4-week seasonal average,-3,6,11,2026-10-18,187,168.25
+4-week seasonal average,-3,6,12,2026-10-18,161,153.25
+4-week seasonal average,-3,6,13,2026-10-18,176,165.75
+4-week seasonal average,-3,6,14,2026-10-18,181,166.0
+4-week seasonal average,-3,6,15,2026-10-18,146,167.0
+4-week seasonal average,-3,6,16,2026-10-18,155,159.75
+4-week seasonal average,-3,6,17,2026-10-18,156,158.5
+4-week seasonal average,-3,6,18,2026-10-18,133,130.25
+4-week seasonal average,-3,6,19,2026-10-18,139,158.25
+4-week seasonal average,-3,6,20,2026-10-18,146,159.5
+4-week seasonal average,-3,6,21,2026-10-18,147,170.25
+4-week seasonal average,-3,6,22,2026-10-18,145,144.75
+4-week seasonal average,-3,6,23,2026-10-18,92,104.0
+Poisson regression,-3,0,0,2026-10-12,76,83.91860737440555
+Poisson regression,-3,0,1,2026-10-12,43,43.86786887193788
+Poisson regression,-3,0,2,2026-10-12,25,13.956949823421915
+Poisson regression,-3,0,3,2026-10-12,11,8.788956211974105
+Poisson regression,-3,0,4,2026-10-12,5,8.788956211974105
+Poisson regression,-3,0,5,2026-10-12,12,6.837219413193246
+Poisson regression,-3,0,6,2026-10-12,11,17.98447805768268
+Poisson regression,-3,0,7,2026-10-12,36,42.60107226918419
+Poisson regression,-3,0,8,2026-10-12,118,98.99068916891497
+Poisson regression,-3,0,9,2026-10-12,159,175.409095809406
+Poisson regression,-3,0,10,2026-10-12,219,220.75823604451233
+Poisson regression,-3,0,11,2026-10-12,214,229.5078597988113
+Poisson regression,-3,0,12,2026-10-12,181,216.7260502566865
+Poisson regression,-3,0,13,2026-10-12,246,227.66693850285083
+Poisson regression,-3,0,14,2026-10-12,238,239.97770909951163
+Poisson regression,-3,0,15,2026-10-12,257,233.53309812509372
+Poisson regression,-3,0,16,2026-10-12,232,239.86242370922565
+Poisson regression,-3,0,17,2026-10-12,199,219.0302121472982
+Poisson regression,-3,0,18,2026-10-12,219,214.4219785591103
+Poisson regression,-3,0,19,2026-10-12,199,209.69968297350889
+Poisson regression,-3,0,20,2026-10-12,234,218.68459190288468
+Poisson regression,-3,0,21,2026-10-12,215,217.9933437782063
+Poisson regression,-3,0,22,2026-10-12,228,209.58452853060427
+Poisson regression,-3,0,23,2026-10-12,133,148.12941040914194
+Poisson regression,-3,1,0,2026-10-13,92,84.14861508859379
+Poisson regression,-3,1,1,2026-10-13,42,41.45006890736067
+Poisson regression,-3,1,2,2026-10-13,19,17.29552806562867
+Poisson regression,-3,1,3,2026-10-13,6,8.674453444769407
+Poisson regression,-3,1,4,2026-10-13,5,6.3761932674042825
+Poisson regression,-3,1,5,2026-10-13,5,5.569860160867284
+Poisson regression,-3,1,6,2026-10-13,13,15.685418638504427
+Poisson regression,-3,1,7,2026-10-13,39,46.40273725849135
+Poisson regression,-3,1,8,2026-10-13,110,106.58388913823268
+Poisson regression,-3,1,9,2026-10-13,163,172.87686973746415
+Poisson regression,-3,1,10,2026-10-13,206,220.52784288950966
+Poisson regression,-3,1,11,2026-10-13,238,231.23318616413684
+Poisson regression,-3,1,12,2026-10-13,197,219.95184473963388
+Poisson regression,-3,1,13,2026-10-13,236,233.0731381361469
+Poisson regression,-3,1,14,2026-10-13,246,235.60306977571676
+Poisson regression,-3,1,15,2026-10-13,245,230.7731432278838
+Poisson regression,-3,1,16,2026-10-13,281,237.67399516665265
+Poisson regression,-3,1,17,2026-10-13,206,229.3928206670108
+Poisson regression,-3,1,18,2026-10-13,208,207.51195666830986
+Poisson regression,-3,1,19,2026-10-13,187,208.08763155429176
+Poisson regression,-3,1,20,2026-10-13,211,219.83664279639916
+Poisson regression,-3,1,21,2026-10-13,193,222.83156046349916
+Poisson regression,-3,1,22,2026-10-13,191,209.12392290488114
+Poisson regression,-3,1,23,2026-10-13,127,140.99962118793943
+Poisson regression,-3,2,0,2026-10-14,76,82.65354778611623
+Poisson regression,-3,2,1,2026-10-14,36,41.68021572128993
+Poisson regression,-3,2,2,2026-10-14,19,17.18064357235782
+Poisson regression,-3,2,3,2026-10-14,7,10.62096658799478
+Poisson regression,-3,2,4,2026-10-14,10,5.799950288812689
+Poisson regression,-3,2,5,2026-10-14,5,6.491482032209659
+Poisson regression,-3,2,6,2026-10-14,19,19.017010181684103
+Poisson regression,-3,2,7,2026-10-14,48,40.06978219928985
+Poisson regression,-3,2,8,2026-10-14,90,98.07004421326678
+Poisson regression,-3,2,9,2026-10-14,160,169.88373266385537
+Poisson regression,-3,2,10,2026-10-14,191,226.63113488879637
+Poisson regression,-3,2,11,2026-10-14,244,227.43677779587972
+Poisson regression,-3,2,12,2026-10-14,216,208.20277016447773
+Poisson regression,-3,2,13,2026-10-14,223,235.3730451784809
+Poisson regression,-3,2,14,2026-10-14,228,222.94673136730864
+Poisson regression,-3,2,15,2026-10-14,211,225.1346187329879
+Poisson regression,-3,2,16,2026-10-14,236,224.21349195408968
+Poisson regression,-3,2,17,2026-10-14,217,216.26522124808363
+Poisson regression,-3,2,18,2026-10-14,197,193.8176540254316
+Poisson regression,-3,2,19,2026-10-14,200,216.61084257327593
+Poisson regression,-3,2,20,2026-10-14,188,214.30678126076458
+Poisson regression,-3,2,21,2026-10-14,186,219.03021214729839
+Poisson regression,-3,2,22,2026-10-14,193,193.70260924244198
+Poisson regression,-3,2,23,2026-10-14,148,141.4596419598377
+Poisson regression,-3,3,0,2026-10-15,71,71.48093265318667
+Poisson regression,-3,3,1,2026-10-15,36,36.34702915563964
+Poisson regression,-3,3,2,2026-10-15,20,17.81074629084575
+Poisson regression,-3,3,3,2026-10-15,9,8.066129306166967
+Poisson regression,-3,3,4,2026-10-15,11,6.442823579157613
+Poisson regression,-3,3,5,2026-10-15,7,6.659835759397502
+Poisson regression,-3,3,6,2026-10-15,7,19.53959681855345
+Poisson regression,-3,3,7,2026-10-15,39,37.2132741747888
+Poisson regression,-3,3,8,2026-10-15,83,102.26680367828597
+Poisson regression,-3,3,9,2026-10-15,154,154.85378305620821
+Poisson regression,-3,3,10,2026-10-15,213,194.00555018781222
+Poisson regression,-3,3,11,2026-10-15,207,219.70917847343804
+Poisson regression,-3,3,12,2026-10-15,198,202.6827198427515
+Poisson regression,-3,3,13,2026-10-15,202,219.2756436798413
+Poisson regression,-3,3,14,2026-10-15,210,208.86677869408436
+Poisson regression,-3,3,15,2026-10-15,217,209.30070313785154
+Poisson regression,-3,3,16,2026-10-15,214,221.5519396917861
+Poisson regression,-3,3,17,2026-10-15,190,199.86215569328814
+Poisson regression,-3,3,18,2026-10-15,190,194.98150565276038
+Poisson regression,-3,3,19,2026-10-15,204,190.64429852882634
+Poisson regression,-3,3,20,2026-10-15,199,200.40454028173895
+Poisson regression,-3,3,21,2026-10-15,189,205.61205361482672
+Poisson regression,-3,3,22,2026-10-15,187,184.24808437609855
+Poisson regression,-3,3,23,2026-10-15,141,131.87567662988175
+Poisson regression,-3,4,0,2026-10-16,84,69.11160084577826
+Poisson regression,-3,4,1,2026-10-16,38,32.53866586338192
+Poisson regression,-3,4,2,2026-10-16,20,14.19041405653563
+Poisson regression,-3,4,3,2026-10-16,7,7.295809908123999
+Poisson regression,-3,4,4,2026-10-16,4,5.935318578521177
+Poisson regression,-3,4,5,2026-10-16,10,6.616065280941457
+Poisson regression,-3,4,6,2026-10-16,15,13.282799937903768
+Poisson regression,-3,4,7,2026-10-16,37,37.627417928774975
+Poisson regression,-3,4,8,2026-10-16,87,87.00697258261035
+Poisson regression,-3,4,9,2026-10-16,145,138.77285137014505
+Poisson regression,-3,4,10,2026-10-16,174,180.67974602143116
+Poisson regression,-3,4,11,2026-10-16,197,196.1971668858225
+Poisson regression,-3,4,12,2026-10-16,189,175.2426973944731
+Poisson regression,-3,4,13,2026-10-16,187,182.71846928886552
+Poisson regression,-3,4,14,2026-10-16,202,195.06435193018694
+Poisson regression,-3,4,15,2026-10-16,169,179.77362491532745
+Poisson regression,-3,4,16,2026-10-16,200,198.57624224403278
+Poisson regression,-3,4,17,2026-10-16,201,182.26542435028043
+Poisson regression,-3,4,18,2026-10-16,184,167.08515003184954
+Poisson regression,-3,4,19,2026-10-16,184,184.07759368660692
+Poisson regression,-3,4,20,2026-10-16,184,185.21019086338848
+Poisson regression,-3,4,21,2026-10-16,170,185.88974883874425
+Poisson regression,-3,4,22,2026-10-16,162,167.76503449487424
+Poisson regression,-3,4,23,2026-10-16,108,119.84781393069655
+Poisson regression,-3,5,0,2026-10-17,59,52.54279363597823
+Poisson regression,-3,5,1,2026-10-17,26,27.413147966194884
+Poisson regression,-3,5,2,2026-10-17,14,12.026810945483106
+Poisson regression,-3,5,3,2026-10-17,8,5.478014962234648
+Poisson regression,-3,5,4,2026-10-17,6,5.365040721170527
+Poisson regression,-3,5,5,2026-10-17,5,4.249197640735185
+Poisson regression,-3,5,6,2026-10-17,10,13.15939445743349
+Poisson regression,-3,5,7,2026-10-17,25,30.362191816323232
+Poisson regression,-3,5,8,2026-10-17,66,69.39992251931916
+Poisson regression,-3,5,9,2026-10-17,115,115.6807483333777
+Poisson regression,-3,5,10,2026-10-17,152,147.26527751707957
+Poisson regression,-3,5,11,2026-10-17,138,147.71809421185438
+Poisson regression,-3,5,12,2026-10-17,129,143.4165880586196
+Poisson regression,-3,5,13,2026-10-17,143,149.30300682193047
+Poisson regression,-3,5,14,2026-10-17,152,158.7002760182949
+Poisson regression,-3,5,15,2026-10-17,128,154.39783787639877
+Poisson regression,-3,5,16,2026-10-17,149,155.86974359456616
+Poisson regression,-3,5,17,2026-10-17,134,147.6048893926699
+Poisson regression,-3,5,18,2026-10-17,158,142.7374443558373
+Poisson regression,-3,5,19,2026-10-17,141,150.661567672442
+Poisson regression,-3,5,20,2026-10-17,145,149.75585414056005
+Poisson regression,-3,5,21,2026-10-17,158,150.32192224667807
+Poisson regression,-3,5,22,2026-10-17,135,135.94595998888306
+Poisson regression,-3,5,23,2026-10-17,96,91.24116522549173
+Poisson regression,-3,6,0,2026-10-18,62,59.28701410202635
+Poisson regression,-3,6,1,2026-10-18,35,28.221037869414218
+Poisson regression,-3,6,2,2026-10-18,14,12.343989224091102
+Poisson regression,-3,6,3,2026-10-18,3,7.182619183799078
+Poisson regression,-3,6,4,2026-10-18,9,5.111400841884377
+Poisson regression,-3,6,5,2026-10-18,4,5.569860160867284
+Poisson regression,-3,6,6,2026-10-18,14,13.841673093107163
+Poisson regression,-3,6,7,2026-10-18,27,31.794875353987585
+Poisson regression,-3,6,8,2026-10-18,66,73.90764918712897
+Poisson regression,-3,6,9,2026-10-18,120,122.58009289117243
+Poisson regression,-3,6,10,2026-10-18,147,151.81013140198667
+Poisson regression,-3,6,11,2026-10-18,187,177.1353862966633
+Poisson regression,-3,6,12,2026-10-18,161,157.10355400382795
+Poisson regression,-3,6,13,2026-10-18,176,169.6534706750264
+Poisson regression,-3,6,14,2026-10-18,181,171.38036642433022
+Poisson regression,-3,6,15,2026-10-18,146,167.46586264831464
+Poisson regression,-3,6,16,2026-10-18,155,169.077804333261
+Poisson regression,-3,6,17,2026-10-18,156,160.21179691422495
+Poisson regression,-3,6,18,2026-10-18,133,139.964514768099
+Poisson regression,-3,6,19,2026-10-18,139,153.88111855909997
+Poisson regression,-3,6,20,2026-10-18,146,161.01774427135774
+Poisson regression,-3,6,21,2026-10-18,147,167.58100456054706
+Poisson regression,-3,6,22,2026-10-18,145,153.5359221870794
+Poisson regression,-3,6,23,2026-10-18,92,105.0885541005269
+Gradient boosting,-3,0,0,2026-10-12,76,80.92521916937655
+Gradient boosting,-3,0,1,2026-10-12,43,40.00368060405335
+Gradient boosting,-3,0,2,2026-10-12,25,18.788815174947892
+Gradient boosting,-3,0,3,2026-10-12,11,14.72785306103202
+Gradient boosting,-3,0,4,2026-10-12,5,7.014434458917741
+Gradient boosting,-3,0,5,2026-10-12,12,6.8717873161937675
+Gradient boosting,-3,0,6,2026-10-12,11,19.19897316357545
+Gradient boosting,-3,0,7,2026-10-12,36,49.44559887087569
+Gradient boosting,-3,0,8,2026-10-12,118,103.23096498808367
+Gradient boosting,-3,0,9,2026-10-12,159,171.63219459492768
+Gradient boosting,-3,0,10,2026-10-12,219,225.8770294938224
+Gradient boosting,-3,0,11,2026-10-12,214,209.9981463399936
+Gradient boosting,-3,0,12,2026-10-12,181,222.4485477835133
+Gradient boosting,-3,0,13,2026-10-12,246,224.1394259075221
+Gradient boosting,-3,0,14,2026-10-12,238,219.26443785149326
+Gradient boosting,-3,0,15,2026-10-12,257,230.38355612458574
+Gradient boosting,-3,0,16,2026-10-12,232,240.4529461970419
+Gradient boosting,-3,0,17,2026-10-12,199,218.67532863095698
+Gradient boosting,-3,0,18,2026-10-12,219,212.25968721925076
+Gradient boosting,-3,0,19,2026-10-12,199,201.71211431407028
+Gradient boosting,-3,0,20,2026-10-12,234,200.45397328052454
+Gradient boosting,-3,0,21,2026-10-12,215,203.31033435264396
+Gradient boosting,-3,0,22,2026-10-12,228,211.65423400757982
+Gradient boosting,-3,0,23,2026-10-12,133,152.4561056186171
+Gradient boosting,-3,1,0,2026-10-13,92,82.02449778800015
+Gradient boosting,-3,1,1,2026-10-13,42,42.06437572706152
+Gradient boosting,-3,1,2,2026-10-13,19,15.93947280988882
+Gradient boosting,-3,1,3,2026-10-13,6,15.863381264472096
+Gradient boosting,-3,1,4,2026-10-13,5,5.952439228762026
+Gradient boosting,-3,1,5,2026-10-13,5,7.357190322971709
+Gradient boosting,-3,1,6,2026-10-13,13,17.6331739179052
+Gradient boosting,-3,1,7,2026-10-13,39,49.21329891254655
+Gradient boosting,-3,1,8,2026-10-13,110,100.00389673470548
+Gradient boosting,-3,1,9,2026-10-13,163,170.35340373417543
+Gradient boosting,-3,1,10,2026-10-13,206,232.26774051525874
+Gradient boosting,-3,1,11,2026-10-13,238,217.29265300749287
+Gradient boosting,-3,1,12,2026-10-13,197,226.4194853384368
+Gradient boosting,-3,1,13,2026-10-13,236,231.97512209632387
+Gradient boosting,-3,1,14,2026-10-13,246,224.38438025233313
+Gradient boosting,-3,1,15,2026-10-13,245,237.11437680109142
+Gradient boosting,-3,1,16,2026-10-13,281,230.2180269030718
+Gradient boosting,-3,1,17,2026-10-13,206,207.25630074188388
+Gradient boosting,-3,1,18,2026-10-13,208,196.90492909823138
+Gradient boosting,-3,1,19,2026-10-13,187,210.0861028567589
+Gradient boosting,-3,1,20,2026-10-13,211,210.02730650692266
+Gradient boosting,-3,1,21,2026-10-13,193,213.32247379410313
+Gradient boosting,-3,1,22,2026-10-13,191,201.11861628590242
+Gradient boosting,-3,1,23,2026-10-13,127,130.5504991857539
+Gradient boosting,-3,2,0,2026-10-14,76,79.80151769480547
+Gradient boosting,-3,2,1,2026-10-14,36,41.944295450505145
+Gradient boosting,-3,2,2,2026-10-14,19,18.41446985417028
+Gradient boosting,-3,2,3,2026-10-14,7,14.502364272584549
+Gradient boosting,-3,2,4,2026-10-14,10,7.071570648881812
+Gradient boosting,-3,2,5,2026-10-14,5,6.505528295617547
+Gradient boosting,-3,2,6,2026-10-14,19,19.212020308828055
+Gradient boosting,-3,2,7,2026-10-14,48,45.70523232821206
+Gradient boosting,-3,2,8,2026-10-14,90,98.64980690578939
+Gradient boosting,-3,2,9,2026-10-14,160,171.9034829103279
+Gradient boosting,-3,2,10,2026-10-14,191,222.4012280171095
+Gradient boosting,-3,2,11,2026-10-14,244,219.24569096924986
+Gradient boosting,-3,2,12,2026-10-14,216,203.54545086340192
+Gradient boosting,-3,2,13,2026-10-14,223,218.02836837239207
+Gradient boosting,-3,2,14,2026-10-14,228,229.06176910329785
+Gradient boosting,-3,2,15,2026-10-14,211,219.5755656362765
+Gradient boosting,-3,2,16,2026-10-14,236,218.85313518134035
+Gradient boosting,-3,2,17,2026-10-14,217,207.55293156346713
+Gradient boosting,-3,2,18,2026-10-14,197,192.44589383328793
+Gradient boosting,-3,2,19,2026-10-14,200,203.26580445963972
+Gradient boosting,-3,2,20,2026-10-14,188,211.99717517810706
+Gradient boosting,-3,2,21,2026-10-14,186,216.74958964677268
+Gradient boosting,-3,2,22,2026-10-14,193,171.61669403435
+Gradient boosting,-3,2,23,2026-10-14,148,141.34513759429646
+Gradient boosting,-3,3,0,2026-10-15,71,81.36503650494761
+Gradient boosting,-3,3,1,2026-10-15,36,38.44246273501666
+Gradient boosting,-3,3,2,2026-10-15,20,15.580050895165476
+Gradient boosting,-3,3,3,2026-10-15,9,17.673228417855366
+Gradient boosting,-3,3,4,2026-10-15,11,8.477748456075211
+Gradient boosting,-3,3,5,2026-10-15,7,7.489762617935548
+Gradient boosting,-3,3,6,2026-10-15,7,19.553581647625666
+Gradient boosting,-3,3,7,2026-10-15,39,44.75655864509379
+Gradient boosting,-3,3,8,2026-10-15,83,111.27329936810446
+Gradient boosting,-3,3,9,2026-10-15,154,167.8226776815102
+Gradient boosting,-3,3,10,2026-10-15,213,205.6544376695228
+Gradient boosting,-3,3,11,2026-10-15,207,203.8730609026079
+Gradient boosting,-3,3,12,2026-10-15,198,209.60970677175416
+Gradient boosting,-3,3,13,2026-10-15,202,206.148851479788
+Gradient boosting,-3,3,14,2026-10-15,210,213.6334790736894
+Gradient boosting,-3,3,15,2026-10-15,217,214.6965108888934
+Gradient boosting,-3,3,16,2026-10-15,214,206.95004047593952
+Gradient boosting,-3,3,17,2026-10-15,190,187.63979790347832
+Gradient boosting,-3,3,18,2026-10-15,190,187.54365788685362
+Gradient boosting,-3,3,19,2026-10-15,204,194.2763744672339
+Gradient boosting,-3,3,20,2026-10-15,199,198.88649404874693
+Gradient boosting,-3,3,21,2026-10-15,189,200.69062780982208
+Gradient boosting,-3,3,22,2026-10-15,187,180.09718833768216
+Gradient boosting,-3,3,23,2026-10-15,141,133.426555353844
+Gradient boosting,-3,4,0,2026-10-16,84,66.58034311916538
+Gradient boosting,-3,4,1,2026-10-16,38,39.853291993516876
+Gradient boosting,-3,4,2,2026-10-16,20,15.044970468194846
+Gradient boosting,-3,4,3,2026-10-16,7,5.943215074185055
+Gradient boosting,-3,4,4,2026-10-16,4,6.220184970722672
+Gradient boosting,-3,4,5,2026-10-16,10,5.137895883378124
+Gradient boosting,-3,4,6,2026-10-16,15,14.605994315118753
+Gradient boosting,-3,4,7,2026-10-16,37,40.244191895704965
+Gradient boosting,-3,4,8,2026-10-16,87,95.75043492582367
+Gradient boosting,-3,4,9,2026-10-16,145,149.0441663820619
+Gradient boosting,-3,4,10,2026-10-16,174,166.57503515765723
+Gradient boosting,-3,4,11,2026-10-16,197,161.8607162991462
+Gradient boosting,-3,4,12,2026-10-16,189,169.2056966903377
+Gradient boosting,-3,4,13,2026-10-16,187,193.98299357730787
+Gradient boosting,-3,4,14,2026-10-16,202,203.80436214491021
+Gradient boosting,-3,4,15,2026-10-16,169,182.79373413539952
+Gradient boosting,-3,4,16,2026-10-16,200,169.63858748731482
+Gradient boosting,-3,4,17,2026-10-16,201,187.87190150402915
+Gradient boosting,-3,4,18,2026-10-16,184,177.63234905575834
+Gradient boosting,-3,4,19,2026-10-16,184,170.93971976590558
+Gradient boosting,-3,4,20,2026-10-16,184,187.12127958515833
+Gradient boosting,-3,4,21,2026-10-16,170,179.89731838865475
+Gradient boosting,-3,4,22,2026-10-16,162,186.25417938881913
+Gradient boosting,-3,4,23,2026-10-16,108,121.6401009775718
+Gradient boosting,-3,5,0,2026-10-17,59,45.60747453100742
+Gradient boosting,-3,5,1,2026-10-17,26,24.63946130078398
+Gradient boosting,-3,5,2,2026-10-17,14,9.035241425978834
+Gradient boosting,-3,5,3,2026-10-17,8,4.2939067354054865
+Gradient boosting,-3,5,4,2026-10-17,6,4.352172428372483
+Gradient boosting,-3,5,5,2026-10-17,5,4.980272728062986
+Gradient boosting,-3,5,6,2026-10-17,10,15.261535292891702
+Gradient boosting,-3,5,7,2026-10-17,25,27.69768116823078
+Gradient boosting,-3,5,8,2026-10-17,66,76.85407975514943
+Gradient boosting,-3,5,9,2026-10-17,115,114.53448783289205
+Gradient boosting,-3,5,10,2026-10-17,152,146.88447077333018
+Gradient boosting,-3,5,11,2026-10-17,138,146.18960306687293
+Gradient boosting,-3,5,12,2026-10-17,129,147.25113280318104
+Gradient boosting,-3,5,13,2026-10-17,143,146.0033149984741
+Gradient boosting,-3,5,14,2026-10-17,152,158.4529372907111
+Gradient boosting,-3,5,15,2026-10-17,128,154.22422235712855
+Gradient boosting,-3,5,16,2026-10-17,149,151.33608148239384
+Gradient boosting,-3,5,17,2026-10-17,134,158.38301581885594
+Gradient boosting,-3,5,18,2026-10-17,158,140.4780243526268
+Gradient boosting,-3,5,19,2026-10-17,141,149.2412782869304
+Gradient boosting,-3,5,20,2026-10-17,145,151.14419594156422
+Gradient boosting,-3,5,21,2026-10-17,158,157.57093480539962
+Gradient boosting,-3,5,22,2026-10-17,135,139.11514631677426
+Gradient boosting,-3,5,23,2026-10-17,96,113.54085496683327
+Gradient boosting,-3,6,0,2026-10-18,62,54.84829289286469
+Gradient boosting,-3,6,1,2026-10-18,35,27.841587958596648
+Gradient boosting,-3,6,2,2026-10-18,14,14.501639305336564
+Gradient boosting,-3,6,3,2026-10-18,3,6.865411457334666
+Gradient boosting,-3,6,4,2026-10-18,9,5.667919676237275
+Gradient boosting,-3,6,5,2026-10-18,4,6.353270361873918
+Gradient boosting,-3,6,6,2026-10-18,14,15.456333793804966
+Gradient boosting,-3,6,7,2026-10-18,27,35.89762160425049
+Gradient boosting,-3,6,8,2026-10-18,66,78.42236129534247
+Gradient boosting,-3,6,9,2026-10-18,120,108.33166402474133
+Gradient boosting,-3,6,10,2026-10-18,147,150.63861294092808
+Gradient boosting,-3,6,11,2026-10-18,187,170.93331380303604
+Gradient boosting,-3,6,12,2026-10-18,161,154.7473765416018
+Gradient boosting,-3,6,13,2026-10-18,176,170.96418470150607
+Gradient boosting,-3,6,14,2026-10-18,181,161.02143514080788
+Gradient boosting,-3,6,15,2026-10-18,146,170.4807624557201
+Gradient boosting,-3,6,16,2026-10-18,155,161.39014586894388
+Gradient boosting,-3,6,17,2026-10-18,156,159.41587823626844
+Gradient boosting,-3,6,18,2026-10-18,133,132.59458611103312
+Gradient boosting,-3,6,19,2026-10-18,139,154.98727122486028
+Gradient boosting,-3,6,20,2026-10-18,146,162.54455464446156
+Gradient boosting,-3,6,21,2026-10-18,147,165.60882822802833
+Gradient boosting,-3,6,22,2026-10-18,145,144.20122389334267
+Gradient boosting,-3,6,23,2026-10-18,92,108.48455952953277
+Seasonal naive (last week),-2,0,0,2026-10-19,90,76.0
+Seasonal naive (last week),-2,0,1,2026-10-19,34,43.0
+Seasonal naive (last week),-2,0,2,2026-10-19,11,25.0
+Seasonal naive (last week),-2,0,3,2026-10-19,8,11.0
+Seasonal naive (last week),-2,0,4,2026-10-19,5,5.0
+Seasonal naive (last week),-2,0,5,2026-10-19,6,12.0
+Seasonal naive (last week),-2,0,6,2026-10-19,12,11.0
+Seasonal naive (last week),-2,0,7,2026-10-19,35,36.0
+Seasonal naive (last week),-2,0,8,2026-10-19,107,118.0
+Seasonal naive (last week),-2,0,9,2026-10-19,160,159.0
+Seasonal naive (last week),-2,0,10,2026-10-19,191,219.0
+Seasonal naive (last week),-2,0,11,2026-10-19,228,214.0
+Seasonal naive (last week),-2,0,12,2026-10-19,199,181.0
+Seasonal naive (last week),-2,0,13,2026-10-19,235,246.0
+Seasonal naive (last week),-2,0,14,2026-10-19,225,238.0
+Seasonal naive (last week),-2,0,15,2026-10-19,219,257.0
+Seasonal naive (last week),-2,0,16,2026-10-19,256,232.0
+Seasonal naive (last week),-2,0,17,2026-10-19,203,199.0
+Seasonal naive (last week),-2,0,18,2026-10-19,207,219.0
+Seasonal naive (last week),-2,0,19,2026-10-19,220,199.0
+Seasonal naive (last week),-2,0,20,2026-10-19,223,234.0
+Seasonal naive (last week),-2,0,21,2026-10-19,198,215.0
+Seasonal naive (last week),-2,0,22,2026-10-19,200,228.0
+Seasonal naive (last week),-2,0,23,2026-10-19,133,133.0
+Seasonal naive (last week),-2,1,0,2026-10-20,72,92.0
+Seasonal naive (last week),-2,1,1,2026-10-20,42,42.0
+Seasonal naive (last week),-2,1,2,2026-10-20,20,19.0
+Seasonal naive (last week),-2,1,3,2026-10-20,9,6.0
+Seasonal naive (last week),-2,1,4,2026-10-20,3,5.0
+Seasonal naive (last week),-2,1,5,2026-10-20,7,5.0
+Seasonal naive (last week),-2,1,6,2026-10-20,15,13.0
+Seasonal naive (last week),-2,1,7,2026-10-20,53,39.0
+Seasonal naive (last week),-2,1,8,2026-10-20,124,110.0
+Seasonal naive (last week),-2,1,9,2026-10-20,175,163.0
+Seasonal naive (last week),-2,1,10,2026-10-20,202,206.0
+Seasonal naive (last week),-2,1,11,2026-10-20,223,238.0
+Seasonal naive (last week),-2,1,12,2026-10-20,226,197.0
+Seasonal naive (last week),-2,1,13,2026-10-20,230,236.0
+Seasonal naive (last week),-2,1,14,2026-10-20,224,246.0
+Seasonal naive (last week),-2,1,15,2026-10-20,243,245.0
+Seasonal naive (last week),-2,1,16,2026-10-20,266,281.0
+Seasonal naive (last week),-2,1,17,2026-10-20,197,206.0
+Seasonal naive (last week),-2,1,18,2026-10-20,203,208.0
+Seasonal naive (last week),-2,1,19,2026-10-20,205,187.0
+Seasonal naive (last week),-2,1,20,2026-10-20,225,211.0
+Seasonal naive (last week),-2,1,21,2026-10-20,232,193.0
+Seasonal naive (last week),-2,1,22,2026-10-20,213,191.0
+Seasonal naive (last week),-2,1,23,2026-10-20,150,127.0
+Seasonal naive (last week),-2,2,0,2026-10-21,101,76.0
+Seasonal naive (last week),-2,2,1,2026-10-21,42,36.0
+Seasonal naive (last week),-2,2,2,2026-10-21,12,19.0
+Seasonal naive (last week),-2,2,3,2026-10-21,10,7.0
+Seasonal naive (last week),-2,2,4,2026-10-21,4,10.0
+Seasonal naive (last week),-2,2,5,2026-10-21,5,5.0
+Seasonal naive (last week),-2,2,6,2026-10-21,17,19.0
+Seasonal naive (last week),-2,2,7,2026-10-21,46,48.0
+Seasonal naive (last week),-2,2,8,2026-10-21,94,90.0
+Seasonal naive (last week),-2,2,9,2026-10-21,155,160.0
+Seasonal naive (last week),-2,2,10,2026-10-21,208,191.0
+Seasonal naive (last week),-2,2,11,2026-10-21,233,244.0
+Seasonal naive (last week),-2,2,12,2026-10-21,214,216.0
+Seasonal naive (last week),-2,2,13,2026-10-21,231,223.0
+Seasonal naive (last week),-2,2,14,2026-10-21,206,228.0
+Seasonal naive (last week),-2,2,15,2026-10-21,203,211.0
+Seasonal naive (last week),-2,2,16,2026-10-21,216,236.0
+Seasonal naive (last week),-2,2,17,2026-10-21,246,217.0
+Seasonal naive (last week),-2,2,18,2026-10-21,216,197.0
+Seasonal naive (last week),-2,2,19,2026-10-21,205,200.0
+Seasonal naive (last week),-2,2,20,2026-10-21,226,188.0
+Seasonal naive (last week),-2,2,21,2026-10-21,219,186.0
+Seasonal naive (last week),-2,2,22,2026-10-21,183,193.0
+Seasonal naive (last week),-2,2,23,2026-10-21,143,148.0
+Seasonal naive (last week),-2,3,0,2026-10-22,82,71.0
+Seasonal naive (last week),-2,3,1,2026-10-22,32,36.0
+Seasonal naive (last week),-2,3,2,2026-10-22,19,20.0
+Seasonal naive (last week),-2,3,3,2026-10-22,8,9.0
+Seasonal naive (last week),-2,3,4,2026-10-22,3,11.0
+Seasonal naive (last week),-2,3,5,2026-10-22,5,7.0
+Seasonal naive (last week),-2,3,6,2026-10-22,21,7.0
+Seasonal naive (last week),-2,3,7,2026-10-22,38,39.0
+Seasonal naive (last week),-2,3,8,2026-10-22,100,83.0
+Seasonal naive (last week),-2,3,9,2026-10-22,136,154.0
+Seasonal naive (last week),-2,3,10,2026-10-22,198,213.0
+Seasonal naive (last week),-2,3,11,2026-10-22,222,207.0
+Seasonal naive (last week),-2,3,12,2026-10-22,208,198.0
+Seasonal naive (last week),-2,3,13,2026-10-22,227,202.0
+Seasonal naive (last week),-2,3,14,2026-10-22,218,210.0
+Seasonal naive (last week),-2,3,15,2026-10-22,206,217.0
+Seasonal naive (last week),-2,3,16,2026-10-22,209,214.0
+Seasonal naive (last week),-2,3,17,2026-10-22,206,190.0
+Seasonal naive (last week),-2,3,18,2026-10-22,185,190.0
+Seasonal naive (last week),-2,3,19,2026-10-22,210,204.0
+Seasonal naive (last week),-2,3,20,2026-10-22,227,199.0
+Seasonal naive (last week),-2,3,21,2026-10-22,211,189.0
+Seasonal naive (last week),-2,3,22,2026-10-22,185,187.0
+Seasonal naive (last week),-2,3,23,2026-10-22,133,141.0
+Seasonal naive (last week),-2,4,0,2026-10-23,83,84.0
+Seasonal naive (last week),-2,4,1,2026-10-23,35,38.0
+Seasonal naive (last week),-2,4,2,2026-10-23,8,20.0
+Seasonal naive (last week),-2,4,3,2026-10-23,12,7.0
+Seasonal naive (last week),-2,4,4,2026-10-23,8,4.0
+Seasonal naive (last week),-2,4,5,2026-10-23,4,10.0
+Seasonal naive (last week),-2,4,6,2026-10-23,14,15.0
+Seasonal naive (last week),-2,4,7,2026-10-23,38,37.0
+Seasonal naive (last week),-2,4,8,2026-10-23,88,87.0
+Seasonal naive (last week),-2,4,9,2026-10-23,131,145.0
+Seasonal naive (last week),-2,4,10,2026-10-23,170,174.0
+Seasonal naive (last week),-2,4,11,2026-10-23,176,197.0
+Seasonal naive (last week),-2,4,12,2026-10-23,193,189.0
+Seasonal naive (last week),-2,4,13,2026-10-23,182,187.0
+Seasonal naive (last week),-2,4,14,2026-10-23,187,202.0
+Seasonal naive (last week),-2,4,15,2026-10-23,176,169.0
+Seasonal naive (last week),-2,4,16,2026-10-23,205,200.0
+Seasonal naive (last week),-2,4,17,2026-10-23,180,201.0
+Seasonal naive (last week),-2,4,18,2026-10-23,181,184.0
+Seasonal naive (last week),-2,4,19,2026-10-23,153,184.0
+Seasonal naive (last week),-2,4,20,2026-10-23,200,184.0
+Seasonal naive (last week),-2,4,21,2026-10-23,181,170.0
+Seasonal naive (last week),-2,4,22,2026-10-23,179,162.0
+Seasonal naive (last week),-2,4,23,2026-10-23,123,108.0
+Seasonal naive (last week),-2,5,0,2026-10-24,46,59.0
+Seasonal naive (last week),-2,5,1,2026-10-24,25,26.0
+Seasonal naive (last week),-2,5,2,2026-10-24,12,14.0
+Seasonal naive (last week),-2,5,3,2026-10-24,10,8.0
+Seasonal naive (last week),-2,5,4,2026-10-24,6,6.0
+Seasonal naive (last week),-2,5,5,2026-10-24,4,5.0
+Seasonal naive (last week),-2,5,6,2026-10-24,8,10.0
+Seasonal naive (last week),-2,5,7,2026-10-24,28,25.0
+Seasonal naive (last week),-2,5,8,2026-10-24,70,66.0
+Seasonal naive (last week),-2,5,9,2026-10-24,93,115.0
+Seasonal naive (last week),-2,5,10,2026-10-24,153,152.0
+Seasonal naive (last week),-2,5,11,2026-10-24,154,138.0
+Seasonal naive (last week),-2,5,12,2026-10-24,161,129.0
+Seasonal naive (last week),-2,5,13,2026-10-24,158,143.0
+Seasonal naive (last week),-2,5,14,2026-10-24,156,152.0
+Seasonal naive (last week),-2,5,15,2026-10-24,143,128.0
+Seasonal naive (last week),-2,5,16,2026-10-24,179,149.0
+Seasonal naive (last week),-2,5,17,2026-10-24,161,134.0
+Seasonal naive (last week),-2,5,18,2026-10-24,144,158.0
+Seasonal naive (last week),-2,5,19,2026-10-24,158,141.0
+Seasonal naive (last week),-2,5,20,2026-10-24,155,145.0
+Seasonal naive (last week),-2,5,21,2026-10-24,154,158.0
+Seasonal naive (last week),-2,5,22,2026-10-24,129,135.0
+Seasonal naive (last week),-2,5,23,2026-10-24,96,96.0
+Seasonal naive (last week),-2,6,0,2026-10-25,55,62.0
+Seasonal naive (last week),-2,6,1,2026-10-25,28,35.0
+Seasonal naive (last week),-2,6,2,2026-10-25,16,14.0
+Seasonal naive (last week),-2,6,3,2026-10-25,2,3.0
+Seasonal naive (last week),-2,6,4,2026-10-25,4,9.0
+Seasonal naive (last week),-2,6,5,2026-10-25,3,4.0
+Seasonal naive (last week),-2,6,6,2026-10-25,22,14.0
+Seasonal naive (last week),-2,6,7,2026-10-25,40,27.0
+Seasonal naive (last week),-2,6,8,2026-10-25,84,66.0
+Seasonal naive (last week),-2,6,9,2026-10-25,124,120.0
+Seasonal naive (last week),-2,6,10,2026-10-25,145,147.0
+Seasonal naive (last week),-2,6,11,2026-10-25,153,187.0
+Seasonal naive (last week),-2,6,12,2026-10-25,155,161.0
+Seasonal naive (last week),-2,6,13,2026-10-25,170,176.0
+Seasonal naive (last week),-2,6,14,2026-10-25,177,181.0
+Seasonal naive (last week),-2,6,15,2026-10-25,166,146.0
+Seasonal naive (last week),-2,6,16,2026-10-25,169,155.0
+Seasonal naive (last week),-2,6,17,2026-10-25,162,156.0
+Seasonal naive (last week),-2,6,18,2026-10-25,138,133.0
+Seasonal naive (last week),-2,6,19,2026-10-25,164,139.0
+Seasonal naive (last week),-2,6,20,2026-10-25,129,146.0
+Seasonal naive (last week),-2,6,21,2026-10-25,164,147.0
+Seasonal naive (last week),-2,6,22,2026-10-25,145,145.0
+Seasonal naive (last week),-2,6,23,2026-10-25,110,92.0
+4-week seasonal average,-2,0,0,2026-10-19,90,82.5
+4-week seasonal average,-2,0,1,2026-10-19,34,39.75
+4-week seasonal average,-2,0,2,2026-10-19,11,17.5
+4-week seasonal average,-2,0,3,2026-10-19,8,10.5
+4-week seasonal average,-2,0,4,2026-10-19,5,7.0
+4-week seasonal average,-2,0,5,2026-10-19,6,7.75
+4-week seasonal average,-2,0,6,2026-10-19,12,13.75
+4-week seasonal average,-2,0,7,2026-10-19,35,41.5
+4-week seasonal average,-2,0,8,2026-10-19,107,101.75
+4-week seasonal average,-2,0,9,2026-10-19,160,166.25
+4-week seasonal average,-2,0,10,2026-10-19,191,224.25
+4-week seasonal average,-2,0,11,2026-10-19,228,223.75
+4-week seasonal average,-2,0,12,2026-10-19,199,202.75
+4-week seasonal average,-2,0,13,2026-10-19,235,229.75
+4-week seasonal average,-2,0,14,2026-10-19,225,238.5
+4-week seasonal average,-2,0,15,2026-10-19,219,242.75
+4-week seasonal average,-2,0,16,2026-10-19,256,232.5
+4-week seasonal average,-2,0,17,2026-10-19,203,209.75
+4-week seasonal average,-2,0,18,2026-10-19,207,212.75
+4-week seasonal average,-2,0,19,2026-10-19,220,207.5
+4-week seasonal average,-2,0,20,2026-10-19,223,208.0
+4-week seasonal average,-2,0,21,2026-10-19,198,217.25
+4-week seasonal average,-2,0,22,2026-10-19,200,209.75
+4-week seasonal average,-2,0,23,2026-10-19,133,147.5
+4-week seasonal average,-2,1,0,2026-10-20,72,83.75
+4-week seasonal average,-2,1,1,2026-10-20,42,41.0
+4-week seasonal average,-2,1,2,2026-10-20,20,17.0
+4-week seasonal average,-2,1,3,2026-10-20,9,9.75
+4-week seasonal average,-2,1,4,2026-10-20,3,5.5
+4-week seasonal average,-2,1,5,2026-10-20,7,6.25
+4-week seasonal average,-2,1,6,2026-10-20,15,14.25
+4-week seasonal average,-2,1,7,2026-10-20,53,48.0
+4-week seasonal average,-2,1,8,2026-10-20,124,108.5
+4-week seasonal average,-2,1,9,2026-10-20,175,165.75
+4-week seasonal average,-2,1,10,2026-10-20,202,212.0
+4-week seasonal average,-2,1,11,2026-10-20,223,223.0
+4-week seasonal average,-2,1,12,2026-10-20,226,213.0
+4-week seasonal average,-2,1,13,2026-10-20,230,238.5
+4-week seasonal average,-2,1,14,2026-10-20,224,223.75
+4-week seasonal average,-2,1,15,2026-10-20,243,228.25
+4-week seasonal average,-2,1,16,2026-10-20,266,245.5
+4-week seasonal average,-2,1,17,2026-10-20,197,220.5
+4-week seasonal average,-2,1,18,2026-10-20,203,209.0
+4-week seasonal average,-2,1,19,2026-10-20,205,200.0
+4-week seasonal average,-2,1,20,2026-10-20,225,207.75
+4-week seasonal average,-2,1,21,2026-10-20,232,216.75
+4-week seasonal average,-2,1,22,2026-10-20,213,206.0
+4-week seasonal average,-2,1,23,2026-10-20,150,139.0
+4-week seasonal average,-2,2,0,2026-10-21,101,78.75
+4-week seasonal average,-2,2,1,2026-10-21,42,38.0
+4-week seasonal average,-2,2,2,2026-10-21,12,18.75
+4-week seasonal average,-2,2,3,2026-10-21,10,10.0
+4-week seasonal average,-2,2,4,2026-10-21,4,6.0
+4-week seasonal average,-2,2,5,2026-10-21,5,4.75
+4-week seasonal average,-2,2,6,2026-10-21,17,19.25
+4-week seasonal average,-2,2,7,2026-10-21,46,43.5
+4-week seasonal average,-2,2,8,2026-10-21,94,95.25
+4-week seasonal average,-2,2,9,2026-10-21,155,161.5
+4-week seasonal average,-2,2,10,2026-10-21,208,214.25
+4-week seasonal average,-2,2,11,2026-10-21,233,222.5
+4-week seasonal average,-2,2,12,2026-10-21,214,204.0
+4-week seasonal average,-2,2,13,2026-10-21,231,233.0
+4-week seasonal average,-2,2,14,2026-10-21,206,216.5
+4-week seasonal average,-2,2,15,2026-10-21,203,217.5
+4-week seasonal average,-2,2,16,2026-10-21,216,222.5
+4-week seasonal average,-2,2,17,2026-10-21,246,210.75
+4-week seasonal average,-2,2,18,2026-10-21,216,181.0
+4-week seasonal average,-2,2,19,2026-10-21,205,213.25
+4-week seasonal average,-2,2,20,2026-10-21,226,205.5
+4-week seasonal average,-2,2,21,2026-10-21,219,206.25
+4-week seasonal average,-2,2,22,2026-10-21,183,188.0
+4-week seasonal average,-2,2,23,2026-10-21,143,144.25
+4-week seasonal average,-2,3,0,2026-10-22,82,75.5
+4-week seasonal average,-2,3,1,2026-10-22,32,41.0
+4-week seasonal average,-2,3,2,2026-10-22,19,17.75
+4-week seasonal average,-2,3,3,2026-10-22,8,10.25
+4-week seasonal average,-2,3,4,2026-10-22,3,8.75
+4-week seasonal average,-2,3,5,2026-10-22,5,8.75
+4-week seasonal average,-2,3,6,2026-10-22,21,15.0
+4-week seasonal average,-2,3,7,2026-10-22,38,40.5
+4-week seasonal average,-2,3,8,2026-10-22,100,107.75
+4-week seasonal average,-2,3,9,2026-10-22,136,163.75
+4-week seasonal average,-2,3,10,2026-10-22,198,220.5
+4-week seasonal average,-2,3,11,2026-10-22,222,230.25
+4-week seasonal average,-2,3,12,2026-10-22,208,216.25
+4-week seasonal average,-2,3,13,2026-10-22,227,228.0
+4-week seasonal average,-2,3,14,2026-10-22,218,231.5
+4-week seasonal average,-2,3,15,2026-10-22,206,220.75
+4-week seasonal average,-2,3,16,2026-10-22,209,238.5
+4-week seasonal average,-2,3,17,2026-10-22,206,202.25
+4-week seasonal average,-2,3,18,2026-10-22,185,199.0
+4-week seasonal average,-2,3,19,2026-10-22,210,207.5
+4-week seasonal average,-2,3,20,2026-10-22,227,217.5
+4-week seasonal average,-2,3,21,2026-10-22,211,214.5
+4-week seasonal average,-2,3,22,2026-10-22,185,185.25
+4-week seasonal average,-2,3,23,2026-10-22,133,143.75
+4-week seasonal average,-2,4,0,2026-10-23,83,70.0
+4-week seasonal average,-2,4,1,2026-10-23,35,36.5
+4-week seasonal average,-2,4,2,2026-10-23,8,16.5
+4-week seasonal average,-2,4,3,2026-10-23,12,6.75
+4-week seasonal average,-2,4,4,2026-10-23,8,5.0
+4-week seasonal average,-2,4,5,2026-10-23,4,7.25
+4-week seasonal average,-2,4,6,2026-10-23,14,12.25
+4-week seasonal average,-2,4,7,2026-10-23,38,34.25
+4-week seasonal average,-2,4,8,2026-10-23,88,90.0
+4-week seasonal average,-2,4,9,2026-10-23,131,140.75
+4-week seasonal average,-2,4,10,2026-10-23,170,174.5
+4-week seasonal average,-2,4,11,2026-10-23,176,184.5
+4-week seasonal average,-2,4,12,2026-10-23,193,175.25
+4-week seasonal average,-2,4,13,2026-10-23,182,179.75
+4-week seasonal average,-2,4,14,2026-10-23,187,196.75
+4-week seasonal average,-2,4,15,2026-10-23,176,185.5
+4-week seasonal average,-2,4,16,2026-10-23,205,194.75
+4-week seasonal average,-2,4,17,2026-10-23,180,193.0
+4-week seasonal average,-2,4,18,2026-10-23,181,177.25
+4-week seasonal average,-2,4,19,2026-10-23,153,185.5
+4-week seasonal average,-2,4,20,2026-10-23,200,185.25
+4-week seasonal average,-2,4,21,2026-10-23,181,183.5
+4-week seasonal average,-2,4,22,2026-10-23,179,167.5
+4-week seasonal average,-2,4,23,2026-10-23,123,119.75
+4-week seasonal average,-2,5,0,2026-10-24,46,51.25
+4-week seasonal average,-2,5,1,2026-10-24,25,25.5
+4-week seasonal average,-2,5,2,2026-10-24,12,9.75
+4-week seasonal average,-2,5,3,2026-10-24,10,6.25
+4-week seasonal average,-2,5,4,2026-10-24,6,6.25
+4-week seasonal average,-2,5,5,2026-10-24,4,4.5
+4-week seasonal average,-2,5,6,2026-10-24,8,13.25
+4-week seasonal average,-2,5,7,2026-10-24,28,31.75
+4-week seasonal average,-2,5,8,2026-10-24,70,71.75
+4-week seasonal average,-2,5,9,2026-10-24,93,117.0
+4-week seasonal average,-2,5,10,2026-10-24,153,149.5
+4-week seasonal average,-2,5,11,2026-10-24,154,139.75
+4-week seasonal average,-2,5,12,2026-10-24,161,148.25
+4-week seasonal average,-2,5,13,2026-10-24,158,155.0
+4-week seasonal average,-2,5,14,2026-10-24,156,159.75
+4-week seasonal average,-2,5,15,2026-10-24,143,151.0
+4-week seasonal average,-2,5,16,2026-10-24,179,159.5
+4-week seasonal average,-2,5,17,2026-10-24,161,145.5
+4-week seasonal average,-2,5,18,2026-10-24,144,145.75
+4-week seasonal average,-2,5,19,2026-10-24,158,146.75
+4-week seasonal average,-2,5,20,2026-10-24,155,152.0
+4-week seasonal average,-2,5,21,2026-10-24,154,159.75
+4-week seasonal average,-2,5,22,2026-10-24,129,134.75
+4-week seasonal average,-2,5,23,2026-10-24,96,95.25
+4-week seasonal average,-2,6,0,2026-10-25,55,60.5
+4-week seasonal average,-2,6,1,2026-10-25,28,30.75
+4-week seasonal average,-2,6,2,2026-10-25,16,12.75
+4-week seasonal average,-2,6,3,2026-10-25,2,6.75
+4-week seasonal average,-2,6,4,2026-10-25,4,7.75
+4-week seasonal average,-2,6,5,2026-10-25,3,5.25
+4-week seasonal average,-2,6,6,2026-10-25,22,14.5
+4-week seasonal average,-2,6,7,2026-10-25,40,33.75
+4-week seasonal average,-2,6,8,2026-10-25,84,72.0
+4-week seasonal average,-2,6,9,2026-10-25,124,112.0
+4-week seasonal average,-2,6,10,2026-10-25,145,154.75
+4-week seasonal average,-2,6,11,2026-10-25,153,176.5
+4-week seasonal average,-2,6,12,2026-10-25,155,151.75
+4-week seasonal average,-2,6,13,2026-10-25,170,166.0
+4-week seasonal average,-2,6,14,2026-10-25,177,165.5
+4-week seasonal average,-2,6,15,2026-10-25,166,163.25
+4-week seasonal average,-2,6,16,2026-10-25,169,156.5
+4-week seasonal average,-2,6,17,2026-10-25,162,154.75
+4-week seasonal average,-2,6,18,2026-10-25,138,132.0
+4-week seasonal average,-2,6,19,2026-10-25,164,153.0
+4-week seasonal average,-2,6,20,2026-10-25,129,155.0
+4-week seasonal average,-2,6,21,2026-10-25,164,168.25
+4-week seasonal average,-2,6,22,2026-10-25,145,144.0
+4-week seasonal average,-2,6,23,2026-10-25,110,101.25
+Poisson regression,-2,0,0,2026-10-19,90,83.22547725812306
+Poisson regression,-2,0,1,2026-10-19,34,43.847808097877376
+Poisson regression,-2,0,2,2026-10-19,11,15.126414887364579
+Poisson regression,-2,0,3,2026-10-19,8,9.031409805763875
+Poisson regression,-2,0,4,2026-10-19,5,8.414075668064392
+Poisson regression,-2,0,5,2026-10-19,6,7.384241504069633
+Poisson regression,-2,0,6,2026-10-19,12,17.293230113590784
+Poisson regression,-2,0,7,2026-10-19,35,41.98649529297115
+Poisson regression,-2,0,8,2026-10-19,107,101.10648113724942
+Poisson regression,-2,0,9,2026-10-19,160,173.98820875034085
+Poisson regression,-2,0,10,2026-10-19,191,220.9218276201972
+Poisson regression,-2,0,11,2026-10-19,228,228.26004934854564
+Poisson regression,-2,0,12,2026-10-19,199,213.3758005926976
+Poisson regression,-2,0,13,2026-10-19,235,229.91368137960902
+Poisson regression,-2,0,14,2026-10-19,225,240.14787986760484
+Poisson regression,-2,0,15,2026-10-19,219,236.3222164063396
+Poisson regression,-2,0,16,2026-10-19,256,239.42400466600424
+Poisson regression,-2,0,17,2026-10-19,203,217.30399988361688
+Poisson regression,-2,0,18,2026-10-19,207,215.23655270925414
+Poisson regression,-2,0,19,2026-10-19,220,208.93061284902672
+Poisson regression,-2,0,20,2026-10-19,223,220.61173969264232
+Poisson regression,-2,0,21,2026-10-19,198,218.02758815891062
+Poisson regression,-2,0,22,2026-10-19,200,211.8251540442229
+Poisson regression,-2,0,23,2026-10-19,133,146.79889831852915
+Poisson regression,-2,1,0,2026-10-20,72,85.08630758114728
+Poisson regression,-2,1,1,2026-10-20,42,41.57287710246309
+Poisson regression,-2,1,2,2026-10-20,20,17.499340221347815
+Poisson regression,-2,1,3,2026-10-20,9,8.414075668064392
+Poisson regression,-2,1,4,2026-10-20,3,6.248109510436582
+Poisson regression,-2,1,5,2026-10-20,7,5.524343020445229
+Poisson regression,-2,1,6,2026-10-20,15,15.436322682569308
+Poisson regression,-2,1,7,2026-10-20,53,45.70880610488956
+Poisson regression,-2,1,8,2026-10-20,124,107.10140028290796
+Poisson regression,-2,1,9,2026-10-20,175,172.1271622627589
+Poisson regression,-2,1,10,2026-10-20,202,219.37136571729312
+Poisson regression,-2,1,11,2026-10-20,223,232.29085549532977
+Poisson regression,-2,1,12,2026-10-20,226,217.9242190524855
+Poisson regression,-2,1,13,2026-10-20,230,233.73791725870268
+Poisson regression,-2,1,14,2026-10-20,224,237.04589713603292
+Poisson regression,-2,1,15,2026-10-20,243,232.60093331019152
+Poisson regression,-2,1,16,2026-10-20,266,242.52671980462839
+Poisson regression,-2,1,17,2026-10-20,197,227.32988639284878
+Poisson regression,-2,1,18,2026-10-20,203,207.89685963191351
+Poisson regression,-2,1,19,2026-10-20,205,206.242877522136
+Poisson regression,-2,1,20,2026-10-20,225,219.26799962779782
+Poisson regression,-2,1,21,2026-10-20,232,220.0949215184547
+Poisson regression,-2,1,22,2026-10-20,213,207.5867356382207
+Poisson regression,-2,1,23,2026-10-20,150,139.76708443260472
+Poisson regression,-2,2,0,2026-10-21,101,82.08835102526058
+Poisson regression,-2,2,1,2026-10-21,42,41.15927481397984
+Poisson regression,-2,2,2,2026-10-21,12,17.396288788746
+Poisson regression,-2,2,3,2026-10-21,10,10.267168412588722
+Poisson regression,-2,2,4,2026-10-21,4,6.248109510436582
+Poisson regression,-2,2,5,2026-10-21,5,6.35152807585194
+Poisson regression,-2,2,6,2026-10-21,17,19.044696492075463
+Poisson regression,-2,2,7,2026-10-21,46,40.952481575922555
+Poisson regression,-2,2,8,2026-10-21,94,97.38626290270119
+Poisson regression,-2,2,9,2026-10-21,155,169.12902935655967
+Poisson regression,-2,2,10,2026-10-21,208,223.29909610317216
+Poisson regression,-2,2,11,2026-10-21,233,229.50027101484676
+Poisson regression,-2,2,12,2026-10-21,214,209.34411654164262
+Poisson regression,-2,2,13,2026-10-21,231,234.46148298526992
+Poisson regression,-2,2,14,2026-10-21,206,223.8158777618704
+Poisson regression,-2,2,15,2026-10-21,203,224.02258900567574
+Poisson regression,-2,2,16,2026-10-21,216,225.77960641551869
+Poisson regression,-2,2,17,2026-10-21,246,216.68377332569813
+Poisson regression,-2,2,18,2026-10-21,216,194.4590609791212
+Poisson regression,-2,2,19,2026-10-21,205,215.23655270925434
+Poisson regression,-2,2,20,2026-10-21,226,211.92853074851158
+Poisson regression,-2,2,21,2026-10-21,219,215.96016712090474
+Poisson regression,-2,2,22,2026-10-21,183,193.9422269338297
+Poisson regression,-2,2,23,2026-10-21,143,142.35219241026988
+Poisson regression,-2,3,0,2026-10-22,82,71.49801731198941
+Poisson regression,-2,3,1,2026-10-22,32,36.347628356513006
+Poisson regression,-2,3,2,2026-10-22,19,18.04210893301775
+Poisson regression,-2,3,3,2026-10-22,8,8.166517022038871
+Poisson regression,-2,3,4,2026-10-22,3,6.8984312302387245
+Poisson regression,-2,3,5,2026-10-22,5,6.70297104750346
+Poisson regression,-2,3,6,2026-10-22,21,18.334889413666332
+Poisson regression,-2,3,7,2026-10-22,38,37.42453046287671
+Poisson regression,-2,3,8,2026-10-22,100,100.4799595114069
+Poisson regression,-2,3,9,2026-10-22,136,154.93118760477591
+Poisson regression,-2,3,10,2026-10-22,198,196.06365933404751
+Poisson regression,-2,3,11,2026-10-22,222,218.68387869511005
+Poisson regression,-2,3,12,2026-10-22,208,202.42911811527566
+Poisson regression,-2,3,13,2026-10-22,227,217.80263336710865
+Poisson regression,-2,3,14,2026-10-22,218,209.1860146195961
+Poisson regression,-2,3,15,2026-10-22,206,210.2631372310675
+Poisson regression,-2,3,16,2026-10-22,209,221.03395785371444
+Poisson regression,-2,3,17,2026-10-22,206,199.09949049199213
+Poisson regression,-2,3,18,2026-10-22,185,194.6926492527191
+Poisson regression,-2,3,19,2026-10-22,210,192.14650200843798
+Poisson regression,-2,3,20,2026-10-22,227,200.47051626691626
+Poisson regression,-2,3,21,2026-10-22,211,204.1918405860424
+Poisson regression,-2,3,22,2026-10-22,185,184.703736525866
+Poisson regression,-2,3,23,2026-10-22,133,132.8935672151095
+Poisson regression,-2,4,0,2026-10-23,83,70.7557846382165
+Poisson regression,-2,4,1,2026-10-23,35,33.150850680127824
+Poisson regression,-2,4,2,2026-10-23,8,14.81446822443458
+Poisson regression,-2,4,3,2026-10-23,12,7.281834056673612
+Poisson regression,-2,4,4,2026-10-23,8,5.753527174116926
+Poisson regression,-2,4,5,2026-10-23,4,6.976660390074488
+Poisson regression,-2,4,6,2026-10-23,14,13.488696067920438
+Poisson regression,-2,4,7,2026-10-23,38,37.63148666297127
+Poisson regression,-2,4,8,2026-10-23,88,87.16568447754251
+Poisson regression,-2,4,9,2026-10-23,131,139.65938825803795
+Poisson regression,-2,4,10,2026-10-23,170,180.336349995508
+Poisson regression,-2,4,11,2026-10-23,176,196.64665358355356
+Poisson regression,-2,4,12,2026-10-23,193,176.97207789847192
+Poisson regression,-2,4,13,2026-10-23,182,183.49667534018457
+Poisson regression,-2,4,14,2026-10-23,187,196.13697821498133
+Poisson regression,-2,4,15,2026-10-23,176,179.0110318886794
+Poisson regression,-2,4,16,2026-10-23,205,199.09310635405708
+Poisson regression,-2,4,17,2026-10-23,180,184.5161129415652
+Poisson regression,-2,4,18,2026-10-23,181,169.12253052888258
+Poisson regression,-2,4,19,2026-10-23,153,184.41416974806103
+Poisson regression,-2,4,20,2026-10-23,200,185.43359584565997
+Poisson regression,-2,4,21,2026-10-23,181,184.6180560065218
+Poisson regression,-2,4,22,2026-10-23,179,167.49160742263552
+Poisson regression,-2,4,23,2026-10-23,123,118.8666572697341
+Poisson regression,-2,5,0,2026-10-24,46,53.23886059311347
+Poisson regression,-2,5,1,2026-10-24,25,27.296674407538006
+Poisson regression,-2,5,2,2026-10-24,12,12.24397222779762
+Poisson regression,-2,5,3,2026-10-24,10,5.744159508387229
+Poisson regression,-2,5,4,2026-10-24,6,5.4389069484388335
+Poisson regression,-2,5,5,2026-10-24,4,4.3289805443311575
+Poisson regression,-2,5,6,2026-10-24,8,12.855291854776151
+Poisson regression,-2,5,7,2026-10-24,28,29.842384738684498
+Poisson regression,-2,5,8,2026-10-24,70,69.1139636354866
+Poisson regression,-2,5,9,2026-10-24,93,115.72064363944894
+Poisson regression,-2,5,10,2026-10-24,153,147.88098015069139
+Poisson regression,-2,5,11,2026-10-24,154,146.86321363485655
+Poisson regression,-2,5,12,2026-10-24,161,142.079573593236
+Poisson regression,-2,5,13,2026-10-24,158,148.79695792547503
+Poisson regression,-2,5,14,2026-10-24,156,158.15984185462293
+Poisson regression,-2,5,15,2026-10-24,143,151.85013633280684
+Poisson regression,-2,5,16,2026-10-24,179,155.31030048032733
+Poisson regression,-2,5,17,2026-10-24,161,146.35432535542964
+Poisson regression,-2,5,18,2026-10-24,144,144.42052406988387
+Poisson regression,-2,5,19,2026-10-24,158,149.81469737887974
+Poisson regression,-2,5,20,2026-10-24,155,149.40760330040536
+Poisson regression,-2,5,21,2026-10-24,154,151.23950975978104
+Poisson regression,-2,5,22,2026-10-24,129,135.97290119998578
+Poisson regression,-2,5,23,2026-10-24,96,91.8068672563916
+Poisson regression,-2,6,0,2026-10-25,55,59.65661526810747
+Poisson regression,-2,6,1,2026-10-25,28,28.96855206532935
+Poisson regression,-2,6,2,2026-10-25,16,12.540234142963866
+Poisson regression,-2,6,3,2026-10-25,2,6.764986096532797
+Poisson regression,-2,6,4,2026-10-25,4,5.524343020445229
+Poisson regression,-2,6,5,2026-10-25,3,5.421101936906492
+Poisson regression,-2,6,6,2026-10-25,22,13.88560109798566
+Poisson regression,-2,6,7,2026-10-25,40,31.346009603486763
+Poisson regression,-2,6,8,2026-10-25,84,73.19998632025947
+Poisson regression,-2,6,9,2026-10-25,124,122.50583918732522
+Poisson regression,-2,6,10,2026-10-25,145,151.55552611408
+Poisson regression,-2,6,11,2026-10-25,153,178.43432093666783
+Poisson regression,-2,6,12,2026-10-25,155,157.75849476558756
+Poisson regression,-2,6,13,2026-10-25,170,170.576367958891
+Poisson regression,-2,6,14,2026-10-25,177,172.64411000464005
+Poisson regression,-2,6,15,2026-10-25,166,165.5109615329419
+Poisson regression,-2,6,16,2026-10-25,169,167.88850664625716
+Poisson regression,-2,6,17,2026-10-25,162,160.0325918967212
+Poisson regression,-2,6,18,2026-10-25,138,139.45689024575682
+Poisson regression,-2,6,19,2026-10-25,164,152.58946568622133
+Poisson regression,-2,6,20,2026-10-25,129,159.72249374545572
+Poisson regression,-2,6,21,2026-10-25,164,165.71769897953635
+Poisson regression,-2,6,22,2026-10-25,145,152.89963854989026
+Poisson regression,-2,6,23,2026-10-25,110,103.89695892705365
+Gradient boosting,-2,0,0,2026-10-19,90,86.2163719494824
+Gradient boosting,-2,0,1,2026-10-19,34,45.53900192780982
+Gradient boosting,-2,0,2,2026-10-19,11,15.80576738839825
+Gradient boosting,-2,0,3,2026-10-19,8,9.04931063750795
+Gradient boosting,-2,0,4,2026-10-19,5,7.975773281634281
+Gradient boosting,-2,0,5,2026-10-19,6,7.988127671959989
+Gradient boosting,-2,0,6,2026-10-19,12,12.048967236854551
+Gradient boosting,-2,0,7,2026-10-19,35,40.62780063575448
+Gradient boosting,-2,0,8,2026-10-19,107,93.81033899889194
+Gradient boosting,-2,0,9,2026-10-19,160,167.25857024734782
+Gradient boosting,-2,0,10,2026-10-19,191,223.81971297046732
+Gradient boosting,-2,0,11,2026-10-19,228,220.74275757083177
+Gradient boosting,-2,0,12,2026-10-19,199,222.01038641081442
+Gradient boosting,-2,0,13,2026-10-19,235,242.8022853014992
+Gradient boosting,-2,0,14,2026-10-19,225,244.14718933745198
+Gradient boosting,-2,0,15,2026-10-19,219,242.24590983789213
+Gradient boosting,-2,0,16,2026-10-19,256,249.55559224551897
+Gradient boosting,-2,0,17,2026-10-19,203,212.84484401953603
+Gradient boosting,-2,0,18,2026-10-19,207,205.4178211696159
+Gradient boosting,-2,0,19,2026-10-19,220,199.14530067390947
+Gradient boosting,-2,0,20,2026-10-19,223,208.99847453845888
+Gradient boosting,-2,0,21,2026-10-19,198,200.3192000811806
+Gradient boosting,-2,0,22,2026-10-19,200,200.29965681980914
+Gradient boosting,-2,0,23,2026-10-19,133,145.66322524265826
+Gradient boosting,-2,1,0,2026-10-20,72,85.72608635103097
+Gradient boosting,-2,1,1,2026-10-20,42,44.69712767656805
+Gradient boosting,-2,1,2,2026-10-20,20,17.432531354774152
+Gradient boosting,-2,1,3,2026-10-20,9,11.384696085688674
+Gradient boosting,-2,1,4,2026-10-20,3,7.849673031602308
+Gradient boosting,-2,1,5,2026-10-20,7,8.099598706401485
+Gradient boosting,-2,1,6,2026-10-20,15,15.083286514033114
+Gradient boosting,-2,1,7,2026-10-20,53,42.12140937735934
+Gradient boosting,-2,1,8,2026-10-20,124,118.54664601444894
+Gradient boosting,-2,1,9,2026-10-20,175,168.71815355025402
+Gradient boosting,-2,1,10,2026-10-20,202,210.58147494219818
+Gradient boosting,-2,1,11,2026-10-20,223,215.98206188818344
+Gradient boosting,-2,1,12,2026-10-20,226,209.101943277533
+Gradient boosting,-2,1,13,2026-10-20,230,239.23403260597186
+Gradient boosting,-2,1,14,2026-10-20,224,245.6046493411463
+Gradient boosting,-2,1,15,2026-10-20,243,245.67007432321276
+Gradient boosting,-2,1,16,2026-10-20,266,238.51285262809347
+Gradient boosting,-2,1,17,2026-10-20,197,216.79069548648462
+Gradient boosting,-2,1,18,2026-10-20,203,212.09772526122512
+Gradient boosting,-2,1,19,2026-10-20,205,195.42765313979254
+Gradient boosting,-2,1,20,2026-10-20,225,214.38381073658954
+Gradient boosting,-2,1,21,2026-10-20,232,216.72941857339413
+Gradient boosting,-2,1,22,2026-10-20,213,217.24073888704373
+Gradient boosting,-2,1,23,2026-10-20,150,132.4637013613764
+Gradient boosting,-2,2,0,2026-10-21,101,83.26700936277562
+Gradient boosting,-2,2,1,2026-10-21,42,38.98662060849998
+Gradient boosting,-2,2,2,2026-10-21,12,17.713902477453363
+Gradient boosting,-2,2,3,2026-10-21,10,9.333122476654513
+Gradient boosting,-2,2,4,2026-10-21,4,6.522431100058786
+Gradient boosting,-2,2,5,2026-10-21,5,8.131995535504567
+Gradient boosting,-2,2,6,2026-10-21,17,17.67590080450403
+Gradient boosting,-2,2,7,2026-10-21,46,38.19324637495168
+Gradient boosting,-2,2,8,2026-10-21,94,102.18218788520755
+Gradient boosting,-2,2,9,2026-10-21,155,152.70028504680246
+Gradient boosting,-2,2,10,2026-10-21,208,228.23010160010963
+Gradient boosting,-2,2,11,2026-10-21,233,217.21477754038133
+Gradient boosting,-2,2,12,2026-10-21,214,204.56792009807438
+Gradient boosting,-2,2,13,2026-10-21,231,213.39183601499212
+Gradient boosting,-2,2,14,2026-10-21,206,219.49123676805974
+Gradient boosting,-2,2,15,2026-10-21,203,223.96737215344208
+Gradient boosting,-2,2,16,2026-10-21,216,222.91267502520225
+Gradient boosting,-2,2,17,2026-10-21,246,208.82130905948523
+Gradient boosting,-2,2,18,2026-10-21,216,179.65522628933897
+Gradient boosting,-2,2,19,2026-10-21,205,211.1638350017073
+Gradient boosting,-2,2,20,2026-10-21,226,207.905958955837
+Gradient boosting,-2,2,21,2026-10-21,219,204.68896637073829
+Gradient boosting,-2,2,22,2026-10-21,183,183.34124995479021
+Gradient boosting,-2,2,23,2026-10-21,143,127.30886122817925
+Gradient boosting,-2,3,0,2026-10-22,82,74.45708400079279
+Gradient boosting,-2,3,1,2026-10-22,32,39.74110279175467
+Gradient boosting,-2,3,2,2026-10-22,19,17.0825680215127
+Gradient boosting,-2,3,3,2026-10-22,8,7.427643518175045
+Gradient boosting,-2,3,4,2026-10-22,3,9.704138449740425
+Gradient boosting,-2,3,5,2026-10-22,5,7.924071760922513
+Gradient boosting,-2,3,6,2026-10-22,21,12.366595417472029
+Gradient boosting,-2,3,7,2026-10-22,38,41.77760903864812
+Gradient boosting,-2,3,8,2026-10-22,100,102.57401190574984
+Gradient boosting,-2,3,9,2026-10-22,136,154.34406291962767
+Gradient boosting,-2,3,10,2026-10-22,198,204.6611024796245
+Gradient boosting,-2,3,11,2026-10-22,222,200.5916390379709
+Gradient boosting,-2,3,12,2026-10-22,208,201.97527363976738
+Gradient boosting,-2,3,13,2026-10-22,227,208.15898520285998
+Gradient boosting,-2,3,14,2026-10-22,218,208.458932857116
+Gradient boosting,-2,3,15,2026-10-22,206,199.10476228728095
+Gradient boosting,-2,3,16,2026-10-22,209,204.51830439098637
+Gradient boosting,-2,3,17,2026-10-22,206,200.03425709125702
+Gradient boosting,-2,3,18,2026-10-22,185,176.90286160646997
+Gradient boosting,-2,3,19,2026-10-22,210,189.62677075669058
+Gradient boosting,-2,3,20,2026-10-22,227,199.03758838677842
+Gradient boosting,-2,3,21,2026-10-22,211,206.92083029609523
+Gradient boosting,-2,3,22,2026-10-22,185,179.21915860299322
+Gradient boosting,-2,3,23,2026-10-22,133,129.38341572592367
+Gradient boosting,-2,4,0,2026-10-23,83,70.84072609845806
+Gradient boosting,-2,4,1,2026-10-23,35,37.10891862147732
+Gradient boosting,-2,4,2,2026-10-23,8,16.913195453298712
+Gradient boosting,-2,4,3,2026-10-23,12,9.863992564934073
+Gradient boosting,-2,4,4,2026-10-23,8,8.197348465182811
+Gradient boosting,-2,4,5,2026-10-23,4,6.943819490327635
+Gradient boosting,-2,4,6,2026-10-23,14,12.529446305408962
+Gradient boosting,-2,4,7,2026-10-23,38,33.83915076980576
+Gradient boosting,-2,4,8,2026-10-23,88,81.78157056523659
+Gradient boosting,-2,4,9,2026-10-23,131,145.96603122769014
+Gradient boosting,-2,4,10,2026-10-23,170,176.47457764607552
+Gradient boosting,-2,4,11,2026-10-23,176,183.80161551292355
+Gradient boosting,-2,4,12,2026-10-23,193,177.91648245051869
+Gradient boosting,-2,4,13,2026-10-23,182,182.7500314478518
+Gradient boosting,-2,4,14,2026-10-23,187,196.99685041411797
+Gradient boosting,-2,4,15,2026-10-23,176,187.59399081830213
+Gradient boosting,-2,4,16,2026-10-23,205,189.29211679589787
+Gradient boosting,-2,4,17,2026-10-23,180,187.80875736561237
+Gradient boosting,-2,4,18,2026-10-23,181,173.07217229527862
+Gradient boosting,-2,4,19,2026-10-23,153,167.41861672635983
+Gradient boosting,-2,4,20,2026-10-23,200,171.840165108811
+Gradient boosting,-2,4,21,2026-10-23,181,176.3623089437463
+Gradient boosting,-2,4,22,2026-10-23,179,165.94853564045613
+Gradient boosting,-2,4,23,2026-10-23,123,120.67837874590371
+Gradient boosting,-2,5,0,2026-10-24,46,51.00889847103865
+Gradient boosting,-2,5,1,2026-10-24,25,28.51350097406636
+Gradient boosting,-2,5,2,2026-10-24,12,12.315230851898368
+Gradient boosting,-2,5,3,2026-10-24,10,5.405133900322367
+Gradient boosting,-2,5,4,2026-10-24,6,7.319020051316459
+Gradient boosting,-2,5,5,2026-10-24,4,6.851004251314448
+Gradient boosting,-2,5,6,2026-10-24,8,9.875793671463038
+Gradient boosting,-2,5,7,2026-10-24,28,30.47221467912482
+Gradient boosting,-2,5,8,2026-10-24,70,65.93647341304468
+Gradient boosting,-2,5,9,2026-10-24,93,118.66009716876486
+Gradient boosting,-2,5,10,2026-10-24,153,138.8080285158671
+Gradient boosting,-2,5,11,2026-10-24,154,142.16930464410018
+Gradient boosting,-2,5,12,2026-10-24,161,139.26342128411903
+Gradient boosting,-2,5,13,2026-10-24,158,141.93374534501933
+Gradient boosting,-2,5,14,2026-10-24,156,154.21441286712516
+Gradient boosting,-2,5,15,2026-10-24,143,141.4133340932182
+Gradient boosting,-2,5,16,2026-10-24,179,153.85890993008425
+Gradient boosting,-2,5,17,2026-10-24,161,145.8528895340138
+Gradient boosting,-2,5,18,2026-10-24,144,145.0396615373008
+Gradient boosting,-2,5,19,2026-10-24,158,134.60172393521225
+Gradient boosting,-2,5,20,2026-10-24,155,142.4388011212677
+Gradient boosting,-2,5,21,2026-10-24,154,150.60796562322383
+Gradient boosting,-2,5,22,2026-10-24,129,138.56915712937158
+Gradient boosting,-2,5,23,2026-10-24,96,100.72123832966817
+Gradient boosting,-2,6,0,2026-10-25,55,70.48395162120069
+Gradient boosting,-2,6,1,2026-10-25,28,30.109280871378015
+Gradient boosting,-2,6,2,2026-10-25,16,14.833274536810192
+Gradient boosting,-2,6,3,2026-10-25,2,7.912047521173801
+Gradient boosting,-2,6,4,2026-10-25,4,5.193534447315855
+Gradient boosting,-2,6,5,2026-10-25,3,5.5428006571328305
+Gradient boosting,-2,6,6,2026-10-25,22,14.229396061909801
+Gradient boosting,-2,6,7,2026-10-25,40,32.63699842694308
+Gradient boosting,-2,6,8,2026-10-25,84,66.0660292155191
+Gradient boosting,-2,6,9,2026-10-25,124,114.01300722112215
+Gradient boosting,-2,6,10,2026-10-25,145,143.1974743910724
+Gradient boosting,-2,6,11,2026-10-25,153,168.52825691356762
+Gradient boosting,-2,6,12,2026-10-25,155,153.1497037754336
+Gradient boosting,-2,6,13,2026-10-25,170,174.2618794407844
+Gradient boosting,-2,6,14,2026-10-25,177,164.6073792437383
+Gradient boosting,-2,6,15,2026-10-25,166,152.5819958451184
+Gradient boosting,-2,6,16,2026-10-25,169,149.6379500326738
+Gradient boosting,-2,6,17,2026-10-25,162,151.2275363332041
+Gradient boosting,-2,6,18,2026-10-25,138,139.13052615020854
+Gradient boosting,-2,6,19,2026-10-25,164,138.65208383391922
+Gradient boosting,-2,6,20,2026-10-25,129,138.8681879029531
+Gradient boosting,-2,6,21,2026-10-25,164,155.4764951059323
+Gradient boosting,-2,6,22,2026-10-25,145,132.2298243604875
+Gradient boosting,-2,6,23,2026-10-25,110,95.35090562896221
+Seasonal naive (last week),-1,0,0,2026-10-26,85,90.0
+Seasonal naive (last week),-1,0,1,2026-10-26,34,34.0
+Seasonal naive (last week),-1,0,2,2026-10-26,13,11.0
+Seasonal naive (last week),-1,0,3,2026-10-26,8,8.0
+Seasonal naive (last week),-1,0,4,2026-10-26,7,5.0
+Seasonal naive (last week),-1,0,5,2026-10-26,4,6.0
+Seasonal naive (last week),-1,0,6,2026-10-26,9,12.0
+Seasonal naive (last week),-1,0,7,2026-10-26,46,35.0
+Seasonal naive (last week),-1,0,8,2026-10-26,106,107.0
+Seasonal naive (last week),-1,0,9,2026-10-26,174,160.0
+Seasonal naive (last week),-1,0,10,2026-10-26,209,191.0
+Seasonal naive (last week),-1,0,11,2026-10-26,243,228.0
+Seasonal naive (last week),-1,0,12,2026-10-26,205,199.0
+Seasonal naive (last week),-1,0,13,2026-10-26,226,235.0
+Seasonal naive (last week),-1,0,14,2026-10-26,233,225.0
+Seasonal naive (last week),-1,0,15,2026-10-26,207,219.0
+Seasonal naive (last week),-1,0,16,2026-10-26,220,256.0
+Seasonal naive (last week),-1,0,17,2026-10-26,205,203.0
+Seasonal naive (last week),-1,0,18,2026-10-26,187,207.0
+Seasonal naive (last week),-1,0,19,2026-10-26,206,220.0
+Seasonal naive (last week),-1,0,20,2026-10-26,241,223.0
+Seasonal naive (last week),-1,0,21,2026-10-26,212,198.0
+Seasonal naive (last week),-1,0,22,2026-10-26,164,200.0
+Seasonal naive (last week),-1,0,23,2026-10-26,144,133.0
+Seasonal naive (last week),-1,1,0,2026-10-27,89,72.0
+Seasonal naive (last week),-1,1,1,2026-10-27,29,42.0
+Seasonal naive (last week),-1,1,2,2026-10-27,9,20.0
+Seasonal naive (last week),-1,1,3,2026-10-27,7,9.0
+Seasonal naive (last week),-1,1,4,2026-10-27,10,3.0
+Seasonal naive (last week),-1,1,5,2026-10-27,14,7.0
+Seasonal naive (last week),-1,1,6,2026-10-27,12,15.0
+Seasonal naive (last week),-1,1,7,2026-10-27,46,53.0
+Seasonal naive (last week),-1,1,8,2026-10-27,109,124.0
+Seasonal naive (last week),-1,1,9,2026-10-27,164,175.0
+Seasonal naive (last week),-1,1,10,2026-10-27,231,202.0
+Seasonal naive (last week),-1,1,11,2026-10-27,230,223.0
+Seasonal naive (last week),-1,1,12,2026-10-27,213,226.0
+Seasonal naive (last week),-1,1,13,2026-10-27,214,230.0
+Seasonal naive (last week),-1,1,14,2026-10-27,257,224.0
+Seasonal naive (last week),-1,1,15,2026-10-27,231,243.0
+Seasonal naive (last week),-1,1,16,2026-10-27,258,266.0
+Seasonal naive (last week),-1,1,17,2026-10-27,259,197.0
+Seasonal naive (last week),-1,1,18,2026-10-27,162,203.0
+Seasonal naive (last week),-1,1,19,2026-10-27,227,205.0
+Seasonal naive (last week),-1,1,20,2026-10-27,239,225.0
+Seasonal naive (last week),-1,1,21,2026-10-27,234,232.0
+Seasonal naive (last week),-1,1,22,2026-10-27,206,213.0
+Seasonal naive (last week),-1,1,23,2026-10-27,144,150.0
+Seasonal naive (last week),-1,2,0,2026-10-28,68,101.0
+Seasonal naive (last week),-1,2,1,2026-10-28,32,42.0
+Seasonal naive (last week),-1,2,2,2026-10-28,12,12.0
+Seasonal naive (last week),-1,2,3,2026-10-28,5,10.0
+Seasonal naive (last week),-1,2,4,2026-10-28,6,4.0
+Seasonal naive (last week),-1,2,5,2026-10-28,1,5.0
+Seasonal naive (last week),-1,2,6,2026-10-28,12,17.0
+Seasonal naive (last week),-1,2,7,2026-10-28,35,46.0
+Seasonal naive (last week),-1,2,8,2026-10-28,112,94.0
+Seasonal naive (last week),-1,2,9,2026-10-28,171,155.0
+Seasonal naive (last week),-1,2,10,2026-10-28,214,208.0
+Seasonal naive (last week),-1,2,11,2026-10-28,257,233.0
+Seasonal naive (last week),-1,2,12,2026-10-28,234,214.0
+Seasonal naive (last week),-1,2,13,2026-10-28,251,231.0
+Seasonal naive (last week),-1,2,14,2026-10-28,238,206.0
+Seasonal naive (last week),-1,2,15,2026-10-28,244,203.0
+Seasonal naive (last week),-1,2,16,2026-10-28,235,216.0
+Seasonal naive (last week),-1,2,17,2026-10-28,205,246.0
+Seasonal naive (last week),-1,2,18,2026-10-28,188,216.0
+Seasonal naive (last week),-1,2,19,2026-10-28,196,205.0
+Seasonal naive (last week),-1,2,20,2026-10-28,219,226.0
+Seasonal naive (last week),-1,2,21,2026-10-28,215,219.0
+Seasonal naive (last week),-1,2,22,2026-10-28,187,183.0
+Seasonal naive (last week),-1,2,23,2026-10-28,140,143.0
+Seasonal naive (last week),-1,3,0,2026-10-29,73,82.0
+Seasonal naive (last week),-1,3,1,2026-10-29,39,32.0
+Seasonal naive (last week),-1,3,2,2026-10-29,16,19.0
+Seasonal naive (last week),-1,3,3,2026-10-29,8,8.0
+Seasonal naive (last week),-1,3,4,2026-10-29,10,3.0
+Seasonal naive (last week),-1,3,5,2026-10-29,7,5.0
+Seasonal naive (last week),-1,3,6,2026-10-29,14,21.0
+Seasonal naive (last week),-1,3,7,2026-10-29,56,38.0
+Seasonal naive (last week),-1,3,8,2026-10-29,94,100.0
+Seasonal naive (last week),-1,3,9,2026-10-29,155,136.0
+Seasonal naive (last week),-1,3,10,2026-10-29,177,198.0
+Seasonal naive (last week),-1,3,11,2026-10-29,211,222.0
+Seasonal naive (last week),-1,3,12,2026-10-29,202,208.0
+Seasonal naive (last week),-1,3,13,2026-10-29,209,227.0
+Seasonal naive (last week),-1,3,14,2026-10-29,255,218.0
+Seasonal naive (last week),-1,3,15,2026-10-29,208,206.0
+Seasonal naive (last week),-1,3,16,2026-10-29,220,209.0
+Seasonal naive (last week),-1,3,17,2026-10-29,202,206.0
+Seasonal naive (last week),-1,3,18,2026-10-29,160,185.0
+Seasonal naive (last week),-1,3,19,2026-10-29,194,210.0
+Seasonal naive (last week),-1,3,20,2026-10-29,202,227.0
+Seasonal naive (last week),-1,3,21,2026-10-29,247,211.0
+Seasonal naive (last week),-1,3,22,2026-10-29,165,185.0
+Seasonal naive (last week),-1,3,23,2026-10-29,127,133.0
+Seasonal naive (last week),-1,4,0,2026-10-30,79,83.0
+Seasonal naive (last week),-1,4,1,2026-10-30,32,35.0
+Seasonal naive (last week),-1,4,2,2026-10-30,10,8.0
+Seasonal naive (last week),-1,4,3,2026-10-30,12,12.0
+Seasonal naive (last week),-1,4,4,2026-10-30,4,8.0
+Seasonal naive (last week),-1,4,5,2026-10-30,10,4.0
+Seasonal naive (last week),-1,4,6,2026-10-30,14,14.0
+Seasonal naive (last week),-1,4,7,2026-10-30,32,38.0
+Seasonal naive (last week),-1,4,8,2026-10-30,96,88.0
+Seasonal naive (last week),-1,4,9,2026-10-30,143,131.0
+Seasonal naive (last week),-1,4,10,2026-10-30,221,170.0
+Seasonal naive (last week),-1,4,11,2026-10-30,204,176.0
+Seasonal naive (last week),-1,4,12,2026-10-30,140,193.0
+Seasonal naive (last week),-1,4,13,2026-10-30,185,182.0
+Seasonal naive (last week),-1,4,14,2026-10-30,184,187.0
+Seasonal naive (last week),-1,4,15,2026-10-30,160,176.0
+Seasonal naive (last week),-1,4,16,2026-10-30,202,205.0
+Seasonal naive (last week),-1,4,17,2026-10-30,182,180.0
+Seasonal naive (last week),-1,4,18,2026-10-30,175,181.0
+Seasonal naive (last week),-1,4,19,2026-10-30,132,153.0
+Seasonal naive (last week),-1,4,20,2026-10-30,171,200.0
+Seasonal naive (last week),-1,4,21,2026-10-30,159,181.0
+Seasonal naive (last week),-1,4,22,2026-10-30,170,179.0
+Seasonal naive (last week),-1,4,23,2026-10-30,111,123.0
+Seasonal naive (last week),-1,5,0,2026-10-31,55,46.0
+Seasonal naive (last week),-1,5,1,2026-10-31,30,25.0
+Seasonal naive (last week),-1,5,2,2026-10-31,8,12.0
+Seasonal naive (last week),-1,5,3,2026-10-31,7,10.0
+Seasonal naive (last week),-1,5,4,2026-10-31,8,6.0
+Seasonal naive (last week),-1,5,5,2026-10-31,4,4.0
+Seasonal naive (last week),-1,5,6,2026-10-31,18,8.0
+Seasonal naive (last week),-1,5,7,2026-10-31,29,28.0
+Seasonal naive (last week),-1,5,8,2026-10-31,71,70.0
+Seasonal naive (last week),-1,5,9,2026-10-31,85,93.0
+Seasonal naive (last week),-1,5,10,2026-10-31,148,153.0
+Seasonal naive (last week),-1,5,11,2026-10-31,163,154.0
+Seasonal naive (last week),-1,5,12,2026-10-31,128,161.0
+Seasonal naive (last week),-1,5,13,2026-10-31,168,158.0
+Seasonal naive (last week),-1,5,14,2026-10-31,133,156.0
+Seasonal naive (last week),-1,5,15,2026-10-31,142,143.0
+Seasonal naive (last week),-1,5,16,2026-10-31,164,179.0
+Seasonal naive (last week),-1,5,17,2026-10-31,131,161.0
+Seasonal naive (last week),-1,5,18,2026-10-31,125,144.0
+Seasonal naive (last week),-1,5,19,2026-10-31,153,158.0
+Seasonal naive (last week),-1,5,20,2026-10-31,133,155.0
+Seasonal naive (last week),-1,5,21,2026-10-31,159,154.0
+Seasonal naive (last week),-1,5,22,2026-10-31,126,129.0
+Seasonal naive (last week),-1,5,23,2026-10-31,109,96.0
+Seasonal naive (last week),-1,6,0,2026-11-01,73,55.0
+Seasonal naive (last week),-1,6,1,2026-11-01,31,28.0
+Seasonal naive (last week),-1,6,2,2026-11-01,17,16.0
+Seasonal naive (last week),-1,6,3,2026-11-01,13,2.0
+Seasonal naive (last week),-1,6,4,2026-11-01,3,4.0
+Seasonal naive (last week),-1,6,5,2026-11-01,5,3.0
+Seasonal naive (last week),-1,6,6,2026-11-01,13,22.0
+Seasonal naive (last week),-1,6,7,2026-11-01,27,40.0
+Seasonal naive (last week),-1,6,8,2026-11-01,66,84.0
+Seasonal naive (last week),-1,6,9,2026-11-01,150,124.0
+Seasonal naive (last week),-1,6,10,2026-11-01,168,145.0
+Seasonal naive (last week),-1,6,11,2026-11-01,178,153.0
+Seasonal naive (last week),-1,6,12,2026-11-01,182,155.0
+Seasonal naive (last week),-1,6,13,2026-11-01,156,170.0
+Seasonal naive (last week),-1,6,14,2026-11-01,160,177.0
+Seasonal naive (last week),-1,6,15,2026-11-01,153,166.0
+Seasonal naive (last week),-1,6,16,2026-11-01,176,169.0
+Seasonal naive (last week),-1,6,17,2026-11-01,179,162.0
+Seasonal naive (last week),-1,6,18,2026-11-01,155,138.0
+Seasonal naive (last week),-1,6,19,2026-11-01,137,164.0
+Seasonal naive (last week),-1,6,20,2026-11-01,185,129.0
+Seasonal naive (last week),-1,6,21,2026-11-01,152,164.0
+Seasonal naive (last week),-1,6,22,2026-11-01,145,145.0
+Seasonal naive (last week),-1,6,23,2026-11-01,107,110.0
+4-week seasonal average,-1,0,0,2026-10-26,85,83.0
+4-week seasonal average,-1,0,1,2026-10-26,34,40.5
+4-week seasonal average,-1,0,2,2026-10-26,13,17.0
+4-week seasonal average,-1,0,3,2026-10-26,8,10.75
+4-week seasonal average,-1,0,4,2026-10-26,7,5.75
+4-week seasonal average,-1,0,5,2026-10-26,4,8.0
+4-week seasonal average,-1,0,6,2026-10-26,9,13.25
+4-week seasonal average,-1,0,7,2026-10-26,46,40.25
+4-week seasonal average,-1,0,8,2026-10-26,106,105.5
+4-week seasonal average,-1,0,9,2026-10-26,174,167.5
+4-week seasonal average,-1,0,10,2026-10-26,209,217.25
+4-week seasonal average,-1,0,11,2026-10-26,243,223.75
+4-week seasonal average,-1,0,12,2026-10-26,205,201.75
+4-week seasonal average,-1,0,13,2026-10-26,226,229.0
+4-week seasonal average,-1,0,14,2026-10-26,233,236.75
+4-week seasonal average,-1,0,15,2026-10-26,207,237.5
+4-week seasonal average,-1,0,16,2026-10-26,220,245.0
+4-week seasonal average,-1,0,17,2026-10-26,205,205.0
+4-week seasonal average,-1,0,18,2026-10-26,187,211.75
+4-week seasonal average,-1,0,19,2026-10-26,206,205.75
+4-week seasonal average,-1,0,20,2026-10-26,241,214.5
+4-week seasonal average,-1,0,21,2026-10-26,212,215.25
+4-week seasonal average,-1,0,22,2026-10-26,164,203.0
+4-week seasonal average,-1,0,23,2026-10-26,144,142.5
+4-week seasonal average,-1,1,0,2026-10-27,89,82.75
+4-week seasonal average,-1,1,1,2026-10-27,29,40.75
+4-week seasonal average,-1,1,2,2026-10-27,9,17.75
+4-week seasonal average,-1,1,3,2026-10-27,7,9.75
+4-week seasonal average,-1,1,4,2026-10-27,10,5.75
+4-week seasonal average,-1,1,5,2026-10-27,14,7.25
+4-week seasonal average,-1,1,6,2026-10-27,12,15.75
+4-week seasonal average,-1,1,7,2026-10-27,46,48.25
+4-week seasonal average,-1,1,8,2026-10-27,109,113.75
+4-week seasonal average,-1,1,9,2026-10-27,164,167.25
+4-week seasonal average,-1,1,10,2026-10-27,231,213.75
+4-week seasonal average,-1,1,11,2026-10-27,230,217.25
+4-week seasonal average,-1,1,12,2026-10-27,213,220.0
+4-week seasonal average,-1,1,13,2026-10-27,214,239.75
+4-week seasonal average,-1,1,14,2026-10-27,257,224.5
+4-week seasonal average,-1,1,15,2026-10-27,231,240.0
+4-week seasonal average,-1,1,16,2026-10-27,258,254.0
+4-week seasonal average,-1,1,17,2026-10-27,259,212.75
+4-week seasonal average,-1,1,18,2026-10-27,162,206.0
+4-week seasonal average,-1,1,19,2026-10-27,227,201.75
+4-week seasonal average,-1,1,20,2026-10-27,239,212.75
+4-week seasonal average,-1,1,21,2026-10-27,234,217.75
+4-week seasonal average,-1,1,22,2026-10-27,206,205.25
+4-week seasonal average,-1,1,23,2026-10-27,144,143.0
+4-week seasonal average,-1,2,0,2026-10-28,68,84.5
+4-week seasonal average,-1,2,1,2026-10-28,32,40.5
+4-week seasonal average,-1,2,2,2026-10-28,12,16.5
+4-week seasonal average,-1,2,3,2026-10-28,5,11.0
+4-week seasonal average,-1,2,4,2026-10-28,6,5.25
+4-week seasonal average,-1,2,5,2026-10-28,1,4.0
+4-week seasonal average,-1,2,6,2026-10-28,12,18.75
+4-week seasonal average,-1,2,7,2026-10-28,35,45.25
+4-week seasonal average,-1,2,8,2026-10-28,112,94.0
+4-week seasonal average,-1,2,9,2026-10-28,171,164.75
+4-week seasonal average,-1,2,10,2026-10-28,214,214.0
+4-week seasonal average,-1,2,11,2026-10-28,257,225.25
+4-week seasonal average,-1,2,12,2026-10-28,234,210.25
+4-week seasonal average,-1,2,13,2026-10-28,251,234.75
+4-week seasonal average,-1,2,14,2026-10-28,238,214.25
+4-week seasonal average,-1,2,15,2026-10-28,244,213.0
+4-week seasonal average,-1,2,16,2026-10-28,235,223.75
+4-week seasonal average,-1,2,17,2026-10-28,205,220.0
+4-week seasonal average,-1,2,18,2026-10-28,188,192.0
+4-week seasonal average,-1,2,19,2026-10-28,196,208.75
+4-week seasonal average,-1,2,20,2026-10-28,219,204.75
+4-week seasonal average,-1,2,21,2026-10-28,215,205.75
+4-week seasonal average,-1,2,22,2026-10-28,187,192.75
+4-week seasonal average,-1,2,23,2026-10-28,140,139.75
+4-week seasonal average,-1,3,0,2026-10-29,73,77.0
+4-week seasonal average,-1,3,1,2026-10-29,39,39.5
+4-week seasonal average,-1,3,2,2026-10-29,16,18.25
+4-week seasonal average,-1,3,3,2026-10-29,8,10.75
+4-week seasonal average,-1,3,4,2026-10-29,10,8.25
+4-week seasonal average,-1,3,5,2026-10-29,7,8.0
+4-week seasonal average,-1,3,6,2026-10-29,14,17.0
+4-week seasonal average,-1,3,7,2026-10-29,56,41.5
+4-week seasonal average,-1,3,8,2026-10-29,94,110.0
+4-week seasonal average,-1,3,9,2026-10-29,155,154.75
+4-week seasonal average,-1,3,10,2026-10-29,177,215.25
+4-week seasonal average,-1,3,11,2026-10-29,211,233.75
+4-week seasonal average,-1,3,12,2026-10-29,202,217.75
+4-week seasonal average,-1,3,13,2026-10-29,209,235.5
+4-week seasonal average,-1,3,14,2026-10-29,255,235.25
+4-week seasonal average,-1,3,15,2026-10-29,208,222.0
+4-week seasonal average,-1,3,16,2026-10-29,220,236.25
+4-week seasonal average,-1,3,17,2026-10-29,202,208.25
+4-week seasonal average,-1,3,18,2026-10-29,160,203.5
+4-week seasonal average,-1,3,19,2026-10-29,194,214.25
+4-week seasonal average,-1,3,20,2026-10-29,202,226.0
+4-week seasonal average,-1,3,21,2026-10-29,247,218.75
+4-week seasonal average,-1,3,22,2026-10-29,165,192.25
+4-week seasonal average,-1,3,23,2026-10-29,127,146.0
+4-week seasonal average,-1,4,0,2026-10-30,79,70.75
+4-week seasonal average,-1,4,1,2026-10-30,32,37.25
+4-week seasonal average,-1,4,2,2026-10-30,10,14.75
+4-week seasonal average,-1,4,3,2026-10-30,12,9.25
+4-week seasonal average,-1,4,4,2026-10-30,4,6.0
+4-week seasonal average,-1,4,5,2026-10-30,10,6.0
+4-week seasonal average,-1,4,6,2026-10-30,14,13.5
+4-week seasonal average,-1,4,7,2026-10-30,32,35.25
+4-week seasonal average,-1,4,8,2026-10-30,96,91.0
+4-week seasonal average,-1,4,9,2026-10-30,143,142.0
+4-week seasonal average,-1,4,10,2026-10-30,221,180.75
+4-week seasonal average,-1,4,11,2026-10-30,204,182.0
+4-week seasonal average,-1,4,12,2026-10-30,140,183.25
+4-week seasonal average,-1,4,13,2026-10-30,185,184.25
+4-week seasonal average,-1,4,14,2026-10-30,184,193.25
+4-week seasonal average,-1,4,15,2026-10-30,160,186.75
+4-week seasonal average,-1,4,16,2026-10-30,202,194.0
+4-week seasonal average,-1,4,17,2026-10-30,182,188.5
+4-week seasonal average,-1,4,18,2026-10-30,175,178.5
+4-week seasonal average,-1,4,19,2026-10-30,132,183.5
+4-week seasonal average,-1,4,20,2026-10-30,171,193.25
+4-week seasonal average,-1,4,21,2026-10-30,159,187.5
+4-week seasonal average,-1,4,22,2026-10-30,170,178.0
+4-week seasonal average,-1,4,23,2026-10-30,111,119.5
+4-week seasonal average,-1,5,0,2026-10-31,55,49.25
+4-week seasonal average,-1,5,1,2026-10-31,30,24.25
+4-week seasonal average,-1,5,2,2026-10-31,8,10.25
+4-week seasonal average,-1,5,3,2026-10-31,7,6.5
+4-week seasonal average,-1,5,4,2026-10-31,8,5.5
+4-week seasonal average,-1,5,5,2026-10-31,4,4.75
+4-week seasonal average,-1,5,6,2026-10-31,18,12.0
+4-week seasonal average,-1,5,7,2026-10-31,29,27.75
+4-week seasonal average,-1,5,8,2026-10-31,71,71.0
+4-week seasonal average,-1,5,9,2026-10-31,85,110.5
+4-week seasonal average,-1,5,10,2026-10-31,148,142.25
+4-week seasonal average,-1,5,11,2026-10-31,163,146.0
+4-week seasonal average,-1,5,12,2026-10-31,128,149.5
+4-week seasonal average,-1,5,13,2026-10-31,168,154.25
+4-week seasonal average,-1,5,14,2026-10-31,133,159.5
+4-week seasonal average,-1,5,15,2026-10-31,142,140.75
+4-week seasonal average,-1,5,16,2026-10-31,164,159.0
+4-week seasonal average,-1,5,17,2026-10-31,131,149.75
+4-week seasonal average,-1,5,18,2026-10-31,125,144.5
+4-week seasonal average,-1,5,19,2026-10-31,153,144.5
+4-week seasonal average,-1,5,20,2026-10-31,133,152.0
+4-week seasonal average,-1,5,21,2026-10-31,159,157.25
+4-week seasonal average,-1,5,22,2026-10-31,126,130.0
+4-week seasonal average,-1,5,23,2026-10-31,109,96.5
+4-week seasonal average,-1,6,0,2026-11-01,73,59.0
+4-week seasonal average,-1,6,1,2026-11-01,31,30.25
+4-week seasonal average,-1,6,2,2026-11-01,17,13.5
+4-week seasonal average,-1,6,3,2026-11-01,13,6.0
+4-week seasonal average,-1,6,4,2026-11-01,3,6.5
+4-week seasonal average,-1,6,5,2026-11-01,5,5.25
+4-week seasonal average,-1,6,6,2026-11-01,13,17.25
+4-week seasonal average,-1,6,7,2026-11-01,27,33.5
+4-week seasonal average,-1,6,8,2026-11-01,66,75.0
+4-week seasonal average,-1,6,9,2026-11-01,150,119.75
+4-week seasonal average,-1,6,10,2026-11-01,168,154.5
+4-week seasonal average,-1,6,11,2026-11-01,178,170.75
+4-week seasonal average,-1,6,12,2026-11-01,182,156.25
+4-week seasonal average,-1,6,13,2026-11-01,156,170.5
+4-week seasonal average,-1,6,14,2026-11-01,160,168.25
+4-week seasonal average,-1,6,15,2026-11-01,153,165.25
+4-week seasonal average,-1,6,16,2026-11-01,176,160.25
+4-week seasonal average,-1,6,17,2026-11-01,179,159.75
+4-week seasonal average,-1,6,18,2026-11-01,155,133.0
+4-week seasonal average,-1,6,19,2026-11-01,137,152.75
+4-week seasonal average,-1,6,20,2026-11-01,185,152.25
+4-week seasonal average,-1,6,21,2026-11-01,152,163.5
+4-week seasonal average,-1,6,22,2026-11-01,145,141.0
+4-week seasonal average,-1,6,23,2026-11-01,107,101.0
+Poisson regression,-1,0,0,2026-10-26,85,84.25855032030937
+Poisson regression,-1,0,1,2026-10-26,34,43.13566163549937
+Poisson regression,-1,0,2,2026-10-26,13,14.813235710535041
+Poisson regression,-1,0,3,2026-10-26,8,8.978811302303818
+Poisson regression,-1,0,4,2026-10-26,7,8.135897873634567
+Poisson regression,-1,0,5,2026-10-26,4,7.291435339404961
+Poisson regression,-1,0,6,2026-10-26,9,16.886151803722488
+Poisson regression,-1,0,7,2026-10-26,46,41.532926596598706
+Poisson regression,-1,0,8,2026-10-26,106,102.14591785313925
+Poisson regression,-1,0,9,2026-10-26,174,173.49525316169263
+Poisson regression,-1,0,10,2026-10-26,209,219.14937428139876
+Poisson regression,-1,0,11,2026-10-26,243,229.3165341466909
+Poisson regression,-1,0,12,2026-10-26,205,213.0326021582618
+Poisson regression,-1,0,13,2026-10-26,226,231.4830082320093
+Poisson regression,-1,0,14,2026-10-26,233,239.86893495094017
+Poisson regression,-1,0,15,2026-10-26,207,235.81706591774775
+Poisson regression,-1,0,16,2026-10-26,220,242.13011589785108
+Poisson regression,-1,0,17,2026-10-26,205,216.98496811445372
+Poisson regression,-1,0,18,2026-10-26,187,215.47932584776402
+Poisson regression,-1,0,19,2026-10-26,206,210.9621562182397
+Poisson regression,-1,0,20,2026-10-26,241,221.8786546634485
+Poisson regression,-1,0,21,2026-10-26,212,217.173173980752
+Poisson regression,-1,0,22,2026-10-26,164,211.71506550407804
+Poisson regression,-1,0,23,2026-10-26,144,146.19710777212484
+Poisson regression,-1,1,0,2026-10-27,89,84.2585503203093
+Poisson regression,-1,1,1,2026-10-27,29,41.815703987934526
+Poisson regression,-1,1,2,2026-10-27,9,17.82600229902981
+Poisson regression,-1,1,3,2026-10-27,7,8.510635192888412
+Poisson regression,-1,1,4,2026-10-27,10,5.974125213217015
+Poisson regression,-1,1,5,2026-10-27,14,5.691998817197328
+Poisson regression,-1,1,6,2026-10-27,12,15.473533052713055
+Poisson regression,-1,1,7,2026-10-27,46,46.624447660666476
+Poisson regression,-1,1,8,2026-10-27,109,109.20810538064552
+Poisson regression,-1,1,9,2026-10-27,164,173.21285436997366
+Poisson regression,-1,1,10,2026-10-27,231,218.77294756513345
+Poisson regression,-1,1,11,2026-10-27,230,232.5192977678082
+Poisson regression,-1,1,12,2026-10-27,213,219.7140237925238
+Poisson regression,-1,1,13,2026-10-27,214,234.49788815250773
+Poisson regression,-1,1,14,2026-10-27,257,236.94783065930807
+Poisson regression,-1,1,15,2026-10-27,231,234.68633754598162
+Poisson regression,-1,1,16,2026-10-27,258,245.89729673343345
+Poisson regression,-1,1,17,2026-10-27,259,225.5498699191835
+Poisson regression,-1,1,18,2026-10-27,162,208.42088579622188
+Poisson regression,-1,1,19,2026-10-27,227,207.10305598722266
+Poisson regression,-1,1,20,2026-10-27,239,220.8433646709814
+Poisson regression,-1,1,21,2026-10-27,234,222.2551406830477
+Poisson regression,-1,1,22,2026-10-27,206,209.07976559483353
+Poisson regression,-1,1,23,2026-10-27,144,141.3975366865704
+Poisson regression,-1,2,0,2026-10-28,68,84.2585503203093
+Poisson regression,-1,2,1,2026-10-28,32,41.43867435508158
+Poisson regression,-1,2,2,2026-10-28,12,16.980202573908944
+Poisson regression,-1,2,3,2026-10-28,5,10.290338826323204
+Poisson regression,-1,2,4,2026-10-28,6,6.068239632921101
+Poisson regression,-1,2,5,2026-10-28,1,6.256521858124548
+Poisson regression,-1,2,6,2026-10-28,12,18.95223808725473
+Poisson regression,-1,2,7,2026-10-28,35,41.627182349549166
+Poisson regression,-1,2,8,2026-10-28,112,97.5284472223463
+Poisson regression,-1,2,9,2026-10-28,171,168.5999308983947
+Poisson regression,-1,2,10,2026-10-28,214,222.91401539806233
+Poisson regression,-1,2,11,2026-10-28,257,230.91779844131347
+Poisson regression,-1,2,12,2026-10-28,234,210.7739249382657
+Poisson regression,-1,2,13,2026-10-28,251,235.25169554948863
+Poisson regression,-1,2,14,2026-10-28,238,223.196400268594
+Poisson regression,-1,2,15,2026-10-28,244,223.1022712886478
+Poisson regression,-1,2,16,2026-10-28,235,225.92647225372463
+Poisson regression,-1,2,17,2026-10-28,205,220.4669107766008
+Poisson regression,-1,2,18,2026-10-28,188,197.4053305598215
+Poisson regression,-1,2,19,2026-10-28,196,215.29112001368006
+Poisson regression,-1,2,20,2026-10-28,219,214.2559795159646
+Poisson regression,-1,2,21,2026-10-28,215,217.267277054515
+Poisson regression,-1,2,22,2026-10-28,187,193.8272691943481
+Poisson regression,-1,2,23,2026-10-28,140,143.09162923735482
+Poisson regression,-1,3,0,2026-10-29,73,72.81365428755834
+Poisson regression,-1,3,1,2026-10-29,39,36.14700076800835
+Poisson regression,-1,3,2,2026-10-29,16,18.22903757770801
+Poisson regression,-1,3,3,2026-10-29,8,8.1950779730715
+Poisson regression,-1,3,4,2026-10-29,10,6.586786834140971
+Poisson regression,-1,3,5,2026-10-29,7,6.586786834140957
+Poisson regression,-1,3,6,2026-10-29,14,18.675559401868103
+Poisson regression,-1,3,7,2026-10-29,56,37.67080089277199
+Poisson regression,-1,3,8,2026-10-29,94,100.95847428310071
+Poisson regression,-1,3,9,2026-10-29,155,154.02100660303074
+Poisson regression,-1,3,10,2026-10-29,177,197.23607271230776
+Poisson regression,-1,3,11,2026-10-29,211,220.0977582049333
+Poisson regression,-1,3,12,2026-10-29,202,203.9597291697007
+Poisson regression,-1,3,13,2026-10-29,209,219.73898033657238
+Poisson regression,-1,3,14,2026-10-29,255,211.04128162661678
+Poisson regression,-1,3,15,2026-10-29,208,210.95163677169361
+Poisson regression,-1,3,16,2026-10-29,220,221.08444054432374
+Poisson regression,-1,3,17,2026-10-29,202,200.73253241011838
+Poisson regression,-1,3,18,2026-10-29,160,194.81527151310033
+Poisson regression,-1,3,19,2026-10-29,194,194.72561034070142
+Poisson regression,-1,3,20,2026-10-29,202,203.8700881920583
+Poisson regression,-1,3,21,2026-10-29,247,205.8421599662386
+Poisson regression,-1,3,22,2026-10-29,165,185.67010485927634
+Poisson regression,-1,3,23,2026-10-29,127,133.58664456515885
+Poisson regression,-1,4,0,2026-10-30,79,72.22767778756055
+Poisson regression,-1,4,1,2026-10-30,32,33.47934192657248
+Poisson regression,-1,4,2,2026-10-30,10,14.252021122495792
+Poisson regression,-1,4,3,2026-10-30,12,7.754841249061707
+Poisson regression,-1,4,4,2026-10-30,4,5.991181784813539
+Poisson regression,-1,4,5,2026-10-30,10,6.734677335596206
+Poisson regression,-1,4,6,2026-10-30,14,13.599554218004561
+Poisson regression,-1,4,7,2026-10-30,32,37.84302359276713
+Poisson regression,-1,4,8,2026-10-30,96,87.64232440957075
+Poisson regression,-1,4,9,2026-10-30,143,139.50448089073743
+Poisson regression,-1,4,10,2026-10-30,221,180.2069175337018
+Poisson regression,-1,4,11,2026-10-30,204,195.63489235842982
+Poisson regression,-1,4,12,2026-10-30,140,179.2775747523318
+Poisson regression,-1,4,13,2026-10-30,185,184.20311294912108
+Poisson regression,-1,4,14,2026-10-30,184,196.19253813791266
+Poisson regression,-1,4,15,2026-10-30,160,179.55637791619728
+Poisson regression,-1,4,16,2026-10-30,202,200.56051854446278
+Poisson regression,-1,4,17,2026-10-30,182,184.94660559463242
+Poisson regression,-1,4,18,2026-10-30,175,171.00589840386868
+Poisson regression,-1,4,19,2026-10-30,132,182.34440594633804
+Poisson regression,-1,4,20,2026-10-30,171,187.64182567706393
+Poisson regression,-1,4,21,2026-10-30,159,185.1324797936338
+Poisson regression,-1,4,22,2026-10-30,170,169.33279620591028
+Poisson regression,-1,4,23,2026-10-30,111,119.79940215869128
+Poisson regression,-1,5,0,2026-10-31,55,52.85705001555852
+Poisson regression,-1,5,1,2026-10-31,30,27.226058673004104
+Poisson regression,-1,5,2,2026-10-31,8,12.284387440551244
+Poisson regression,-1,5,3,2026-10-31,7,6.171648169487765
+Poisson regression,-1,5,4,2026-10-31,8,5.522159050639113
+Poisson regression,-1,5,5,2026-10-31,4,4.33066610497686
+Poisson regression,-1,5,6,2026-10-31,18,12.470430793444022
+Poisson regression,-1,5,7,2026-10-31,29,29.82928569086032
+Poisson regression,-1,5,8,2026-10-31,71,69.56120562516742
+Poisson regression,-1,5,9,2026-10-31,85,114.22128197564524
+Poisson regression,-1,5,10,2026-10-31,148,149.1310541187677
+Poisson regression,-1,5,11,2026-10-31,163,148.29545125853164
+Poisson regression,-1,5,12,2026-10-31,128,144.58174353280253
+Poisson regression,-1,5,13,2026-10-31,168,150.43090543456051
+Poisson regression,-1,5,14,2026-10-31,133,158.787878830952
+Poisson regression,-1,5,15,2026-10-31,142,151.8236416503589
+Poisson regression,-1,5,16,2026-10-31,164,158.3235771652193
+Poisson regression,-1,5,17,2026-10-31,131,148.48113983678928
+Poisson regression,-1,5,18,2026-10-31,125,145.13879710259837
+Poisson regression,-1,5,19,2026-10-31,153,151.35939159840797
+Poisson regression,-1,5,20,2026-10-31,133,150.70944936691615
+Poisson regression,-1,5,21,2026-10-31,159,152.28789642916036
+Poisson regression,-1,5,22,2026-10-31,126,136.03947744628758
+Poisson regression,-1,5,23,2026-10-31,109,92.67129879083743
+Poisson regression,-1,6,0,2026-11-01,73,59.50134273896299
+Poisson regression,-1,6,1,2026-11-01,31,29.01549627384482
+Poisson regression,-1,6,2,2026-11-01,17,12.925258644665789
+Poisson regression,-1,6,3,2026-11-01,13,6.350674427102634
+Poisson regression,-1,6,4,2026-11-01,3,5.410435742716492
+Poisson regression,-1,6,5,2026-11-01,5,5.223221993806967
+Poisson regression,-1,6,6,2026-11-01,13,14.718865285149247
+Poisson regression,-1,6,7,2026-11-01,27,32.31176573168412
+Poisson regression,-1,6,8,2026-11-01,66,74.5720291876957
+Poisson regression,-1,6,9,2026-11-01,150,123.22600358576905
+Poisson regression,-1,6,10,2026-11-01,168,151.65498195753537
+Poisson regression,-1,6,11,2026-11-01,178,176.88382631063962
+Poisson regression,-1,6,12,2026-11-01,182,158.24349175752917
+Poisson regression,-1,6,13,2026-11-01,156,171.33011961345014
+Poisson regression,-1,6,14,2026-11-01,160,173.87178032509135
+Poisson regression,-1,6,15,2026-11-01,153,166.3403111590533
+Poisson regression,-1,6,16,2026-11-01,176,168.78822726687937
+Poisson regression,-1,6,17,2026-11-01,179,160.97363870661945
+Poisson regression,-1,6,18,2026-11-01,155,139.98565002589604
+Poisson regression,-1,6,19,2026-11-01,137,154.38423932732013
+Poisson regression,-1,6,20,2026-11-01,185,157.58454023081362
+Poisson regression,-1,6,21,2026-11-01,152,166.3403111590533
+Poisson regression,-1,6,22,2026-11-01,145,152.8783997204417
+Poisson regression,-1,6,23,2026-11-01,107,104.9718527919744
+Gradient boosting,-1,0,0,2026-10-26,85,78.81674656112347
+Gradient boosting,-1,0,1,2026-10-26,34,34.60018657281479
+Gradient boosting,-1,0,2,2026-10-26,13,17.3282373937269
+Gradient boosting,-1,0,3,2026-10-26,8,7.4163935992059855
+Gradient boosting,-1,0,4,2026-10-26,7,5.924212441305734
+Gradient boosting,-1,0,5,2026-10-26,4,5.179462724132721
+Gradient boosting,-1,0,6,2026-10-26,9,12.049545945359462
+Gradient boosting,-1,0,7,2026-10-26,46,36.80608158492368
+Gradient boosting,-1,0,8,2026-10-26,106,117.679665671808
+Gradient boosting,-1,0,9,2026-10-26,174,161.9776874629273
+Gradient boosting,-1,0,10,2026-10-26,209,220.28806293367305
+Gradient boosting,-1,0,11,2026-10-26,243,219.8842915279104
+Gradient boosting,-1,0,12,2026-10-26,205,214.42564361181778
+Gradient boosting,-1,0,13,2026-10-26,226,241.67500765179167
+Gradient boosting,-1,0,14,2026-10-26,233,225.74387696783307
+Gradient boosting,-1,0,15,2026-10-26,207,221.104919261212
+Gradient boosting,-1,0,16,2026-10-26,220,242.28977226922768
+Gradient boosting,-1,0,17,2026-10-26,205,215.59923617773234
+Gradient boosting,-1,0,18,2026-10-26,187,207.09164463577966
+Gradient boosting,-1,0,19,2026-10-26,206,206.27430537725613
+Gradient boosting,-1,0,20,2026-10-26,241,200.62966138746714
+Gradient boosting,-1,0,21,2026-10-26,212,224.5475060851375
+Gradient boosting,-1,0,22,2026-10-26,164,208.12732170855602
+Gradient boosting,-1,0,23,2026-10-26,144,139.03912371092892
+Gradient boosting,-1,1,0,2026-10-27,89,80.03392944315436
+Gradient boosting,-1,1,1,2026-10-27,29,40.17463695203965
+Gradient boosting,-1,1,2,2026-10-27,9,14.686622926424453
+Gradient boosting,-1,1,3,2026-10-27,7,6.689064181121439
+Gradient boosting,-1,1,4,2026-10-27,10,4.766831199168286
+Gradient boosting,-1,1,5,2026-10-27,14,5.297734309497074
+Gradient boosting,-1,1,6,2026-10-27,12,16.5596423287523
+Gradient boosting,-1,1,7,2026-10-27,46,51.81244970915534
+Gradient boosting,-1,1,8,2026-10-27,109,103.83021209402163
+Gradient boosting,-1,1,9,2026-10-27,164,172.4258929338169
+Gradient boosting,-1,1,10,2026-10-27,231,210.16117926974056
+Gradient boosting,-1,1,11,2026-10-27,230,223.8107730739001
+Gradient boosting,-1,1,12,2026-10-27,213,203.28399278121486
+Gradient boosting,-1,1,13,2026-10-27,214,233.63683391882526
+Gradient boosting,-1,1,14,2026-10-27,257,235.23619690331068
+Gradient boosting,-1,1,15,2026-10-27,231,240.134472475281
+Gradient boosting,-1,1,16,2026-10-27,258,245.530009426823
+Gradient boosting,-1,1,17,2026-10-27,259,218.07228460548296
+Gradient boosting,-1,1,18,2026-10-27,162,212.34705481519705
+Gradient boosting,-1,1,19,2026-10-27,227,203.4136749046211
+Gradient boosting,-1,1,20,2026-10-27,239,202.64482023175884
+Gradient boosting,-1,1,21,2026-10-27,234,210.80028585452118
+Gradient boosting,-1,1,22,2026-10-27,206,208.22626775351182
+Gradient boosting,-1,1,23,2026-10-27,144,141.25390898643855
+Gradient boosting,-1,2,0,2026-10-28,68,79.06221582916085
+Gradient boosting,-1,2,1,2026-10-28,32,40.661347929168926
+Gradient boosting,-1,2,2,2026-10-28,12,20.45897101501295
+Gradient boosting,-1,2,3,2026-10-28,5,8.429456865472062
+Gradient boosting,-1,2,4,2026-10-28,6,5.4009994340479155
+Gradient boosting,-1,2,5,2026-10-28,1,5.305460906231038
+Gradient boosting,-1,2,6,2026-10-28,12,14.803698781278257
+Gradient boosting,-1,2,7,2026-10-28,35,42.05504313538582
+Gradient boosting,-1,2,8,2026-10-28,112,96.78186340348435
+Gradient boosting,-1,2,9,2026-10-28,171,154.86391819565154
+Gradient boosting,-1,2,10,2026-10-28,214,202.9561513811947
+Gradient boosting,-1,2,11,2026-10-28,257,223.36722443033614
+Gradient boosting,-1,2,12,2026-10-28,234,203.5590744658016
+Gradient boosting,-1,2,13,2026-10-28,251,236.43316505704394
+Gradient boosting,-1,2,14,2026-10-28,238,217.6308078972204
+Gradient boosting,-1,2,15,2026-10-28,244,215.42586759646642
+Gradient boosting,-1,2,16,2026-10-28,235,231.38704118679073
+Gradient boosting,-1,2,17,2026-10-28,205,207.5286458764455
+Gradient boosting,-1,2,18,2026-10-28,188,206.81357739058328
+Gradient boosting,-1,2,19,2026-10-28,196,209.20353877250682
+Gradient boosting,-1,2,20,2026-10-28,219,208.22956000550755
+Gradient boosting,-1,2,21,2026-10-28,215,210.71191255588448
+Gradient boosting,-1,2,22,2026-10-28,187,196.22049593856215
+Gradient boosting,-1,2,23,2026-10-28,140,134.92467811386618
+Gradient boosting,-1,3,0,2026-10-29,73,84.20320941503203
+Gradient boosting,-1,3,1,2026-10-29,39,35.69383835291285
+Gradient boosting,-1,3,2,2026-10-29,16,15.408952032177492
+Gradient boosting,-1,3,3,2026-10-29,8,8.130584121085718
+Gradient boosting,-1,3,4,2026-10-29,10,4.692677382334471
+Gradient boosting,-1,3,5,2026-10-29,7,5.368509429904879
+Gradient boosting,-1,3,6,2026-10-29,14,14.735075093934826
+Gradient boosting,-1,3,7,2026-10-29,56,40.03870819596398
+Gradient boosting,-1,3,8,2026-10-29,94,111.47132693069042
+Gradient boosting,-1,3,9,2026-10-29,155,140.42981396800312
+Gradient boosting,-1,3,10,2026-10-29,177,204.0820605067123
+Gradient boosting,-1,3,11,2026-10-29,211,211.7713260627874
+Gradient boosting,-1,3,12,2026-10-29,202,206.83525780122525
+Gradient boosting,-1,3,13,2026-10-29,209,209.5934335016888
+Gradient boosting,-1,3,14,2026-10-29,255,205.61783408924921
+Gradient boosting,-1,3,15,2026-10-29,208,206.0956166302714
+Gradient boosting,-1,3,16,2026-10-29,220,218.0540014718293
+Gradient boosting,-1,3,17,2026-10-29,202,198.8311202140012
+Gradient boosting,-1,3,18,2026-10-29,160,185.5744187162364
+Gradient boosting,-1,3,19,2026-10-29,194,204.33905529736364
+Gradient boosting,-1,3,20,2026-10-29,202,206.68567881927737
+Gradient boosting,-1,3,21,2026-10-29,247,209.0874851032543
+Gradient boosting,-1,3,22,2026-10-29,165,183.96196406224917
+Gradient boosting,-1,3,23,2026-10-29,127,147.08460869328962
+Gradient boosting,-1,4,0,2026-10-30,79,75.84111901581699
+Gradient boosting,-1,4,1,2026-10-30,32,32.60180658996644
+Gradient boosting,-1,4,2,2026-10-30,10,12.784463519521447
+Gradient boosting,-1,4,3,2026-10-30,12,9.292717237641895
+Gradient boosting,-1,4,4,2026-10-30,4,5.474563935011336
+Gradient boosting,-1,4,5,2026-10-30,10,6.753685057970512
+Gradient boosting,-1,4,6,2026-10-30,14,13.452027787159523
+Gradient boosting,-1,4,7,2026-10-30,32,34.82661674115772
+Gradient boosting,-1,4,8,2026-10-30,96,99.09549133407695
+Gradient boosting,-1,4,9,2026-10-30,143,138.49819611664415
+Gradient boosting,-1,4,10,2026-10-30,221,165.88595280958344
+Gradient boosting,-1,4,11,2026-10-30,204,179.37754742927115
+Gradient boosting,-1,4,12,2026-10-30,140,185.41919066890566
+Gradient boosting,-1,4,13,2026-10-30,185,185.5346784608447
+Gradient boosting,-1,4,14,2026-10-30,184,194.30948337574054
+Gradient boosting,-1,4,15,2026-10-30,160,194.9178788759302
+Gradient boosting,-1,4,16,2026-10-30,202,198.45823008946655
+Gradient boosting,-1,4,17,2026-10-30,182,197.06771112499965
+Gradient boosting,-1,4,18,2026-10-30,175,189.45935209921163
+Gradient boosting,-1,4,19,2026-10-30,132,176.0500099285068
+Gradient boosting,-1,4,20,2026-10-30,171,197.49925888718366
+Gradient boosting,-1,4,21,2026-10-30,159,201.30914314874596
+Gradient boosting,-1,4,22,2026-10-30,170,179.82655998317873
+Gradient boosting,-1,4,23,2026-10-30,111,111.97990354130044
+Gradient boosting,-1,5,0,2026-10-31,55,46.03162292496752
+Gradient boosting,-1,5,1,2026-10-31,30,21.415630902637034
+Gradient boosting,-1,5,2,2026-10-31,8,12.429996713075397
+Gradient boosting,-1,5,3,2026-10-31,7,7.12926022064861
+Gradient boosting,-1,5,4,2026-10-31,8,4.396705086157137
+Gradient boosting,-1,5,5,2026-10-31,4,3.888779058820582
+Gradient boosting,-1,5,6,2026-10-31,18,10.132057754767704
+Gradient boosting,-1,5,7,2026-10-31,29,31.349369198435554
+Gradient boosting,-1,5,8,2026-10-31,71,71.91755924322449
+Gradient boosting,-1,5,9,2026-10-31,85,112.78842402156818
+Gradient boosting,-1,5,10,2026-10-31,148,148.62207116827028
+Gradient boosting,-1,5,11,2026-10-31,163,152.62812184776584
+Gradient boosting,-1,5,12,2026-10-31,128,150.16440622901996
+Gradient boosting,-1,5,13,2026-10-31,168,148.88341949110236
+Gradient boosting,-1,5,14,2026-10-31,133,155.9650720554719
+Gradient boosting,-1,5,15,2026-10-31,142,156.13127959882078
+Gradient boosting,-1,5,16,2026-10-31,164,164.15620272814527
+Gradient boosting,-1,5,17,2026-10-31,131,151.3260748893977
+Gradient boosting,-1,5,18,2026-10-31,125,151.09306207083438
+Gradient boosting,-1,5,19,2026-10-31,153,147.57231612974786
+Gradient boosting,-1,5,20,2026-10-31,133,153.54729203955296
+Gradient boosting,-1,5,21,2026-10-31,159,152.45197934883151
+Gradient boosting,-1,5,22,2026-10-31,126,134.5174413778646
+Gradient boosting,-1,5,23,2026-10-31,109,103.55599798339571
+Gradient boosting,-1,6,0,2026-11-01,73,64.01880921490726
+Gradient boosting,-1,6,1,2026-11-01,31,26.10798514728747
+Gradient boosting,-1,6,2,2026-11-01,17,11.50640830844192
+Gradient boosting,-1,6,3,2026-11-01,13,4.994266345257694
+Gradient boosting,-1,6,4,2026-11-01,3,4.440568200996679
+Gradient boosting,-1,6,5,2026-11-01,5,2.9001550123525517
+Gradient boosting,-1,6,6,2026-11-01,13,14.54788326285147
+Gradient boosting,-1,6,7,2026-11-01,27,31.836829038585776
+Gradient boosting,-1,6,8,2026-11-01,66,81.14932315573436
+Gradient boosting,-1,6,9,2026-11-01,150,108.84653861151132
+Gradient boosting,-1,6,10,2026-11-01,168,153.95969176031662
+Gradient boosting,-1,6,11,2026-11-01,178,162.63738203656894
+Gradient boosting,-1,6,12,2026-11-01,182,158.88284811651383
+Gradient boosting,-1,6,13,2026-11-01,156,166.9486283455639
+Gradient boosting,-1,6,14,2026-11-01,160,170.42918175541337
+Gradient boosting,-1,6,15,2026-11-01,153,168.30221429711054
+Gradient boosting,-1,6,16,2026-11-01,176,168.13353216641073
+Gradient boosting,-1,6,17,2026-11-01,179,162.17878390193206
+Gradient boosting,-1,6,18,2026-11-01,155,148.09011585807994
+Gradient boosting,-1,6,19,2026-11-01,137,152.85851142740555
+Gradient boosting,-1,6,20,2026-11-01,185,149.19398023755974
+Gradient boosting,-1,6,21,2026-11-01,152,164.2841956164205
+Gradient boosting,-1,6,22,2026-11-01,145,141.57712575761116
+Gradient boosting,-1,6,23,2026-11-01,107,105.67888501968467
+Seasonal naive (last week),0,0,0,2026-11-02,75,85.0
+Seasonal naive (last week),0,0,1,2026-11-02,52,34.0
+Seasonal naive (last week),0,0,2,2026-11-02,16,13.0
+Seasonal naive (last week),0,0,3,2026-11-02,9,8.0
+Seasonal naive (last week),0,0,4,2026-11-02,8,7.0
+Seasonal naive (last week),0,0,5,2026-11-02,6,4.0
+Seasonal naive (last week),0,0,6,2026-11-02,21,9.0
+Seasonal naive (last week),0,0,7,2026-11-02,32,46.0
+Seasonal naive (last week),0,0,8,2026-11-02,101,106.0
+Seasonal naive (last week),0,0,9,2026-11-02,153,174.0
+Seasonal naive (last week),0,0,10,2026-11-02,207,209.0
+Seasonal naive (last week),0,0,11,2026-11-02,236,243.0
+Seasonal naive (last week),0,0,12,2026-11-02,211,205.0
+Seasonal naive (last week),0,0,13,2026-11-02,228,226.0
+Seasonal naive (last week),0,0,14,2026-11-02,247,233.0
+Seasonal naive (last week),0,0,15,2026-11-02,243,207.0
+Seasonal naive (last week),0,0,16,2026-11-02,223,220.0
+Seasonal naive (last week),0,0,17,2026-11-02,225,205.0
+Seasonal naive (last week),0,0,18,2026-11-02,189,187.0
+Seasonal naive (last week),0,0,19,2026-11-02,187,206.0
+Seasonal naive (last week),0,0,20,2026-11-02,197,241.0
+Seasonal naive (last week),0,0,21,2026-11-02,235,212.0
+Seasonal naive (last week),0,0,22,2026-11-02,201,164.0
+Seasonal naive (last week),0,0,23,2026-11-02,144,144.0
+Seasonal naive (last week),0,1,0,2026-11-03,76,89.0
+Seasonal naive (last week),0,1,1,2026-11-03,40,29.0
+Seasonal naive (last week),0,1,2,2026-11-03,21,9.0
+Seasonal naive (last week),0,1,3,2026-11-03,13,7.0
+Seasonal naive (last week),0,1,4,2026-11-03,5,10.0
+Seasonal naive (last week),0,1,5,2026-11-03,5,14.0
+Seasonal naive (last week),0,1,6,2026-11-03,10,12.0
+Seasonal naive (last week),0,1,7,2026-11-03,48,46.0
+Seasonal naive (last week),0,1,8,2026-11-03,96,109.0
+Seasonal naive (last week),0,1,9,2026-11-03,167,164.0
+Seasonal naive (last week),0,1,10,2026-11-03,208,231.0
+Seasonal naive (last week),0,1,11,2026-11-03,265,230.0
+Seasonal naive (last week),0,1,12,2026-11-03,214,213.0
+Seasonal naive (last week),0,1,13,2026-11-03,239,214.0
+Seasonal naive (last week),0,1,14,2026-11-03,252,257.0
+Seasonal naive (last week),0,1,15,2026-11-03,211,231.0
+Seasonal naive (last week),0,1,16,2026-11-03,256,258.0
+Seasonal naive (last week),0,1,17,2026-11-03,226,259.0
+Seasonal naive (last week),0,1,18,2026-11-03,193,162.0
+Seasonal naive (last week),0,1,19,2026-11-03,229,227.0
+Seasonal naive (last week),0,1,20,2026-11-03,208,239.0
+Seasonal naive (last week),0,1,21,2026-11-03,212,234.0
+Seasonal naive (last week),0,1,22,2026-11-03,212,206.0
+Seasonal naive (last week),0,1,23,2026-11-03,166,144.0
+Seasonal naive (last week),0,2,0,2026-11-04,104,68.0
+Seasonal naive (last week),0,2,1,2026-11-04,37,32.0
+Seasonal naive (last week),0,2,2,2026-11-04,19,12.0
+Seasonal naive (last week),0,2,3,2026-11-04,7,5.0
+Seasonal naive (last week),0,2,4,2026-11-04,6,6.0
+Seasonal naive (last week),0,2,5,2026-11-04,9,1.0
+Seasonal naive (last week),0,2,6,2026-11-04,16,12.0
+Seasonal naive (last week),0,2,7,2026-11-04,46,35.0
+Seasonal naive (last week),0,2,8,2026-11-04,89,112.0
+Seasonal naive (last week),0,2,9,2026-11-04,184,171.0
+Seasonal naive (last week),0,2,10,2026-11-04,189,214.0
+Seasonal naive (last week),0,2,11,2026-11-04,238,257.0
+Seasonal naive (last week),0,2,12,2026-11-04,205,234.0
+Seasonal naive (last week),0,2,13,2026-11-04,211,251.0
+Seasonal naive (last week),0,2,14,2026-11-04,236,238.0
+Seasonal naive (last week),0,2,15,2026-11-04,219,244.0
+Seasonal naive (last week),0,2,16,2026-11-04,228,235.0
+Seasonal naive (last week),0,2,17,2026-11-04,185,205.0
+Seasonal naive (last week),0,2,18,2026-11-04,198,188.0
+Seasonal naive (last week),0,2,19,2026-11-04,238,196.0
+Seasonal naive (last week),0,2,20,2026-11-04,229,219.0
+Seasonal naive (last week),0,2,21,2026-11-04,231,215.0
+Seasonal naive (last week),0,2,22,2026-11-04,186,187.0
+Seasonal naive (last week),0,2,23,2026-11-04,139,140.0
+Seasonal naive (last week),0,3,0,2026-11-05,63,73.0
+Seasonal naive (last week),0,3,1,2026-11-05,30,39.0
+Seasonal naive (last week),0,3,2,2026-11-05,15,16.0
+Seasonal naive (last week),0,3,3,2026-11-05,11,8.0
+Seasonal naive (last week),0,3,4,2026-11-05,10,10.0
+Seasonal naive (last week),0,3,5,2026-11-05,4,7.0
+Seasonal naive (last week),0,3,6,2026-11-05,13,14.0
+Seasonal naive (last week),0,3,7,2026-11-05,32,56.0
+Seasonal naive (last week),0,3,8,2026-11-05,94,94.0
+Seasonal naive (last week),0,3,9,2026-11-05,138,155.0
+Seasonal naive (last week),0,3,10,2026-11-05,226,177.0
+Seasonal naive (last week),0,3,11,2026-11-05,242,211.0
+Seasonal naive (last week),0,3,12,2026-11-05,176,202.0
+Seasonal naive (last week),0,3,13,2026-11-05,200,209.0
+Seasonal naive (last week),0,3,14,2026-11-05,230,255.0
+Seasonal naive (last week),0,3,15,2026-11-05,186,208.0
+Seasonal naive (last week),0,3,16,2026-11-05,235,220.0
+Seasonal naive (last week),0,3,17,2026-11-05,172,202.0
+Seasonal naive (last week),0,3,18,2026-11-05,182,160.0
+Seasonal naive (last week),0,3,19,2026-11-05,200,194.0
+Seasonal naive (last week),0,3,20,2026-11-05,193,202.0
+Seasonal naive (last week),0,3,21,2026-11-05,205,247.0
+Seasonal naive (last week),0,3,22,2026-11-05,184,165.0
+Seasonal naive (last week),0,3,23,2026-11-05,136,127.0
+Seasonal naive (last week),0,4,0,2026-11-06,62,79.0
+Seasonal naive (last week),0,4,1,2026-11-06,43,32.0
+Seasonal naive (last week),0,4,2,2026-11-06,20,10.0
+Seasonal naive (last week),0,4,3,2026-11-06,8,12.0
+Seasonal naive (last week),0,4,4,2026-11-06,6,4.0
+Seasonal naive (last week),0,4,5,2026-11-06,10,10.0
+Seasonal naive (last week),0,4,6,2026-11-06,19,14.0
+Seasonal naive (last week),0,4,7,2026-11-06,35,32.0
+Seasonal naive (last week),0,4,8,2026-11-06,88,96.0
+Seasonal naive (last week),0,4,9,2026-11-06,117,143.0
+Seasonal naive (last week),0,4,10,2026-11-06,194,221.0
+Seasonal naive (last week),0,4,11,2026-11-06,193,204.0
+Seasonal naive (last week),0,4,12,2026-11-06,159,140.0
+Seasonal naive (last week),0,4,13,2026-11-06,190,185.0
+Seasonal naive (last week),0,4,14,2026-11-06,196,184.0
+Seasonal naive (last week),0,4,15,2026-11-06,177,160.0
+Seasonal naive (last week),0,4,16,2026-11-06,205,202.0
+Seasonal naive (last week),0,4,17,2026-11-06,187,182.0
+Seasonal naive (last week),0,4,18,2026-11-06,179,175.0
+Seasonal naive (last week),0,4,19,2026-11-06,154,132.0
+Seasonal naive (last week),0,4,20,2026-11-06,177,171.0
+Seasonal naive (last week),0,4,21,2026-11-06,185,159.0
+Seasonal naive (last week),0,4,22,2026-11-06,188,170.0
+Seasonal naive (last week),0,4,23,2026-11-06,126,111.0
+Seasonal naive (last week),0,5,0,2026-11-07,54,55.0
+Seasonal naive (last week),0,5,1,2026-11-07,25,30.0
+Seasonal naive (last week),0,5,2,2026-11-07,12,8.0
+Seasonal naive (last week),0,5,3,2026-11-07,5,7.0
+Seasonal naive (last week),0,5,4,2026-11-07,4,8.0
+Seasonal naive (last week),0,5,5,2026-11-07,2,4.0
+Seasonal naive (last week),0,5,6,2026-11-07,7,18.0
+Seasonal naive (last week),0,5,7,2026-11-07,27,29.0
+Seasonal naive (last week),0,5,8,2026-11-07,50,71.0
+Seasonal naive (last week),0,5,9,2026-11-07,99,85.0
+Seasonal naive (last week),0,5,10,2026-11-07,137,148.0
+Seasonal naive (last week),0,5,11,2026-11-07,139,163.0
+Seasonal naive (last week),0,5,12,2026-11-07,141,128.0
+Seasonal naive (last week),0,5,13,2026-11-07,174,168.0
+Seasonal naive (last week),0,5,14,2026-11-07,153,133.0
+Seasonal naive (last week),0,5,15,2026-11-07,151,142.0
+Seasonal naive (last week),0,5,16,2026-11-07,171,164.0
+Seasonal naive (last week),0,5,17,2026-11-07,150,131.0
+Seasonal naive (last week),0,5,18,2026-11-07,124,125.0
+Seasonal naive (last week),0,5,19,2026-11-07,137,153.0
+Seasonal naive (last week),0,5,20,2026-11-07,154,133.0
+Seasonal naive (last week),0,5,21,2026-11-07,139,159.0
+Seasonal naive (last week),0,5,22,2026-11-07,147,126.0
+Seasonal naive (last week),0,5,23,2026-11-07,99,109.0
+Seasonal naive (last week),0,6,0,2026-11-08,58,73.0
+Seasonal naive (last week),0,6,1,2026-11-08,21,31.0
+Seasonal naive (last week),0,6,2,2026-11-08,11,17.0
+Seasonal naive (last week),0,6,3,2026-11-08,7,13.0
+Seasonal naive (last week),0,6,4,2026-11-08,9,3.0
+Seasonal naive (last week),0,6,5,2026-11-08,3,5.0
+Seasonal naive (last week),0,6,6,2026-11-08,12,13.0
+Seasonal naive (last week),0,6,7,2026-11-08,33,27.0
+Seasonal naive (last week),0,6,8,2026-11-08,79,66.0
+Seasonal naive (last week),0,6,9,2026-11-08,128,150.0
+Seasonal naive (last week),0,6,10,2026-11-08,166,168.0
+Seasonal naive (last week),0,6,11,2026-11-08,151,178.0
+Seasonal naive (last week),0,6,12,2026-11-08,162,182.0
+Seasonal naive (last week),0,6,13,2026-11-08,164,156.0
+Seasonal naive (last week),0,6,14,2026-11-08,151,160.0
+Seasonal naive (last week),0,6,15,2026-11-08,184,153.0
+Seasonal naive (last week),0,6,16,2026-11-08,170,176.0
+Seasonal naive (last week),0,6,17,2026-11-08,152,179.0
+Seasonal naive (last week),0,6,18,2026-11-08,139,155.0
+Seasonal naive (last week),0,6,19,2026-11-08,170,137.0
+Seasonal naive (last week),0,6,20,2026-11-08,148,185.0
+Seasonal naive (last week),0,6,21,2026-11-08,147,152.0
+Seasonal naive (last week),0,6,22,2026-11-08,162,145.0
+Seasonal naive (last week),0,6,23,2026-11-08,100,107.0
+4-week seasonal average,0,0,0,2026-11-02,75,84.5
+4-week seasonal average,0,0,1,2026-11-02,52,39.75
+4-week seasonal average,0,0,2,2026-11-02,16,15.25
+4-week seasonal average,0,0,3,2026-11-02,9,10.0
+4-week seasonal average,0,0,4,2026-11-02,8,5.5
+4-week seasonal average,0,0,5,2026-11-02,6,6.5
+4-week seasonal average,0,0,6,2026-11-02,21,11.25
+4-week seasonal average,0,0,7,2026-11-02,32,39.25
+4-week seasonal average,0,0,8,2026-11-02,101,107.25
+4-week seasonal average,0,0,9,2026-11-02,153,170.0
+4-week seasonal average,0,0,10,2026-11-02,207,210.75
+4-week seasonal average,0,0,11,2026-11-02,236,225.0
+4-week seasonal average,0,0,12,2026-11-02,211,200.0
+4-week seasonal average,0,0,13,2026-11-02,228,231.25
+4-week seasonal average,0,0,14,2026-11-02,247,231.0
+4-week seasonal average,0,0,15,2026-11-02,243,231.75
+4-week seasonal average,0,0,16,2026-11-02,223,238.0
+4-week seasonal average,0,0,17,2026-11-02,225,206.0
+4-week seasonal average,0,0,18,2026-11-02,189,205.0
+4-week seasonal average,0,0,19,2026-11-02,187,207.75
+4-week seasonal average,0,0,20,2026-11-02,197,224.75
+4-week seasonal average,0,0,21,2026-11-02,235,216.0
+4-week seasonal average,0,0,22,2026-11-02,201,194.75
+4-week seasonal average,0,0,23,2026-11-02,144,142.25
+4-week seasonal average,0,1,0,2026-11-03,76,83.0
+4-week seasonal average,0,1,1,2026-11-03,40,38.5
+4-week seasonal average,0,1,2,2026-11-03,21,16.75
+4-week seasonal average,0,1,3,2026-11-03,13,8.5
+4-week seasonal average,0,1,4,2026-11-03,5,6.5
+4-week seasonal average,0,1,5,2026-11-03,5,8.5
+4-week seasonal average,0,1,6,2026-11-03,10,15.75
+4-week seasonal average,0,1,7,2026-11-03,48,48.75
+4-week seasonal average,0,1,8,2026-11-03,96,110.0
+4-week seasonal average,0,1,9,2026-11-03,167,160.5
+4-week seasonal average,0,1,10,2026-11-03,208,214.75
+4-week seasonal average,0,1,11,2026-11-03,265,225.5
+4-week seasonal average,0,1,12,2026-11-03,214,217.75
+4-week seasonal average,0,1,13,2026-11-03,239,230.0
+4-week seasonal average,0,1,14,2026-11-03,252,232.5
+4-week seasonal average,0,1,15,2026-11-03,211,238.75
+4-week seasonal average,0,1,16,2026-11-03,256,259.5
+4-week seasonal average,0,1,17,2026-11-03,226,218.5
+4-week seasonal average,0,1,18,2026-11-03,193,194.75
+4-week seasonal average,0,1,19,2026-11-03,229,202.75
+4-week seasonal average,0,1,20,2026-11-03,208,223.5
+4-week seasonal average,0,1,21,2026-11-03,212,228.25
+4-week seasonal average,0,1,22,2026-11-03,212,202.25
+4-week seasonal average,0,1,23,2026-11-03,166,137.5
+4-week seasonal average,0,2,0,2026-11-04,104,80.0
+4-week seasonal average,0,2,1,2026-11-04,37,37.5
+4-week seasonal average,0,2,2,2026-11-04,19,14.75
+4-week seasonal average,0,2,3,2026-11-04,7,9.5
+4-week seasonal average,0,2,4,2026-11-04,6,6.25
+4-week seasonal average,0,2,5,2026-11-04,9,3.5
+4-week seasonal average,0,2,6,2026-11-04,16,16.75
+4-week seasonal average,0,2,7,2026-11-04,46,43.5
+4-week seasonal average,0,2,8,2026-11-04,89,94.0
+4-week seasonal average,0,2,9,2026-11-04,184,164.25
+4-week seasonal average,0,2,10,2026-11-04,189,209.0
+4-week seasonal average,0,2,11,2026-11-04,238,231.5
+4-week seasonal average,0,2,12,2026-11-04,205,217.25
+4-week seasonal average,0,2,13,2026-11-04,211,238.5
+4-week seasonal average,0,2,14,2026-11-04,236,222.5
+4-week seasonal average,0,2,15,2026-11-04,219,219.5
+4-week seasonal average,0,2,16,2026-11-04,228,223.5
+4-week seasonal average,0,2,17,2026-11-04,185,217.75
+4-week seasonal average,0,2,18,2026-11-04,198,190.5
+4-week seasonal average,0,2,19,2026-11-04,238,204.75
+4-week seasonal average,0,2,20,2026-11-04,229,206.5
+4-week seasonal average,0,2,21,2026-11-04,231,207.25
+4-week seasonal average,0,2,22,2026-11-04,186,188.25
+4-week seasonal average,0,2,23,2026-11-04,139,140.0
+4-week seasonal average,0,3,0,2026-11-05,63,77.75
+4-week seasonal average,0,3,1,2026-11-05,30,39.0
+4-week seasonal average,0,3,2,2026-11-05,15,18.0
+4-week seasonal average,0,3,3,2026-11-05,11,9.75
+4-week seasonal average,0,3,4,2026-11-05,10,8.75
+4-week seasonal average,0,3,5,2026-11-05,4,7.0
+4-week seasonal average,0,3,6,2026-11-05,13,16.5
+4-week seasonal average,0,3,7,2026-11-05,32,49.0
+4-week seasonal average,0,3,8,2026-11-05,94,105.75
+4-week seasonal average,0,3,9,2026-11-05,138,157.25
+4-week seasonal average,0,3,10,2026-11-05,226,210.5
+4-week seasonal average,0,3,11,2026-11-05,242,233.0
+4-week seasonal average,0,3,12,2026-11-05,176,215.75
+4-week seasonal average,0,3,13,2026-11-05,200,235.5
+4-week seasonal average,0,3,14,2026-11-05,230,242.5
+4-week seasonal average,0,3,15,2026-11-05,186,223.5
+4-week seasonal average,0,3,16,2026-11-05,235,229.0
+4-week seasonal average,0,3,17,2026-11-05,172,209.25
+4-week seasonal average,0,3,18,2026-11-05,182,192.25
+4-week seasonal average,0,3,19,2026-11-05,200,217.5
+4-week seasonal average,0,3,20,2026-11-05,193,227.5
+4-week seasonal average,0,3,21,2026-11-05,205,230.5
+4-week seasonal average,0,3,22,2026-11-05,184,191.5
+4-week seasonal average,0,3,23,2026-11-05,136,144.5
+4-week seasonal average,0,4,0,2026-11-06,62,76.75
+4-week seasonal average,0,4,1,2026-11-06,43,36.0
+4-week seasonal average,0,4,2,2026-11-06,20,12.75
+4-week seasonal average,0,4,3,2026-11-06,8,9.75
+4-week seasonal average,0,4,4,2026-11-06,6,5.75
+4-week seasonal average,0,4,5,2026-11-06,10,7.75
+4-week seasonal average,0,4,6,2026-11-06,19,15.5
+4-week seasonal average,0,4,7,2026-11-06,35,34.0
+4-week seasonal average,0,4,8,2026-11-06,88,92.25
+4-week seasonal average,0,4,9,2026-11-06,117,143.0
+4-week seasonal average,0,4,10,2026-11-06,194,190.25
+4-week seasonal average,0,4,11,2026-11-06,193,192.0
+4-week seasonal average,0,4,12,2026-11-06,159,178.5
+4-week seasonal average,0,4,13,2026-11-06,190,184.0
+4-week seasonal average,0,4,14,2026-11-06,196,196.0
+4-week seasonal average,0,4,15,2026-11-06,177,182.75
+4-week seasonal average,0,4,16,2026-11-06,205,198.25
+4-week seasonal average,0,4,17,2026-11-06,187,184.75
+4-week seasonal average,0,4,18,2026-11-06,179,182.5
+4-week seasonal average,0,4,19,2026-11-06,154,166.75
+4-week seasonal average,0,4,20,2026-11-06,177,192.0
+4-week seasonal average,0,4,21,2026-11-06,185,182.0
+4-week seasonal average,0,4,22,2026-11-06,188,174.5
+4-week seasonal average,0,4,23,2026-11-06,126,118.25
+4-week seasonal average,0,5,0,2026-11-07,54,51.5
+4-week seasonal average,0,5,1,2026-11-07,25,25.5
+4-week seasonal average,0,5,2,2026-11-07,12,10.0
+4-week seasonal average,0,5,3,2026-11-07,5,7.25
+4-week seasonal average,0,5,4,2026-11-07,4,6.5
+4-week seasonal average,0,5,5,2026-11-07,2,4.0
+4-week seasonal average,0,5,6,2026-11-07,7,13.5
+4-week seasonal average,0,5,7,2026-11-07,27,29.5
+4-week seasonal average,0,5,8,2026-11-07,50,70.0
+4-week seasonal average,0,5,9,2026-11-07,99,107.25
+4-week seasonal average,0,5,10,2026-11-07,137,142.5
+4-week seasonal average,0,5,11,2026-11-07,139,150.25
+4-week seasonal average,0,5,12,2026-11-07,141,140.0
+4-week seasonal average,0,5,13,2026-11-07,174,160.0
+4-week seasonal average,0,5,14,2026-11-07,153,149.5
+4-week seasonal average,0,5,15,2026-11-07,151,137.0
+4-week seasonal average,0,5,16,2026-11-07,171,163.0
+4-week seasonal average,0,5,17,2026-11-07,150,143.75
+4-week seasonal average,0,5,18,2026-11-07,124,144.25
+4-week seasonal average,0,5,19,2026-11-07,137,147.5
+4-week seasonal average,0,5,20,2026-11-07,154,147.0
+4-week seasonal average,0,5,21,2026-11-07,139,159.75
+4-week seasonal average,0,5,22,2026-11-07,147,130.25
+4-week seasonal average,0,5,23,2026-11-07,99,100.75
+4-week seasonal average,0,6,0,2026-11-08,58,61.5
+4-week seasonal average,0,6,1,2026-11-08,21,31.25
+4-week seasonal average,0,6,2,2026-11-08,11,15.25
+4-week seasonal average,0,6,3,2026-11-08,7,6.75
+4-week seasonal average,0,6,4,2026-11-08,9,5.25
+4-week seasonal average,0,6,5,2026-11-08,3,5.0
+4-week seasonal average,0,6,6,2026-11-08,12,17.0
+4-week seasonal average,0,6,7,2026-11-08,33,32.5
+4-week seasonal average,0,6,8,2026-11-08,79,73.0
+4-week seasonal average,0,6,9,2026-11-08,128,128.5
+4-week seasonal average,0,6,10,2026-11-08,166,154.0
+4-week seasonal average,0,6,11,2026-11-08,151,172.5
+4-week seasonal average,0,6,12,2026-11-08,162,164.75
+4-week seasonal average,0,6,13,2026-11-08,164,167.75
+4-week seasonal average,0,6,14,2026-11-08,151,168.25
+4-week seasonal average,0,6,15,2026-11-08,184,161.5
+4-week seasonal average,0,6,16,2026-11-08,170,166.25
+4-week seasonal average,0,6,17,2026-11-08,152,166.25
+4-week seasonal average,0,6,18,2026-11-08,139,138.75
+4-week seasonal average,0,6,19,2026-11-08,170,149.75
+4-week seasonal average,0,6,20,2026-11-08,148,154.75
+4-week seasonal average,0,6,21,2026-11-08,147,154.0
+4-week seasonal average,0,6,22,2026-11-08,162,140.5
+4-week seasonal average,0,6,23,2026-11-08,100,101.0
+Poisson regression,0,0,0,2026-11-02,75,84.57084527062968
+Poisson regression,0,0,1,2026-11-02,52,42.467126366494774
+Poisson regression,0,0,2,2026-11-02,16,14.70305881272882
+Poisson regression,0,0,3,2026-11-02,9,8.925792881511207
+Poisson regression,0,0,4,2026-11-02,8,8.067140131161482
+Poisson regression,0,0,5,2026-11-02,6,7.034170921944799
+Poisson regression,0,0,6,2026-11-02,21,16.25752538096052
+Poisson regression,0,0,7,2026-11-02,32,42.03571422348183
+Poisson regression,0,0,8,2026-11-02,101,102.77702335704167
+Poisson regression,0,0,9,2026-11-02,153,174.05382229060356
+Poisson regression,0,0,10,2026-11-02,207,218.92352167841938
+Poisson regression,0,0,11,2026-11-02,236,231.1808608631405
+Poisson regression,0,0,12,2026-11-02,211,212.96833360909423
+Poisson regression,0,0,13,2026-11-02,228,231.69884675087306
+Poisson regression,0,0,14,2026-11-02,247,239.9875059639475
+Poisson regression,0,0,15,2026-11-02,243,234.02984530161493
+Poisson regression,0,0,16,2026-11-02,223,240.9374375609752
+Poisson regression,0,0,17,2026-11-02,225,216.59321854954857
+Poisson regression,0,0,18,2026-11-02,189,213.65879177694282
+Poisson regression,0,0,19,2026-11-02,187,211.15585801126437
+Poisson regression,0,0,20,2026-11-02,197,224.1885918215489
+Poisson regression,0,0,21,2026-11-02,235,217.36998112554267
+Poisson regression,0,0,22,2026-11-02,201,208.22127293410904
+Poisson regression,0,0,23,2026-11-02,144,146.44275949537302
+Poisson regression,0,1,0,2026-11-03,76,84.91576647266892
+Poisson regression,0,1,1,2026-11-03,40,40.82809874975146
+Poisson regression,0,1,2,2026-11-03,21,17.11917496483928
+Poisson regression,0,1,3,2026-11-03,13,8.410748512830118
+Poisson regression,0,1,4,2026-11-03,5,6.343664883140545
+Poisson regression,0,1,5,2026-11-03,5,6.4300251515416695
+Poisson regression,0,1,6,2026-11-03,10,15.221652931191079
+Poisson regression,0,1,7,2026-11-03,48,46.69708379412842
+Poisson regression,0,1,8,2026-11-03,96,109.50570646114818
+Poisson regression,0,1,9,2026-11-03,167,172.93253441918284
+Poisson regression,0,1,10,2026-11-03,208,220.477093717778
+Poisson regression,0,1,11,2026-11-03,265,232.9938332074004
+Poisson regression,0,1,12,2026-11-03,214,219.78661259447273
+Poisson regression,0,1,13,2026-11-03,239,233.42550235887282
+Poisson regression,0,1,14,2026-11-03,252,239.38303630793342
+Poisson regression,0,1,15,2026-11-03,211,235.06587959915467
+Poisson regression,0,1,16,2026-11-03,256,247.67657619169785
+Poisson regression,0,1,17,2026-11-03,226,229.10896835919922
+Poisson regression,0,1,18,2026-11-03,193,205.02759231304051
+Poisson regression,0,1,19,2026-11-03,229,209.4296486678009
+Poisson regression,0,1,20,2026-11-03,208,223.06647930373904
+Poisson regression,0,1,21,2026-11-03,212,223.92964018732192
+Poisson regression,0,1,22,2026-11-03,212,209.42964866780073
+Poisson regression,0,1,23,2026-11-03,166,142.04413362064878
+Poisson regression,0,2,0,2026-11-04,104,83.10500448163833
+Poisson regression,0,2,1,2026-11-04,37,40.741860116461915
+Poisson regression,0,2,2,2026-11-04,19,16.60236137914293
+Poisson regression,0,2,3,2026-11-04,7,9.86999666815042
+Poisson regression,0,2,4,2026-11-04,6,6.084590821095195
+Poisson regression,0,2,5,2026-11-04,9,5.8256510221075395
+Poisson regression,0,2,6,2026-11-04,16,18.409134625145047
+Poisson regression,0,2,7,2026-11-04,46,41.17307948832786
+Poisson regression,0,2,8,2026-11-04,89,99.06649283323397
+Poisson regression,0,2,9,2026-11-04,184,169.30938321357803
+Poisson regression,0,2,10,2026-11-04,189,222.80753435145056
+Poisson regression,0,2,11,2026-11-04,238,233.85717514210563
+Poisson regression,0,2,12,2026-11-04,205,213.3998703958798
+Poisson regression,0,2,13,2026-11-04,211,237.3107150682687
+Poisson regression,0,2,14,2026-11-04,236,225.13809464934303
+Poisson regression,0,2,15,2026-11-04,219,225.5696938823551
+Poisson regression,0,2,16,2026-11-04,228,227.3824580906157
+Poisson regression,0,2,17,2026-11-04,185,219.78661259447273
+Poisson regression,0,2,18,2026-11-04,198,197.17269944206316
+Poisson regression,0,2,19,2026-11-04,238,214.26294004404906
+Poisson regression,0,2,20,2026-11-04,229,215.29861947922697
+Poisson regression,0,2,21,2026-11-04,231,217.71521029519215
+Poisson regression,0,2,22,2026-11-04,186,193.80676182711636
+Poisson regression,0,2,23,2026-11-04,139,143.25159760580138
+Poisson regression,0,3,0,2026-11-05,63,73.03768795561227
+Poisson regression,0,3,1,2026-11-05,30,36.487283804139174
+Poisson regression,0,3,2,2026-11-05,15,18.097421644892282
+Poisson regression,0,3,3,2026-11-05,11,8.207625407173182
+Poisson regression,0,3,4,2026-11-05,10,6.892072393168874
+Poisson regression,0,3,5,2026-11-05,4,6.644740027948642
+Poisson regression,0,3,6,2026-11-05,13,18.343713233281413
+Poisson regression,0,3,7,2026-11-05,32,39.2899501280424
+Poisson regression,0,3,8,2026-11-05,94,100.67411645581005
+Poisson regression,0,3,9,2026-11-05,138,154.56280885228952
+Poisson regression,0,3,10,2026-11-05,226,196.14159354924925
+Poisson regression,0,3,11,2026-11-05,242,219.99264717465329
+Poisson regression,0,3,12,2026-11-05,176,204.39412666455084
+Poisson regression,0,3,13,2026-11-05,200,219.4973991343208
+Poisson regression,0,3,14,2026-11-05,230,215.28796534874692
+Poisson regression,0,3,15,2026-11-05,186,211.3264216709113
+Poisson regression,0,3,16,2026-11-05,235,221.6435045183869
+Poisson regression,0,3,17,2026-11-05,172,201.42318855037354
+Poisson regression,0,3,18,2026-11-05,182,192.51075248776883
+Poisson regression,0,3,19,2026-11-05,200,195.23385198052867
+Poisson regression,0,3,20,2026-11-05,193,204.31160055039672
+Poisson regression,0,3,21,2026-11-05,205,209.84089965090476
+Poisson regression,0,3,22,2026-11-05,184,184.50846014137795
+Poisson regression,0,3,23,2026-11-05,136,133.43967836783764
+Poisson regression,0,4,0,2026-11-06,62,72.97038346202048
+Poisson regression,0,4,1,2026-11-06,43,33.4313280146359
+Poisson regression,0,4,2,2026-11-06,20,13.924949594688487
+Poisson regression,0,4,3,2026-11-06,8,8.1381864461984
+Poisson regression,0,4,4,2026-11-06,6,5.839661749579988
+Poisson regression,0,4,5,2026-11-06,10,7.033319659929454
+Poisson regression,0,4,6,2026-11-06,19,13.668609003978796
+Poisson regression,0,4,7,2026-11-06,35,37.432981632953755
+Poisson regression,0,4,8,2026-11-06,88,88.56112674401129
+Poisson regression,0,4,9,2026-11-06,117,140.13253293368848
+Poisson regression,0,4,10,2026-11-06,194,184.10797107037914
+Poisson regression,0,4,11,2026-11-06,193,196.8081312343577
+Poisson regression,0,4,12,2026-11-06,159,176.3533865444408
+Poisson regression,0,4,13,2026-11-06,190,184.70451712366858
+Poisson regression,0,4,14,2026-11-06,196,195.61467024383265
+Poisson regression,0,4,15,2026-11-06,177,178.31331455786648
+Poisson regression,0,4,16,2026-11-06,205,201.15580469010462
+Poisson regression,0,4,17,2026-11-06,187,185.13062775105297
+Poisson regression,0,4,18,2026-11-06,179,171.7514707170371
+Poisson regression,0,4,19,2026-11-06,154,178.48374159060467
+Poisson regression,0,4,20,2026-11-06,177,186.6646724097811
+Poisson regression,0,4,21,2026-11-06,185,183.3409974630259
+Poisson regression,0,4,22,2026-11-06,188,169.7911510371406
+Poisson regression,0,4,23,2026-11-06,126,119.3294056976649
+Poisson regression,0,5,0,2026-11-07,54,53.16478835612377
+Poisson regression,0,5,1,2026-11-07,25,27.523980029432373
+Poisson regression,0,5,2,2026-11-07,12,11.953202028074083
+Poisson regression,0,5,3,2026-11-07,5,6.262198208063453
+Poisson regression,0,5,4,2026-11-07,4,5.750832869440244
+Poisson regression,0,5,5,2026-11-07,2,4.318002523514694
+Poisson regression,0,5,6,2026-11-07,7,12.97695181763703
+Poisson regression,0,5,7,2026-11-07,27,29.82935651898855
+Poisson regression,0,5,8,2026-11-07,50,69.85664504828966
+Poisson regression,0,5,9,2026-11-07,99,112.01289039387426
+Poisson regression,0,5,10,2026-11-07,137,149.4113316778835
+Poisson regression,0,5,11,2026-11-07,139,149.9223756874585
+Poisson regression,0,5,12,2026-11-07,141,143.5347508186098
+Poisson regression,0,5,13,2026-11-07,174,152.30733240137187
+Poisson regression,0,5,14,2026-11-07,153,156.9923356197633
+Poisson regression,0,5,15,2026-11-07,151,151.37036935925732
+Poisson regression,0,5,16,2026-11-07,171,159.20707240860742
+Poisson regression,0,5,17,2026-11-07,150,147.36722260870587
+Poisson regression,0,5,18,2026-11-07,124,143.79024329236842
+Poisson regression,0,5,19,2026-11-07,137,151.88143777147386
+Poisson regression,0,5,20,2026-11-07,154,149.58167893230416
+Poisson regression,0,5,21,2026-11-07,139,153.24431289219373
+Poisson regression,0,5,22,2026-11-07,147,135.5287340904554
+Poisson regression,0,5,23,2026-11-07,99,94.2983291495653
+Poisson regression,0,6,0,2026-11-08,58,60.83941408785285
+Poisson regression,0,6,1,2026-11-08,21,29.267210604847012
+Poisson regression,0,6,2,2026-11-08,11,13.319108011492304
+Poisson regression,0,6,3,2026-11-08,7,6.9479239407803215
+Poisson regression,0,6,4,2026-11-08,9,5.223225707949464
+Poisson regression,0,6,5,2026-11-08,3,5.223225707949464
+Poisson regression,0,6,6,2026-11-08,12,14.616593888274169
+Poisson regression,0,6,7,2026-11-08,33,31.947082184994013
+Poisson regression,0,6,8,2026-11-08,79,74.0482731192444
+Poisson regression,0,6,9,2026-11-08,128,125.90543101039266
+Poisson regression,0,6,10,2026-11-08,166,153.51668836322457
+Poisson regression,0,6,11,2026-11-08,151,177.50359271006613
+Poisson regression,0,6,12,2026-11-08,162,160.76603326043963
+Poisson regression,0,6,13,2026-11-08,164,170.5171966089373
+Poisson regression,0,6,14,2026-11-08,151,173.19129931326202
+Poisson regression,0,6,15,2026-11-08,184,165.68536429465217
+Poisson regression,0,6,16,2026-11-08,170,169.9133023217567
+Poisson regression,0,6,17,2026-11-08,152,163.0100315919092
+Poisson regression,0,6,18,2026-11-08,139,141.69913772328118
+Poisson regression,0,6,19,2026-11-08,170,153.34411503095347
+Poisson regression,0,6,20,2026-11-08,148,160.42079746830686
+Poisson regression,0,6,21,2026-11-08,147,165.59906843901925
+Poisson regression,0,6,22,2026-11-08,162,152.65384126841175
+Poisson regression,0,6,23,2026-11-08,100,105.45145540815949
+Gradient boosting,0,0,0,2026-11-02,75,80.3537997456046
+Gradient boosting,0,0,1,2026-11-02,52,36.90702835790756
+Gradient boosting,0,0,2,2026-11-02,16,14.428657272877372
+Gradient boosting,0,0,3,2026-11-02,9,7.46470480289186
+Gradient boosting,0,0,4,2026-11-02,8,5.931481629337411
+Gradient boosting,0,0,5,2026-11-02,6,7.510140040707031
+Gradient boosting,0,0,6,2026-11-02,21,8.598516784812663
+Gradient boosting,0,0,7,2026-11-02,32,42.56089441778683
+Gradient boosting,0,0,8,2026-11-02,101,111.22946041590733
+Gradient boosting,0,0,9,2026-11-02,153,167.71885327306867
+Gradient boosting,0,0,10,2026-11-02,207,210.42387543774234
+Gradient boosting,0,0,11,2026-11-02,236,237.86990512765547
+Gradient boosting,0,0,12,2026-11-02,211,211.65675344070155
+Gradient boosting,0,0,13,2026-11-02,228,233.3532814187974
+Gradient boosting,0,0,14,2026-11-02,247,256.0345243625434
+Gradient boosting,0,0,15,2026-11-02,243,224.7617144325029
+Gradient boosting,0,0,16,2026-11-02,223,226.42344945686543
+Gradient boosting,0,0,17,2026-11-02,225,205.57850058532557
+Gradient boosting,0,0,18,2026-11-02,189,192.9811574985301
+Gradient boosting,0,0,19,2026-11-02,187,197.19907038003274
+Gradient boosting,0,0,20,2026-11-02,197,228.63873830698114
+Gradient boosting,0,0,21,2026-11-02,235,215.38686831676014
+Gradient boosting,0,0,22,2026-11-02,201,195.28179015041533
+Gradient boosting,0,0,23,2026-11-02,144,144.67874544459107
+Gradient boosting,0,1,0,2026-11-03,76,76.77776057954976
+Gradient boosting,0,1,1,2026-11-03,40,36.99006621628004
+Gradient boosting,0,1,2,2026-11-03,21,10.23359786467945
+Gradient boosting,0,1,3,2026-11-03,13,11.645450244965462
+Gradient boosting,0,1,4,2026-11-03,5,5.380918249857518
+Gradient boosting,0,1,5,2026-11-03,5,7.274991322731394
+Gradient boosting,0,1,6,2026-11-03,10,11.600938564377355
+Gradient boosting,0,1,7,2026-11-03,48,44.14053698825629
+Gradient boosting,0,1,8,2026-11-03,96,114.05639037061725
+Gradient boosting,0,1,9,2026-11-03,167,174.41777131560445
+Gradient boosting,0,1,10,2026-11-03,208,221.48731844747158
+Gradient boosting,0,1,11,2026-11-03,265,237.95281446706866
+Gradient boosting,0,1,12,2026-11-03,214,216.6612960004704
+Gradient boosting,0,1,13,2026-11-03,239,236.10466787066946
+Gradient boosting,0,1,14,2026-11-03,252,243.34493442918748
+Gradient boosting,0,1,15,2026-11-03,211,237.70403758495192
+Gradient boosting,0,1,16,2026-11-03,256,251.85115914109429
+Gradient boosting,0,1,17,2026-11-03,226,232.76662974101177
+Gradient boosting,0,1,18,2026-11-03,193,183.98083051888105
+Gradient boosting,0,1,19,2026-11-03,229,197.77211056649713
+Gradient boosting,0,1,20,2026-11-03,208,227.35350781781182
+Gradient boosting,0,1,21,2026-11-03,212,236.7201979446836
+Gradient boosting,0,1,22,2026-11-03,212,199.01824565437528
+Gradient boosting,0,1,23,2026-11-03,166,142.90866926212982
+Gradient boosting,0,2,0,2026-11-04,104,86.6067254459854
+Gradient boosting,0,2,1,2026-11-04,37,36.41110156665078
+Gradient boosting,0,2,2,2026-11-04,19,13.25551457718207
+Gradient boosting,0,2,3,2026-11-04,7,9.73589313103528
+Gradient boosting,0,2,4,2026-11-04,6,6.84394859618031
+Gradient boosting,0,2,5,2026-11-04,9,4.92859378614871
+Gradient boosting,0,2,6,2026-11-04,16,13.198302506048526
+Gradient boosting,0,2,7,2026-11-04,46,40.7254817535265
+Gradient boosting,0,2,8,2026-11-04,89,101.44403638329187
+Gradient boosting,0,2,9,2026-11-04,184,174.48872400166087
+Gradient boosting,0,2,10,2026-11-04,189,218.61365012572978
+Gradient boosting,0,2,11,2026-11-04,238,238.34759386448474
+Gradient boosting,0,2,12,2026-11-04,205,219.63337606142346
+Gradient boosting,0,2,13,2026-11-04,211,223.05215490640927
+Gradient boosting,0,2,14,2026-11-04,236,226.40778269710222
+Gradient boosting,0,2,15,2026-11-04,219,224.41437936429867
+Gradient boosting,0,2,16,2026-11-04,228,231.73089416452459
+Gradient boosting,0,2,17,2026-11-04,185,226.00660916798864
+Gradient boosting,0,2,18,2026-11-04,198,172.67198771153832
+Gradient boosting,0,2,19,2026-11-04,238,185.54797830035764
+Gradient boosting,0,2,20,2026-11-04,229,218.20975820255134
+Gradient boosting,0,2,21,2026-11-04,231,219.30452688195467
+Gradient boosting,0,2,22,2026-11-04,186,187.39215528320358
+Gradient boosting,0,2,23,2026-11-04,139,136.52286770815883
+Gradient boosting,0,3,0,2026-11-05,63,83.6946423261629
+Gradient boosting,0,3,1,2026-11-05,30,38.945394465487574
+Gradient boosting,0,3,2,2026-11-05,15,14.677215670276743
+Gradient boosting,0,3,3,2026-11-05,11,8.393428528075225
+Gradient boosting,0,3,4,2026-11-05,10,4.771555376850566
+Gradient boosting,0,3,5,2026-11-05,4,9.695173574921595
+Gradient boosting,0,3,6,2026-11-05,13,14.611185104070223
+Gradient boosting,0,3,7,2026-11-05,32,42.97728897581377
+Gradient boosting,0,3,8,2026-11-05,94,97.95778308795761
+Gradient boosting,0,3,9,2026-11-05,138,152.57187321393698
+Gradient boosting,0,3,10,2026-11-05,226,198.05350453734576
+Gradient boosting,0,3,11,2026-11-05,242,218.87189659375457
+Gradient boosting,0,3,12,2026-11-05,176,201.87536366931658
+Gradient boosting,0,3,13,2026-11-05,200,217.16159286920558
+Gradient boosting,0,3,14,2026-11-05,230,205.2499545931372
+Gradient boosting,0,3,15,2026-11-05,186,214.9368922863155
+Gradient boosting,0,3,16,2026-11-05,235,228.33295058991828
+Gradient boosting,0,3,17,2026-11-05,172,193.95373799761833
+Gradient boosting,0,3,18,2026-11-05,182,158.34165001743023
+Gradient boosting,0,3,19,2026-11-05,200,191.90526757411487
+Gradient boosting,0,3,20,2026-11-05,193,222.10371099203482
+Gradient boosting,0,3,21,2026-11-05,205,211.4806624911052
+Gradient boosting,0,3,22,2026-11-05,184,167.14086596686187
+Gradient boosting,0,3,23,2026-11-05,136,132.0968713348631
+Gradient boosting,0,4,0,2026-11-06,62,77.27248124461906
+Gradient boosting,0,4,1,2026-11-06,43,35.70314916734636
+Gradient boosting,0,4,2,2026-11-06,20,9.646311036649152
+Gradient boosting,0,4,3,2026-11-06,8,9.397811930461714
+Gradient boosting,0,4,4,2026-11-06,6,9.171067855212021
+Gradient boosting,0,4,5,2026-11-06,10,4.303449333958684
+Gradient boosting,0,4,6,2026-11-06,19,14.92812554196839
+Gradient boosting,0,4,7,2026-11-06,35,36.93777788069441
+Gradient boosting,0,4,8,2026-11-06,88,98.30466680507348
+Gradient boosting,0,4,9,2026-11-06,117,145.4668557495028
+Gradient boosting,0,4,10,2026-11-06,194,188.0919608520602
+Gradient boosting,0,4,11,2026-11-06,193,197.45102275512303
+Gradient boosting,0,4,12,2026-11-06,159,174.78859914367266
+Gradient boosting,0,4,13,2026-11-06,190,164.96732994594203
+Gradient boosting,0,4,14,2026-11-06,196,178.83815054695307
+Gradient boosting,0,4,15,2026-11-06,177,164.3735953169918
+Gradient boosting,0,4,16,2026-11-06,205,187.76560095275832
+Gradient boosting,0,4,17,2026-11-06,187,173.77777729264056
+Gradient boosting,0,4,18,2026-11-06,179,158.8629337811758
+Gradient boosting,0,4,19,2026-11-06,154,174.31308501844885
+Gradient boosting,0,4,20,2026-11-06,177,173.24850623149973
+Gradient boosting,0,4,21,2026-11-06,185,159.743397226103
+Gradient boosting,0,4,22,2026-11-06,188,170.10649166535774
+Gradient boosting,0,4,23,2026-11-06,126,117.69799622261428
+Gradient boosting,0,5,0,2026-11-07,54,53.63361698578963
+Gradient boosting,0,5,1,2026-11-07,25,26.549695793251928
+Gradient boosting,0,5,2,2026-11-07,12,10.975454651707096
+Gradient boosting,0,5,3,2026-11-07,5,10.346804988116183
+Gradient boosting,0,5,4,2026-11-07,4,6.4873854727658165
+Gradient boosting,0,5,5,2026-11-07,2,4.6990006391531844
+Gradient boosting,0,5,6,2026-11-07,7,11.073902265002555
+Gradient boosting,0,5,7,2026-11-07,27,29.088753100749518
+Gradient boosting,0,5,8,2026-11-07,50,67.17537759661346
+Gradient boosting,0,5,9,2026-11-07,99,87.80022732674661
+Gradient boosting,0,5,10,2026-11-07,137,150.42635192267238
+Gradient boosting,0,5,11,2026-11-07,139,145.95711334969377
+Gradient boosting,0,5,12,2026-11-07,141,145.8213032257931
+Gradient boosting,0,5,13,2026-11-07,174,159.74536846482
+Gradient boosting,0,5,14,2026-11-07,153,140.54818487978665
+Gradient boosting,0,5,15,2026-11-07,151,144.9420320239484
+Gradient boosting,0,5,16,2026-11-07,171,154.15497002046874
+Gradient boosting,0,5,17,2026-11-07,150,144.52859436002439
+Gradient boosting,0,5,18,2026-11-07,124,136.0097883632122
+Gradient boosting,0,5,19,2026-11-07,137,141.60568459399965
+Gradient boosting,0,5,20,2026-11-07,154,145.91391248788904
+Gradient boosting,0,5,21,2026-11-07,139,152.7015419285725
+Gradient boosting,0,5,22,2026-11-07,147,128.2102957294256
+Gradient boosting,0,5,23,2026-11-07,99,100.9710243245694
+Gradient boosting,0,6,0,2026-11-08,58,73.71061161523447
+Gradient boosting,0,6,1,2026-11-08,21,31.838280329482046
+Gradient boosting,0,6,2,2026-11-08,11,13.640828667241822
+Gradient boosting,0,6,3,2026-11-08,7,8.476329596889338
+Gradient boosting,0,6,4,2026-11-08,9,5.079484815986725
+Gradient boosting,0,6,5,2026-11-08,3,6.208960608410787
+Gradient boosting,0,6,6,2026-11-08,12,15.884772225301743
+Gradient boosting,0,6,7,2026-11-08,33,35.163414269246914
+Gradient boosting,0,6,8,2026-11-08,79,75.96847846730665
+Gradient boosting,0,6,9,2026-11-08,128,163.78682546294124
+Gradient boosting,0,6,10,2026-11-08,166,163.40087512804118
+Gradient boosting,0,6,11,2026-11-08,151,173.83653919263202
+Gradient boosting,0,6,12,2026-11-08,162,167.49514773868165
+Gradient boosting,0,6,13,2026-11-08,164,167.78731026120172
+Gradient boosting,0,6,14,2026-11-08,151,166.61346139043312
+Gradient boosting,0,6,15,2026-11-08,184,160.3681586848166
+Gradient boosting,0,6,16,2026-11-08,170,166.49606474047187
+Gradient boosting,0,6,17,2026-11-08,152,162.52449575655334
+Gradient boosting,0,6,18,2026-11-08,139,156.34282714949694
+Gradient boosting,0,6,19,2026-11-08,170,155.6535991164142
+Gradient boosting,0,6,20,2026-11-08,148,150.3326894912757
+Gradient boosting,0,6,21,2026-11-08,147,160.57473371145957
+Gradient boosting,0,6,22,2026-11-08,162,143.707289144903
+Gradient boosting,0,6,23,2026-11-08,100,106.81863186791712

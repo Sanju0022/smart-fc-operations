@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Smart FC 3D Operations Twin</title>
+<meta name="description" content="Offline 3D digital twin of a simulated fulfillment center, driven by simulated data and SQL-calculated KPIs.">
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-box">
+    <div class="ld-logo">📦</div>
+    <div class="ld-title">Smart FC · 3D Operations Twin</div>
+    <div class="ld-bar"><i id="ldBar"></i></div>
+    <div class="ld-step" id="ldStep">Starting…</div>
+    <div class="ld-note">Simulated data · works offline</div>
+  </div>
+</div>
+
+<canvas id="scene" tabindex="0" aria-label="3D view of the fulfillment center. Drag to rotate, scroll or pinch to zoom, click objects for details."></canvas>
+<canvas id="plan2d" aria-label="2D floor plan" hidden></canvas>
+<div id="vignette" aria-hidden="true"></div>
+<div id="labels" aria-hidden="true"></div>
+<div id="tip" role="tooltip"></div>
+
+<header id="topbar" class="glass">
+  <div class="brand"><span class="logo">📦</span><div><b>Smart FC</b><small>3D Operations Twin</small></div></div>
+  <div class="clock" aria-live="off"><span id="clkDay">Mon 02 Nov</span><b id="clkTime">00:00</b><span id="clkShift" class="pill">No shift</span></div>
+  <div class="transport" role="group" aria-label="Playback">
+    <button id="btnBack" class="ic" title="Back one hour (←)" aria-label="Back one hour">⏮</button>
+    <button id="btnPlay" class="ic primary" title="Play / pause (Space)" aria-label="Play">▶</button>
+    <button id="btnFwd" class="ic" title="Forward one hour (→)" aria-label="Forward one hour">⏭</button>
+    <select id="selSpeed" aria-label="Playback speed" title="Playback speed (1× = 1 simulated minute per second)">
+      <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option>
+      <option value="10">10×</option><option value="20">20×</option><option value="60">60× · 1 sim-hour / s</option>
+      <option value="180">180× · 3 sim-hours / s</option>
+      <option value="0.016666666666666666">Real time (1 s = 1 s)</option><option value="0.16666666666666666">10× real time</option>
+    </select>
+  </div>
+  <select id="selOverlay" aria-label="Heat-map overlay" title="Heat-map overlay (O)">
+    <option value="none">Overlay: off</option><option value="util">Overlay: worker utilisation</option><option value="capacity">Overlay: processing capacity</option>
+    <option value="queue">Overlay: queue congestion</option><option value="backlog">Overlay: backlog growth</option><option value="risk">Overlay: dispatch risk</option>
+  </select>
+  <button id="runChip" class="ic wide" aria-label="Which run is shown"><span class="dot"></span><span class="rc-t">Recorded baseline</span></button>
+  <div class="tools">
+    <button id="btnGame" class="ic wide game-btn" title="Play the FC Manager game (G)" aria-label="Play the FC Manager game">🎮 Play</button>
+    <button id="btnLab" class="ic" title="What-if lab (L)" aria-label="What-if lab">🧪</button>
+    <button id="btnCmd" class="ic wide" title="Search & commands (Ctrl+K)" aria-label="Open command palette"><span>⌕</span><kbd>Ctrl K</kbd></button>
+    <button id="btnBell" class="ic" title="Notifications" aria-label="Notifications">🔔<span id="bellCount" class="badge" hidden>0</span></button>
+    <button id="btnCharts" class="ic" title="Analytics (A)" aria-label="Analytics">📊</button>
+    <button id="btnTheme" class="ic" title="Light / dark" aria-label="Toggle light or dark theme">◐</button>
+    <button id="btnMotion" class="ic" title="Motion on/off" aria-label="Toggle motion" aria-pressed="true">〰</button>
+    <button id="btnQuality" class="ic" title="Graphics quality" aria-label="Toggle graphics quality">HQ</button>
+    <button id="btnFull" class="ic" title="Fullscreen" aria-label="Fullscreen">⛶</button>
+  </div>
+</header>
+
+<aside id="left" class="glass panel" aria-label="Live KPIs">
+  <button class="collapse" data-target="left" aria-label="Collapse panel">‹</button>
+  <section>
+    <h3>Right now <span class="tag sim">simulated · exact log</span></h3>
+    <div class="kgrid" id="nowCards"></div>
+  </section>
+  <section>
+    <h3><span id="weekHead">Whole run</span> <span class="tag calc" id="weekTag">calculated · SQL</span></h3>
+    <div class="kgrid" id="weekCards"></div>
+  </section>
+  <section class="legend">
+    <h3>Legend</h3>
+    <div id="legendBox"></div>
+  </section>
+</aside>
+
+<aside id="right" class="glass panel" aria-label="Inspector and views">
+  <button class="collapse" data-target="right" aria-label="Collapse panel">›</button>
+  <section>
+    <h3>Views</h3>
+    <div id="camBtns" class="cams"></div>
+  </section>
+  <section id="inspector" aria-live="polite">
+    <h3>Inspector</h3>
+    <div id="inspBody" class="muted">Click a station, truck, forklift, rack or sign in the 3D view.</div>
+  </section>
+  <section>
+    <h3>What you are seeing</h3>
+    <div id="storyBox" class="story"></div>
+  </section>
+</aside>
+
+<footer id="timeline" class="glass" aria-label="Timeline">
+  <div class="tl-days" id="tlDays"></div>
+  <div class="tl-track" id="tlTrack">
+    <canvas id="tlSpark" aria-hidden="true"></canvas>
+    <div id="tlMarks"></div>
+    <div id="tlHead"><i></i></div>
+    <input id="tlRange" type="range" min="0" max="10080" step="1" value="360" aria-label="Simulated time">
+  </div>
+</footer>
+
+<div id="mobileTabs" class="glass" role="tablist" aria-label="Panels">
+  <button role="tab" data-sheet="left">Now</button><button role="tab" data-sheet="right">Inspect</button>
+  <button role="tab" data-sheet="charts">Charts</button><button role="tab" data-sheet="lab">Lab</button>
+</div>
+
+<section id="charts" class="glass" hidden aria-label="Analytics">
+  <div class="ch-head">
+    <div class="tabs" role="tablist" id="chTabs">
+      <button role="tab" data-tab="backlog" class="on">Backlog</button>
+      <button role="tab" data-tab="daily">Daily service</button>
+      <button role="tab" data-tab="stations">Stations</button>
+      <button role="tab" data-tab="trucks">Carrier trucks</button>
+      <button role="tab" data-tab="scen">Scenarios</button>
+      <button role="tab" data-tab="forecast">Forecast</button>
+      <button role="tab" data-tab="plan">Staffing plan</button>
+      <button role="tab" data-tab="lab">Lab A vs B</button>
+    </div>
+    <div class="ch-actions">
+      <button id="chFull" class="ic" title="Expand" aria-label="Expand charts">⤢</button>
+      <button id="chClose" class="ic" title="Close" aria-label="Close charts">✕</button>
+    </div>
+  </div>
+  <div class="ch-body">
+    <div id="chart" role="img" aria-label="Chart"></div>
+    <div class="ch-side">
+      <div class="note" id="chNote"></div>
+      <div class="ch-table" id="chTable"></div>
+    </div>
+  </div>
+</section>
+
+<section id="lab" class="glass" hidden aria-label="What-if lab">
+  <div class="ch-head"><b>🧪 What-if lab <span class="tag sim">simulated in your browser</span></b><div><button id="labClose" class="ic" aria-label="Close lab">✕</button></div></div>
+  <div class="lab-body">
+    <div class="lab-cfg">
+      <label class="fld"><span>Week</span><select id="labWorld" aria-label="Week to simulate"></select></label>
+      <div class="lab-ab">
+        <div class="lab-col"><h4><i class="dotA"></i>Plan A <small>left side</small></h4><select id="labPreA" aria-label="Plan A"></select><div class="lab-desc" id="labDescA"></div><div class="lab-custom" id="labCusA" hidden></div></div>
+        <div class="lab-col"><h4><i class="dotB"></i>Plan B <small>right side</small></h4><select id="labPreB" aria-label="Plan B"></select><div class="lab-desc" id="labDescB"></div><div class="lab-custom" id="labCusB" hidden></div></div>
+      </div>
+      <div class="lab-run">
+        <label class="fld inline"><span>Random seed</span><input id="labSeed" type="number" min="1" max="99999" value="42" aria-label="Random seed"></label>
+        <button id="labRun" class="ic primary wide">▶ Run both weeks</button>
+        <button id="labStress" class="ic wide" disabled title="Run 10 more weeks for each plan">Stress test · 10 weeks</button>
+      </div>
+      <div class="lab-prog" id="labProg" hidden><i></i></div>
+      <div class="muted lab-foot">Assumptions: same FC model as the Python engine (arrivals, task times, error rates, shifts, 4 carrier trucks a day). The same seed gives the same result every time. Labour at AED 30 per paid hour, night shift +25%.</div>
+    </div>
+    <div class="lab-res" id="labRes"></div>
+  </div>
+</section>
+
+<section id="game" class="glass" hidden role="dialog" aria-modal="false" aria-label="FC Manager game">
+  <div class="g-head"><b>🎮 FC Manager <span class="tag sim">simulated in your browser</span></b><span id="gStars" class="g-stars"></span>
+    <div><button id="gHome" class="ic wide">Levels</button><button id="gClose" class="ic" aria-label="Close the game">✕</button></div></div>
+  <div id="gBody" class="g-body"></div>
+</section>
+
+<div id="cmp" hidden>
+  <div class="cmpTag a glass" id="cmpA"></div><div class="cmpTag b glass" id="cmpB"></div><div class="cmpLine" aria-hidden="true"></div>
+  <div class="cmpBar glass" id="cmpBar"><div id="cmpLive" aria-live="off"></div><div id="cmpBtns" role="group" aria-label="Comparison view"></div></div>
+</div>
+
+<section id="notif" class="glass" hidden aria-label="Notifications">
+  <div class="ch-head"><b>Notifications</b><div><button id="nfClear" class="ic wide">Clear</button><button id="nfClose" class="ic" aria-label="Close">✕</button></div></div>
+  <div id="nfList"></div>
+</section>
+<div id="toasts" aria-live="polite"></div>
+
+<div id="cmd" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+  <div class="cmd-box glass">
+    <input id="cmdInput" placeholder="Jump to a time, place or action…" aria-label="Search commands" autocomplete="off">
+    <div id="cmdList" role="listbox"></div>
+  </div>
+</div>
+
+<div id="fpsBox" class="glass" hidden></div>
+
+<script>/*__THREE__*/</script>
+<script>/*__ECHARTS__*/</script>
+<script>/*__FFLATE__*/</script>
+<script>window.FC_DATA = /*__DATA__*/null;</script>
+<script id="simcoreSrc" type="text/plain">/*__SIMCORE__*/</script>
+<script>/*__REPLAY__*/</script>
+<script>/*__SCENE__*/</script>
+<script>/*__MODELS__*/</script>
+<script>/*__ACTORS__*/</script>
+<script>/*__GAMECORE__*/</script>
+<script>/*__APP__*/</script>
+<script>/*__GAME__*/</script>
+</body></html>

@@ -1,0 +1,2 @@
+orders,pick_errors,pick_accuracy,pack_defects,pack_first_pass_yield,perfect_order_rate,cartons,damaged_cartons,carton_damage_rate,rework_minutes,outbound_task_minutes,rework_share
+64379,635,0.9901365352055794,335,0.9947964398328648,0.9849640410692928,23408,460,0.0196514012303486,2483.812912508225,306512.1012357367,0.008103474226611167
