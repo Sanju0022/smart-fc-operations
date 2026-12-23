@@ -205,6 +205,10 @@ body.cmp-split .cmpTag.b { right: auto; left: calc(50% + 12px); } body:not(.cmp-
 #cmpBtns { display: flex; gap: 5px; flex-wrap: wrap; } #cmpBtns .ic { height: 30px; font-size: 12px; white-space: nowrap; }
 
 /* tablet */
+/* laptop widths: the clock keeps its full width, so the date never slides under the title */
+.clock, .brand { flex: none; }
+@media (max-width: 1400px) { .brand small, .ic kbd { display: none; } #selSpeed { max-width: 96px; } #selOverlay { max-width: 170px; } }
+@media (max-width: 1260px) { #clkShift, #btnCmd { display: none; } }
 @media (max-width: 1180px) {
   .brand small, .ic kbd { display: none; }
   #charts, #lab { left: 10px; right: 10px; }
