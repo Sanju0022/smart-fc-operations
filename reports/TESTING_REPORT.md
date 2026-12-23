@@ -256,3 +256,12 @@ node tests/ui/interactions.js
 python tests/ui/check_control_room.py   # 3D Control Room two-way link (~5 min with software WebGL)
 python tests/check_game.py              # game rules + coach plans (after python build_3d_dashboard.py)
 ```
+
+## Fresh-clone check (24 Dec 2026)
+- **Found:** a fresh clone crashed on the first page (`no such column: available_min`). `data/fc_baseline.db.gz` came from an older model
+  version (84,453 orders); the reports were made from the current one (64,379 orders).
+- **Fixed:** the packed database was rebuilt with the same seed. The regenerated KPI tables are byte-identical to `reports/kpi_csv/`.
+  `fc_sim/bootstrap.py` now checks the database on start and rebuilds it if it does not match, and `tests/test_opscheck.py` tests this.
+- **Also fixed:** in the 3D dashboard the date overlapped the title on screens around 1280 px wide.
+- **Result:** 49 of 49 tests passed in a new clone (`pytest_last_run.txt`). Six pages, including Mission and What-if, opened in Chrome at
+  1440 and 390 px with no errors and no sideways scrolling.
