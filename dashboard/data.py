@@ -23,6 +23,7 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from fc_sim import FCConfig, FCSimulation, build_tables  # noqa: E402
+from fc_sim.bootstrap import db_matches, ensure_db  # noqa: E402,F401
 from fc_sim.kpis import run_all_kpis, run_kpi  # noqa: E402
 from fc_sim.storage import load_into  # noqa: E402
 
@@ -41,23 +42,6 @@ TARGETS = {
 }
 ROLE_ORDER = ["receive", "stow", "pick", "pack", "sort", "stage"]
 ROLE_LABEL = {"receive": "Receive", "stow": "Stow", "pick": "Pick", "pack": "Pack", "sort": "Sort", "stage": "Stage"}
-
-
-def ensure_db() -> None:
-    """First start on a fresh clone / Streamlit Cloud: unpack data/fc_baseline.db.gz, or rebuild the baseline by simulation."""
-    if DB.exists():
-        return
-    gz = DB.with_suffix(".db.gz")
-    if gz.exists():
-        import gzip
-        import shutil
-        tmp = DB.with_suffix(".db.part")
-        with gzip.open(gz, "rb") as fi, open(tmp, "wb") as fo:
-            shutil.copyfileobj(fi, fo, 1 << 20)
-        tmp.replace(DB)
-        return
-    import subprocess
-    subprocess.run([sys.executable, str(ROOT / "run_simulation.py"), "--no-csv"], cwd=ROOT, check=True)
 
 
 def _ro(path: Path) -> sqlite3.Connection:

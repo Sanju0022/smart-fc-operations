@@ -13,6 +13,12 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
+from fc_sim.bootstrap import ensure_db  # noqa: E402
+
+
+def pytest_sessionstart(session):
+    ensure_db()                     # a fresh clone has only the packed database
+
 
 def run_check(script: str, timeout: int = 1800) -> str:
     p = subprocess.run([sys.executable, str(ROOT / "tests" / script)], cwd=ROOT, capture_output=True, text=True, timeout=timeout)
