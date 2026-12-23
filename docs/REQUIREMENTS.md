@@ -64,7 +64,7 @@ visualisation are separate modules (`docs/ARCHITECTURE.md`).
 | KPI engine (12 SQL files) independently verified | `tests/test_kpis.py` | ✅ |
 | EDA report | `reports/EDA_REPORT.md`, EDA page | ✅ |
 | Discrete-event simulation (Python + identical browser port) | `tests/test_simulation.py` | ✅ |
-| Scenarios (25 × 10 replications) | `check_phase3.py` | ✅ |
+| Scenarios (33 × 10 replications) | `check_phase3.py` | ✅ |
 | Staffing optimiser + sensitivity + penalty form | `tests/test_optimization.py` | ✅ |
 | Streamlit dashboard (18 pages incl. 5-level game) | `tests/test_integration.py` + browser checks | ✅ |
 | 3D digital twin (replay, overlays, playback presets, lab, 2D fallback) | `check_3d_dashboard.py` + browser checks | ✅ |

@@ -9,14 +9,18 @@ streamlit run dashboard/app.py
 ```
 Open http://localhost:8501. Works offline: Three.js is bundled in `dashboard/vendor/`, no internet needed.
 
-## Pages (20, in four groups)
+## Pages (22, in five groups)
+### Overview
+| Page | What it does |
+|---|---|
+| **Start here (3 minutes)** | The home page: the problem, the cause, the decision and what real data would be needed. Numbers from `fc_sim/memo.py`, the same source as the README memo |
 ### Learn (game mode) — for anyone, no warehouse knowledge needed
 | Page | What it does |
 |---|---|
-| **FC Academy (start here)** | The home page: 3 headline numbers, the 20-second version, a map of 5 levels with XP, badges and shortcuts |
+| **FC Academy** | 3 headline numbers, the 20-second version, a map of 5 levels with XP, badges and shortcuts |
 | **1 · How an FC works** | Animated flow (inbound + 7 outbound steps); parcels slow down at overloaded steps; open each station for a plain explanation, an everyday analogy, what goes wrong, and its live numbers |
 | **2 · Follow one order** | Pick a story (express / typical / late): an animated timeline of a real order from the task log, with waiting vs working time |
-| **3 · Find the bottleneck** | Two-question challenge; correct answers are computed from the KPIs and the 250 simulated scenario runs |
+| **3 · Find the bottleneck** | Two-question challenge; correct answers are computed from the KPIs and the simulated scenario runs |
 | **4 · Mission: fix the FC** | Three missions (normal week / +10% sale / zero budget): set the roster, run the real simulation (1 week), earn up to ⭐⭐⭐ within a budget; coach notes from your run; attempts table |
 | **5 · Beat the benchmark** | Scorecard vs WERC best-in-class (7 measures) with bullet charts, what would close each gap, and sources |
 ### Monitor
@@ -34,7 +38,8 @@ Open http://localhost:8501. Works offline: Three.js is bundled in `dashboard/ven
 | Page | What it answers |
 |---|---|
 | **EDA report** | Findings (what → issue → process → factors → action), data quality, demand heatmap, station distributions, queues, labour, quality, cycle time, correlations |
-| **Scenarios** | 25 scenarios × 10 runs × 3 weeks with 95% CIs; cost vs late orders; run-by-run comparison; demand growth +10/15/20/30% |
+| **Ops checks** | Little's Law on every queue, Pareto of late orders by cause and by truck, Theory of Constraints with the scenario results (`fc_sim/opscheck.py`) |
+| **Scenarios** | 33 scenarios × 10 runs × 3 weeks with 95% CIs; cost vs late orders; run-by-run comparison; demand growth +10/15/20/30% |
 | **What-if simulator** | Your own staffing / demand / quality settings, 1 or 3 simulated weeks |
 | **Optimiser** | Recommendation, the maths, try-it-yourself MILP, sensitivity (tornado + simulated checks), penalty-form cost-service trade-off |
 | **Forecast & staffing** | Next week's hourly forecast (11.11 sale) and the optimised roster tested in 10 simulated weeks |

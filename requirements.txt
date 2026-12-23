@@ -1,7 +1,8 @@
-simpy>=4.1
-pandas>=2.0
-numpy>=1.26
-scipy>=1.11       # milp (HiGHS) for the staffing optimiser
-streamlit>=1.65   # tested with 1.65 (Python 3.10) and 1.67 (Python 3.13)
-plotly>=6.0       # tested with 7.1
-scikit-learn>=1.3 # demand forecasting (Phase 6)
+# Upper bounds stop a new major version from breaking the live app. Exact tested versions: requirements-lock.txt
+simpy>=4.1,<5
+pandas>=2.2,<4
+numpy>=1.26,<3
+scipy>=1.11,<2          # milp (HiGHS) for the staffing optimiser
+streamlit>=1.65,<1.70
+plotly>=6.0,<8
+scikit-learn>=1.3,<2    # demand forecasting

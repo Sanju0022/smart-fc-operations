@@ -7,12 +7,12 @@ flowchart LR
     M --> S[storage.py<br/>tables + CSV]
   end
   S --> DB[(SQLite<br/>data/fc_baseline.db<br/>schema.sql: tables, keys,<br/>CHECKs, operation views)]
-  DB --> K[sql/*.sql<br/>12 KPI queries]
+  DB --> K[sql/*.sql<br/>14 KPI queries]
   K --> R[reports/<br/>KPI, EDA, scenarios,<br/>forecast, testing]
   DB --> E[eda.py]
   E --> R
   subgraph Decide["Decision layer"]
-    SC[scenarios.py<br/>25 × 10 runs] --> SS[scenario_summary.csv]
+    SC[scenarios.py<br/>33 × 10 runs] --> SS[scenario_summary.csv]
     FO[forecast.py<br/>Poisson GLM] --> OP[optimiser.py<br/>MILP · HiGHS]
     OP -->|validate 10 weeks| M
     OP --> SE[run_sensitivity.py<br/>sensitivity + penalty form]
