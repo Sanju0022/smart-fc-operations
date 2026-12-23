@@ -4,7 +4,7 @@ from streamlit.testing.v1 import AppTest
 
 from conftest import ROOT, run_check
 
-PAGES = ["academy", "learn_flow", "learn_order", "learn_bottleneck", "benchmarks", "overview", "service", "backlog", "labour", "quality",
+PAGES = ["start", "ops_checks", "academy", "learn_flow", "learn_order", "learn_bottleneck", "benchmarks", "overview", "service", "backlog", "labour", "quality",
          "eda", "scenarios", "optimiser", "forecast", "data_methods", "twin_page", "control_room", "people"]
 
 

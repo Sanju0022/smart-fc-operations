@@ -85,7 +85,7 @@ def render():
     st.subheader("🧊 Scenario space in 3D — drag to rotate")
     from dashboard import motion
     ui.show(motion.scenario_space(sc), key="sc_3d")
-    st.caption("Every scenario (25 × 10 runs) placed by extra labour cost, late orders and how busy pickers are; colour = on-time. "
+    st.caption(f"Every scenario ({len(sc)} × 10 runs) placed by extra labour cost, late orders and how busy pickers are; colour = on-time. "
                "The best region is low cost, few late orders and pickers below 97% busy. Diamonds = higher demand.")
 
     st.subheader("Full results")

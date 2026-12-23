@@ -19,8 +19,8 @@ st.set_page_config(page_title="Smart FC Control Tower", page_icon="📦", layout
 
 from dashboard import data, nav as navreg, ui  # noqa: E402
 from dashboard.views import (academy, backlog, benchmarks, control_room, data_methods, eda, forecast, labour,  # noqa: E402
-                             learn_bottleneck, learn_flow, learn_order, mission, optimiser, overview, people, quality,
-                             scenarios, service, twin_page, whatif)
+                             learn_bottleneck, learn_flow, learn_order, mission, ops_checks, optimiser, overview, people, quality,
+                             scenarios, service, start, twin_page, whatif)
 
 if "motion" not in st.session_state:
     st.session_state.motion = True
@@ -30,7 +30,7 @@ if "focus_day" not in st.session_state:
 ui.inject_css()
 
 # first load: build all cached KPI tables behind a loading message
-if not data.DB.exists():
+if not data.db_matches():
     with st.spinner("First start: preparing the simulated FC database (unpacking, or simulating 3 weeks if needed)…"):
         data.ensure_db()
 if "loaded" not in st.session_state:
@@ -41,7 +41,8 @@ if "loaded" not in st.session_state:
     st.session_state.loaded = True
 
 P = {
-    "academy": st.Page(academy.render, title="FC Academy (start here)", icon=":material/sports_esports:", url_path="academy", default=True),
+    "start": st.Page(start.render, title="Start here (3 minutes)", icon=":material/flag:", url_path="start", default=True),
+    "academy": st.Page(academy.render, title="FC Academy", icon=":material/sports_esports:", url_path="academy"),
     "learn_flow": st.Page(learn_flow.render, title="1 · How an FC works", icon=":material/factory:", url_path="how-it-works"),
     "learn_order": st.Page(learn_order.render, title="2 · Follow one order", icon=":material/package_2:", url_path="follow-an-order"),
     "learn_bottleneck": st.Page(learn_bottleneck.render, title="3 · Find the bottleneck", icon=":material/search:", url_path="find-the-bottleneck"),
@@ -56,6 +57,7 @@ P = {
     "quality": st.Page(quality.render, title="Quality & inbound", icon=":material/verified:", url_path="quality"),
     "people": st.Page(people.render, title="Safety, people & equipment", icon=":material/health_and_safety:", url_path="safety-people"),
     "eda": st.Page(eda.render, title="EDA report", icon=":material/query_stats:", url_path="eda"),
+    "ops": st.Page(ops_checks.render, title="Ops checks", icon=":material/fact_check:", url_path="ops-checks"),
     "scenarios": st.Page(scenarios.render, title="Scenarios", icon=":material/compare_arrows:", url_path="scenarios"),
     "whatif": st.Page(whatif.render, title="What-if simulator", icon=":material/tune:", url_path="what-if"),
     "optimiser": st.Page(optimiser.render, title="Optimiser", icon=":material/calculate:", url_path="optimiser"),
@@ -64,9 +66,10 @@ P = {
 }
 navreg.PAGES.update(P)
 pages = {
+    "Overview": [P["start"]],
     "Learn (game mode)": [P[k] for k in ("academy", "learn_flow", "learn_order", "learn_bottleneck", "mission", "benchmarks")],
     "Monitor": [P[k] for k in ("overview", "control", "twin", "service", "backlog", "labour", "quality", "people")],
-    "Analyse & decide": [P[k] for k in ("eda", "scenarios", "whatif", "optimiser", "forecast")],
+    "Analyse & decide": [P[k] for k in ("eda", "ops", "scenarios", "whatif", "optimiser", "forecast")],
     "Reference": [P["methods"]],
 }
 nav = st.navigation(pages, position="sidebar", expanded=True)
